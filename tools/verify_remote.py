@@ -2,6 +2,8 @@
 # -*- coding: utf-8 -*-
 """verify_remote.py · 上传后自证
 
+**本文件为原创。** 判据来自一次真实假警报（见 90-meta/intake-log.md §六）。
+
 推送之后，从远端重新 clone 一份，与本地逐文件比 SHA-256。
 判据只有一条：**REMOTE_EQ_LOCAL: True**
 
