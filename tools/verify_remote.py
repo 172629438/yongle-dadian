@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""verify_remote.py · 上传后自证
+
+推送之后，从远端重新 clone 一份，与本地逐文件比 SHA-256。
+判据只有一条：**REMOTE_EQ_LOCAL: True**
+
+为什么不能只看 git push 成功：
+  - push 成功只说明对象传过去了，不说明 checkout 出来的内容是对的
+  - Windows 上 core.autocrlf 会把 LF 转成 CRLF，导致「哈希全不同」的假警报
+  - 只有逐字节比对才能区分「真不一致」与「换行符差异」
+
+用法：
+  python tools/verify_remote.py
+  python tools/verify_remote.py --repo <url> --branch master
+"""
+import argparse
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+
+
+def snap(root):
+    d = {}
+    for dp, dn, fn in os.walk(root):
+        dn[:] = [x for x in dn if x not in SKIP_DIRS]
+        for f in fn:
+            p = os.path.join(dp, f)
+            rel = os.path.relpath(p, root).replace(os.sep, "/")
+            with open(p, "rb") as fh:
+                d[rel] = hashlib.sha256(fh.read()).hexdigest()
+    return d
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--repo", default=None)
+    ap.add_argument("--branch", default="master")
+    args = ap.parse_args()
+
+    repo = args.repo
+    if not repo:
+        r = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT,
+                           capture_output=True, text=True)
+        if r.returncode != 0:
+            print("FAIL: 本地仓库没有 origin 远端")
+            return 1
+        repo = r.stdout.strip()
+
+    tmp = tempfile.mkdtemp(prefix="verify_yd_")
+    target = os.path.join(tmp, "clone")
+    try:
+        r = subprocess.run(["git", "clone", "--depth", "1", "--branch", args.branch,
+                            repo, target], capture_output=True, text=True)
+        if r.returncode != 0:
+            print("FAIL: clone 失败\n" + r.stderr[-800:])
+            return 1
+
+        a, b = snap(ROOT), snap(target)
+        only_local = sorted(set(a) - set(b))
+        only_remote = sorted(set(b) - set(a))
+        diff = sorted(k for k in set(a) & set(b) if a[k] != b[k])
+
+        res = {
+            "repo": repo, "branch": args.branch,
+            "local": len(a), "remote": len(b),
+            "only_local": only_local,
+            "only_remote": only_remote,
+            "content_diff": diff,
+        }
+        print(json.dumps(res, ensure_ascii=False, indent=1))
+        ok = not only_local and not only_remote and not diff
+        print("REMOTE_EQ_LOCAL:", ok)
+        return 0 if ok else 1
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
