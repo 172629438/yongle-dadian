@@ -1,0 +1,10 @@
+# 收录清单 · batch4 · 经验层补齐
+DSH-company	30-experience/README.md	20-experience/经验库怎么建.md	full	经验库的组织法
+DSH-company	30-experience/PLAYBOOK.md	20-experience/症状对照表.md	full	症状→查哪条
+DSH-home	30-experience/experience-top30.md	20-experience/top-30-DSH版.md	full	交叉印证
+Hana-company	15-training/00-方法论提炼/学习笔记-13模块拆解与自我对标.md	40-methods/自我对标13模块.md	full	能力自评法
+Hana-company	15-training/20261022-外部赋能课程/07-举一反三与自进化扩展.md	40-methods/举一反三与自进化.md	full	
+Hana-company	15-training/20261022-外部赋能课程/12-记忆与知识工程.md	40-methods/记忆与知识工程.md	full	
+Hana-company	15-training/20261022-外部赋能课程/10-质量工程与测试.md	40-methods/质量工程与测试.md	full	
+Hana-company	15-training/20261022-外部赋能课程/01-视觉能力深度赋能.md	40-methods/视觉能力深度赋能.md	full	
+Hana-company	15-training/20261022-外部赋能课程/02-审美系统构建.md	40-methods/审美系统构建.md	full	

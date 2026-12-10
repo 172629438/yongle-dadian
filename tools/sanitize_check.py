@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""sanitize_check.py · 脱敏三重检查
+
+第一重：路径白名单（扫绝对路径残留）
+第二重：内容正则（凭据 / 邮箱 / 密钥）
+第三重：关键词逐文件（人工复核清单，脚本只负责列出候选）
+
+用法：
+  python tools/sanitize_check.py            # 全库扫描，出报告
+  python tools/sanitize_check.py --report   # 写 90-meta/sanitization-report.md
+"""
+import os
+import re
+import sys
+import json
+import argparse
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# 第一重：不该出现的绝对路径（本机残留）
+PATH_PATTERNS = [
+    (r"[A-Za-z]:\\Users\\[A-Za-z0-9_]+", "用户目录绝对路径"),
+    (r"[A-Za-z]:\\DS\s?work", "工作台绝对路径"),
+    (r"%HANAKO%", "未替换的旧命名空间"),
+    (r"[A-Za-z]:\\Users\\LENOVO", "本机用户名"),
+    (r"[A-Za-z]:\\Users\\Administrator", "本机用户名"),
+]
+
+# 第二重：凭据 / 隐私模式
+SECRET_PATTERNS = [
+    (r"sk-[A-Za-z0-9]{16,}", "API 密钥"),
+    (r"ghp_[A-Za-z0-9]{20,}", "GitHub token"),
+    (r"github_pat_[A-Za-z0-9_]{20,}", "GitHub PAT"),
+    (r"eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}", "JWT"),
+    (r"-----BEGIN [A-Z ]*PRIVATE KEY-----", "私钥块"),
+    (r"\b[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}\b", "邮箱"),
+    (r"\b1[3-9]\d{9}\b", "手机号"),
+    (r"\b\d{17}[\dXx]\b", "身份证号"),
+    (r"base_token[^,\n]{0,10}[:=][^,\n]{8,}", "飞书 base token"),
+]
+
+# 第三重：关键词分两级
+# BLOCK_KW 命中 = 必须处理（指向真客户、真账号、真机器）
+# INFO_KW 命中 = 允许保留（仓名与平台名，属于「来源可追」必需信息）
+BLOCK_KW = [
+    "隆基", "精控", "172629438", "LENOVO", "Administrator", "小老板",
+]
+INFO_KW = [
+    "Hana-home", "Hana-company", "DSH-home", "DSH-company",
+    "hanako", "金轮", "OpenHanako",
+]
+
+# 兼容旧名：KEYWORDS 保留但不再单独使用
+KEYWORDS = BLOCK_KW + INFO_KW
+
+SKIP_DIRS = {".git", "__pycache__", "node_modules", "_inbox"}
+# 自指排除：检查器与报告本身必然包含被检查的词，不计入统计（报告里会声明）
+SKIP_FILES = {"sanitize_check.py", "intake.py", "sanitization-report.md"}
+
+# 报告里展示命中片段时先掩码，否则报告本身会把泄漏串写进库
+MASK = [
+    ("%HANAKO%", "[旧命名空间]")
+]
+
+
+def mask(s):
+    for a, b in MASK:
+        s = s.replace(a, b)
+    return s
+
+
+def scan():
+    path_hits, secret_hits, kw_hits = [], [], []
+    total = 0
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        for fn in filenames:
+            if fn in SKIP_FILES:
+                continue
+            if not fn.endswith((".md", ".py", ".txt", ".json", ".yaml", ".yml", ".js", ".mjs")):
+                continue
+            fp = os.path.join(dirpath, fn)
+            rel = os.path.relpath(fp, ROOT).replace(os.sep, "/")
+            total += 1
+            try:
+                with open(fp, encoding="utf-8", errors="replace") as f:
+                    text = f.read()
+            except Exception:
+                continue
+            for pat, label in PATH_PATTERNS:
+                for m in re.finditer(pat, text):
+                    path_hits.append({"file": rel, "label": label, "hit": m.group(0)[:60]})
+            for pat, label in SECRET_PATTERNS:
+                for m in re.finditer(pat, text):
+                    secret_hits.append({"file": rel, "label": label, "hit": m.group(0)[:40]})
+            # 关键词：只记文件与次数，不记上下文（避免报告本身泄露）
+            blocked_kw = {k: text.count(k) for k in BLOCK_KW if k in text}
+            info_kw = {k: text.count(k) for k in INFO_KW if k in text}
+            if blocked_kw or info_kw:
+                kw_hits.append({"file": rel,
+                                "block": blocked_kw,
+                                "info": info_kw,
+                                "total": sum(blocked_kw.values()) + sum(info_kw.values())})
+    return {"scanned": total, "path": path_hits, "secret": secret_hits, "keyword": kw_hits}
+
+
+def render(r):
+    lines = [
+        "# 脱敏报告 · Sanitization Report",
+        "",
+        "> **本文件为生成物 · 原创。** 由 `tools/sanitize_check.py` 自动生成，不手改。",
+        f"> 生成：{date.today().isoformat()} · 脚本：`tools/sanitize_check.py`",
+        f"> 扫描文件：**{r['scanned']}** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）",
+        "> **自指排除**：本报告与两个检查脚本自身不计入统计——它们必然包含被检查的词。",
+        "",
+        "## 第一重 · 路径白名单",
+        "",
+    ]
+    if r["path"]:
+        lines.append(f"**命中 {len(r['path'])} 处。** 逐条处置：")
+        lines.append("")
+        lines.append("| 文件 | 类型 | 命中片段 |")
+        lines.append("|---|---|---|")
+        for h in r["path"][:80]:
+            lines.append(f"| `{h['file']}` | {h['label']} | `{mask(h['hit'])}` |")
+        if len(r["path"]) > 80:
+            lines.append(f"| … | 其余 {len(r['path'])-80} 处 | 见脚本输出 |")
+    else:
+        lines.append("**0 命中。** 全库无本机绝对路径。")
+
+    lines += ["", "## 第二重 · 内容正则（凭据 / 隐私）", ""]
+    if r["secret"]:
+        lines.append(f"**命中 {len(r['secret'])} 处，必须逐条处置。**")
+        lines.append("")
+        lines.append("| 文件 | 类型 | 命中 |")
+        lines.append("|---|---|---|")
+        for h in r["secret"][:80]:
+            lines.append(f"| `{h['file']}` | {h['label']} | `{mask(h['hit'])}` |")
+    else:
+        lines.append("**0 命中。** 无密钥、无私钥、无邮箱、无手机号、无身份证号。")
+
+    lines += ["", "## 第三重 · 关键词逐文件（人工复核清单）", ""]
+    blocked_files = [h for h in r["keyword"] if h["block"]]
+    info_files = [h for h in r["keyword"] if not h["block"]]
+    if blocked_files:
+        lines.append(f"**必挡级：{len(blocked_files)} 个文件命中客户名 / 账号 / 机器名。**")
+        lines.append("")
+        lines.append("| 文件 | 命中词（次数） |")
+        lines.append("|---|---|")
+        for h in blocked_files[:60]:
+            kws = " · ".join(f"{k}×{v}" for k, v in h["block"].items())
+            lines.append(f"| `{h['file']}` | {kws} |")
+        lines.append("")
+    else:
+        lines.append("**必挡级：0 命中。** 无客户名、无账号、无机名。")
+        lines.append("")
+    if info_files:
+        lines.append(f"保留级：{len(info_files)} 个文件含仓名或平台名（来源可追，允许保留）。")
+        lines.append("")
+        lines.append("| 文件 | 保留词（次数） |")
+        lines.append("|---|---|")
+        for h in sorted(info_files, key=lambda x: -x["total"])[:30]:
+            kws = " · ".join(f"{k}×{v}" for k, v in h["info"].items())
+            lines.append(f"| `{h['file']}` | {kws} |")
+        if len(info_files) > 30:
+            lines.append(f"| … | 其余 {len(info_files)-30} 个 |")
+        lines.append("")
+        lines.append("**这些一律保留**：编辑原则第七条要求来源可追。删了仓名，读者就不知道这份判据是谁的经验。")
+    else:
+        lines.append("保留级：0 命中。")
+    lines += ["", "---", "",
+              "## 总结", "",
+              f"| 重 | 命中 | 判定 |",
+              "|---|---:|---|",
+              f"| 路径白名单 | {len(r['path'])} | {'需修' if r['path'] else '通过'} |",
+              f"| 内容正则 | {len(r['secret'])} | {'**阻断**' if r['secret'] else '通过'} |",
+              f"| 必挡关键词 | {len(blocked_files)} | {'需修' if blocked_files else '通过'} |",
+              f"| 保留关键词 | {len(info_files)} | 允许保留（来源可追） |",
+              ""]
+    return "\n".join(lines)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--report", action="store_true", help="写 90-meta/sanitization-report.md")
+    args = ap.parse_args()
+    r = scan()
+    if args.report:
+        out = os.path.join(ROOT, "90-meta", "sanitization-report.md")
+        with open(out, "w", encoding="utf-8", newline="\n") as f:
+            f.write(render(r))
+        print(f"报告已写入 {out}")
+    bf = [h for h in r["keyword"] if h["block"]]
+    print(json.dumps({"scanned": r["scanned"], "path": len(r["path"]),
+                      "secret": len(r["secret"]), "block_kw": len(bf),
+                      "info_kw": len(r["keyword"]) - len(bf)},
+                     ensure_ascii=False))
+    return 0 if not r["secret"] and not r["path"] and not bf else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

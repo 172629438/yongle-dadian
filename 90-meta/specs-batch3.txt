@@ -1,0 +1,12 @@
+# 收录清单 · batch3 · 经验层与案例层补齐
+Hana-company	05-agent-root/experience-domains.json	20-experience/经验域划分.json	full	C1-C15域方案
+Hana-home	docs/破甲样本解剖与规则注入优化-20261013.md	50-cases/破甲样本解剖.md	full	规则注入攻防案例
+Hana-home	docs/规则闭环与续接升级-设计稿-20261013.md	50-cases/规则闭环设计稿.md	full	规则体系的演进案例
+DSH-company	00-identity/README.md	01-core/身份声明范式.md	full	怎么描述自己是什么
+DSH-company	10-rules/README.md	01-core/rules/README.md	full	规则目录的编排
+DSH-company	20-knowledge/INDEX.md	40-methods/知识层索引编排.md	full	
+DSH-home	10-rules/AGENT-CORE-12.md	90-meta/crosscheck-AGENT-CORE-12-DSHhome.md	note	交叉印证版
+DSH-home	30-experience/errors.md	20-experience/错误台账-DSH版.md	full	
+DSH-home	30-experience/skill-governance-C9.md	20-experience/技能治理140条.md	full	脱敏后作样本
+Hana-home	agents/hanako/pinned.md	50-cases/pinned样本.md	note	长期约束的写法样本
+Hana-company	00-identity/CAPABILITY-MAP.md	40-methods/能力图谱-company版.md	full	更全版

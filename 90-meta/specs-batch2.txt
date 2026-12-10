@@ -1,0 +1,32 @@
+# 收录清单 · batch2 · Hana-company 22 条行为规则 + 其余
+# 格式：源仓名<TAB>源路径<TAB>目标路径<TAB>方式<TAB>备注
+Hana-company	10-rules/判据与验证纪律.md	01-core/rules/01-判据与验证纪律.md	full	治结论无判据
+Hana-company	10-rules/任务执行与闭环.md	01-core/rules/02-任务执行与闭环.md	full	治半途断
+Hana-company	10-rules/命令执行优先级.md	01-core/rules/03-命令执行优先级.md	full	治赌shell
+Hana-company	10-rules/防思考循环.md	01-core/rules/04-防思考循环.md	full	治思考退化
+Hana-company	10-rules/主线锚与长任务纪律.md	01-core/rules/05-主线锚与长任务纪律.md	full	治长任务跑偏
+Hana-company	10-rules/注意力成本判据.md	01-core/rules/06-注意力成本判据.md	full	什么值得进上下文
+Hana-company	10-rules/资产调度纪律.md	01-core/rules/07-资产调度纪律.md	full	治有资产不用
+Hana-company	10-rules/技能与资产维护.md	01-core/rules/08-技能与资产维护.md	full	治技能库腐化
+Hana-company	10-rules/合并与退役纪律.md	01-core/rules/09-合并与退役纪律.md	full	治只增不减
+Hana-company	10-rules/渐进授权.md	01-core/rules/10-渐进授权.md	full	治越权
+Hana-company	10-rules/规则效力与自纠.md	01-core/rules/11-规则效力与自纠.md	full	规则冲突谁优先
+Hana-company	10-rules/自驱合同.md	01-core/rules/12-自驱合同.md	full	治不自驱
+Hana-company	10-rules/输出质量规范.md	01-core/rules/13-输出质量规范.md	full	治注水与AI腔
+Hana-company	10-rules/文件与产出规范.md	01-core/rules/14-文件与产出规范.md	full	治文件乱放
+Hana-company	10-rules/开工前扫错误清单.md	01-core/rules/15-开工前扫错误清单.md	full	治重复踩坑
+Hana-company	10-rules/经验召回.md	01-core/rules/16-经验召回.md	full	治经验不召回
+Hana-company	10-rules/卡片规范.md	01-core/rules/17-卡片规范.md	full	
+Hana-company	10-rules/人物优先槽位.md	01-core/rules/18-人物优先槽位.md	full	人vs任务
+Hana-company	10-rules/域任务先走域链入口.md	01-core/rules/19-域任务先走域链入口.md	full	治跳过链路
+Hana-company	10-rules/资产仓库写权限边界.md	01-core/rules/20-资产仓库写权限边界.md	full	多仓只读可写边界
+Hana-company	10-rules/GitHub 代码获取规则.md	01-core/rules/21-GitHub代码获取规则.md	full	
+Hana-company	10-rules/中文思考规则.md	01-core/rules/22-中文思考规则.md	full	
+Hana-home	docs/ppt-layout-contract.md	60-patterns/演示-版式契约.md	full	
+Hana-home	docs/ppt-layout-closed-loop.md	60-patterns/演示-版式闭环.md	full	
+Hana-home	docs/ppt-narrative-skeleton.md	60-patterns/演示-叙事骨架.md	full	
+Hana-home	docs/hana-home-sync-plan.md	40-methods/资产同步计划.md	full	
+Hana-home	docs/calibration/output-capacity-20261022/README.md	40-methods/输出容量校准.md	full	
+Hana-company	15-training/20261022-外部赋能课程/04-子代理调度与编排机制.md	40-methods/子代理调度.md	full	
+Hana-company	15-training/20261022-外部赋能课程/06-工具选型与资产整合.md	40-methods/工具选型.md	full	
+Hana-company	15-training/20261022-外部赋能课程/09-韧性与错误恢复.md	40-methods/韧性与错误恢复.md	full	
