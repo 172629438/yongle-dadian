@@ -19,7 +19,7 @@
 | Python 库 `scrapling` | ✅ 已装 | 0.4.15 |
 | CLI | ✅ 可用 | `%USER_HOME%\AppData\Local\Programs\Python\Python312\Scripts\scrapling.exe` |
 | 浏览器内核 | ⚠️ 未下载 | `scrapling install --force` 卡在 storage.googleapis.com 超时（30s 断） |
-| 浏览器绕过方案 | ✅ 已验证 | 用 **`--real-chrome`** 驱动本机 Chrome（`C:\Program Files\Google\Chrome\Application\chrome.exe`） |
+| 浏览器绕过方案 | ✅ 已验证 | 用 **`--real-chrome`** 驱动本机 Chrome（填你本机 chrome.exe 的完整路径） |
 
 **结论：不需要下载内核**，本机 Chrome 直接顶用。这就是这台机器的标准姿势。
 
