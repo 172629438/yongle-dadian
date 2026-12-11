@@ -55,7 +55,7 @@
 | 8 | `90-ops/PROVENANCE.md` | `40-methods/出处可解析判据.md` | 原文 |
 | 9 | `40-tools/verify_claim.py` | `30-tools/verify_claim.py` | 原文 + 头部注释说明依赖 |
 | 10 | `40-tools/verify_write.py` | `30-tools/verify_write.py` | 原文 |
-| 11 | `00-identity/CAPABILITIES.md` | `01-core/能力边界自述范式.md` | 脱敏：具体任务名换成类别 |
+| 11 | `00-identity/CAPABILITIES.md` | **拒收**（整份是本机能力清单：宿主安装路径、凭据文件名、可执行文件位置）→ 方法归 `01-core/身份声明范式.md` 第三节 | 2026-12-11 复核后改判 |
 | 12 | `README.md`（收/不收判定） | `90-meta/收录判据（借自DSH-company）.md` | 摘录 |
 
 ---

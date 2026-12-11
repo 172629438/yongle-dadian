@@ -31,7 +31,7 @@ PATH_PATTERNS = [
 # 第二重：凭据 / 隐私模式
 SECRET_PATTERNS = [
     (r"sk-[A-Za-z0-9]{16,}", "API 密钥"),
-    (r"ghp_[A-Za-z0-9]{20,}", "GitHub token"),
+    (r"gh[pousr]_[A-Za-z0-9]{20,}", "GitHub token（ghp/gho/ghu/ghs/ghr 全形态）"),
     (r"github_pat_[A-Za-z0-9_]{20,}", "GitHub PAT"),
     (r"eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}", "JWT"),
     (r"-----BEGIN [A-Z ]*PRIVATE KEY-----", "私钥块"),
@@ -39,7 +39,16 @@ SECRET_PATTERNS = [
     (r"\b1[3-9]\d{9}\b", "手机号"),
     (r"\b\d{17}[\dXx]\b", "身份证号"),
     (r"base_token[^,\n]{0,10}[:=][^,\n]{8,}", "飞书 base token"),
+    # v2.10.5：凭据文件名。即使不写值，写出「token 在这个文件、是这个类型、scopes 是这些」
+    # 本身就是攻击面信息。2026-12-11 在 01-core/能力边界自述.md 里真撞到。
+    (r"(?i)(credentials|server-info|auth)\.(yaml|yml|json)", "凭据/会话文件名"),
+    (r"gho_|ghu_|ghs_|ghr_", "GitHub token 前缀"),
 ]
+
+# 凭据文件名检查的白名单：这几份文件本来就在讲「哪些文件属于凭据类」，
+# 命中是它们的职责，不是泄露。
+SECRET_SKIP_FILES = {"sanitization.md", "sanitization-appendix.md", "sanitize_check.py",
+                     "intake.py", "sanitization-report.md"}
 
 # 第三重：关键词分两级
 # BLOCK_KW 命中 = 必须处理（指向真客户、真账号、真机器）
@@ -92,7 +101,8 @@ def scan():
             for pat, label in PATH_PATTERNS:
                 for m in re.finditer(pat, text):
                     path_hits.append({"file": rel, "label": label, "hit": m.group(0)[:60]})
-            for pat, label in SECRET_PATTERNS:
+            skip_secret = os.path.basename(fn) in SECRET_SKIP_FILES
+            for pat, label in ([] if skip_secret else SECRET_PATTERNS):
                 for m in re.finditer(pat, text):
                     secret_hits.append({"file": rel, "label": label, "hit": m.group(0)[:40]})
             # 关键词：只记文件与次数，不记上下文（避免报告本身泄露）
