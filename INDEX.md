@@ -34,6 +34,7 @@
 | 完整案例 | `50-cases/` |
 | 可复用的结构 | `60-patterns/` |
 | 这个库自己的规矩 | `90-meta/editorial-principles.md` · `90-meta/sanitization.md` |
+| **换一个宿主时该改什么** | **`90-meta/通用性说明.md`** |
 | 外部一手方法论（12-factor / Anthropic / agents.md / 上下文工程） | **`70-external/`** |
 | 全网有哪些技能库可装 | `70-external/外部技能库清单.md` |
 | 该用哪种工作流形状（五种模式） | `70-external/anthropic-agent-workflows.md` |
