@@ -1,7 +1,7 @@
 # 12-Factor Agents
 
 > **来源**：HumanLayer · Dex Horthy · https://github.com/humanlayer/12-factor-agents
-> **许可**：内容 CC BY-SA 4.0 / 代码 Apache 2.0（与本库同许可，见 LICENSE）
+> **许可**：内容 CC BY-SA 4.0（本库文档同为 CC BY-SA 4.0）/ 代码 Apache 2.0（本库代码用 MIT，**不同**）
 > **收录方式**：**提炼，非全文转载**。12 条原则的标题为原文；每条下的解读是本库作者的判读，并标注它解决了什么问题。
 > **原文性质**：作者自述「访谈过 100+ 个想把产品做得更 agentic 的 SaaS 团队」后的收敛，命名致敬 12-Factor Apps。
 

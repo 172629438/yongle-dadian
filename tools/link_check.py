@@ -19,8 +19,11 @@ INDEX_FILES = ["INDEX.md", "README.md", "QUICKSTART.md", "CONTRIBUTING.md"]
 SKIP_DIRS = {".git", "__pycache__", "_inbox", "node_modules"}
 
 # 行内代码里的路径：`xxx.md` / `xxx/` / `xxx.py`
-CODE_PATH = re.compile(r"`([A-Za-z0-9_\-./\u4e00-\u9fff]+\.(?:md|py|json|yaml|yml))`")
+CODE_PATH = re.compile(r"`([A-Za-z0-9_\-./\u4e00-\u9fff]+\.(?:md|py|json|yaml|yml|txt|js|mjs))`")
 DIR_PATH = re.compile(r"`([A-Za-z0-9_\-/\u4e00-\u9fff]+/)`")
+# v2 补：含斜杠但无扩展名的裸路径（如 `40-methods/methodology`）。
+# 盲区来源：2026-12-11 的只读复核指出，INDEX 里一处真断链因为不带 .md 而永远抓不到。
+SLASH_PATH = re.compile(r"`([A-Za-z0-9_\-./\u4e00-\u9fff]*/[A-Za-z0-9_\-./\u4e00-\u9fff]+)`")
 
 
 def norm(p):
@@ -46,7 +49,7 @@ def check_links():
             continue
         with open(fp, encoding="utf-8") as f:
             text = f.read()
-        refs = set(CODE_PATH.findall(text)) | set(DIR_PATH.findall(text))
+        refs = set(CODE_PATH.findall(text)) | set(DIR_PATH.findall(text)) | set(SLASH_PATH.findall(text))
         for r in refs:
             r = norm(r)
             if not r or r.startswith("http"):

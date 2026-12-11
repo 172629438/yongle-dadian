@@ -1,10 +1,12 @@
 # 上下文工程 · 你唯一能直接控制的接口
 
 > **来源**：HumanLayer《12-Factor Agents》Factor 3「Own your context window」
-> **旁证**（多个独立来源收敛，按本库规则「两个独立来源收敛 = 提高可信度」）：
-> - Anthropic《Effective context engineering for AI agents》
-> - Simon Willison《Agentic Engineering Patterns》
-> - Karpathy 2025-06 关于 context engineering 的公开表述（12-factor 原文引作旁证）
+> **旁证**（多个独立来源收敛，按本库规则「两个独立来源收敛 = 提高可信度」）：Anthropic《Effective context engineering for AI agents》· Simon Willison《Agentic Engineering Patterns》· Karpathy 2025-06 公开表述
+> **一手链接**：
+> - 12-Factor Agents Factor 3：https://github.com/humanlayer/12-factor-agents/blob/main/content/factor-03-own-your-context-window.md
+> - Anthropic《Effective context engineering for AI agents》：https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+> - Simon Willison《Agentic Engineering Patterns》：https://simonwillison.net/guides/agentic-engineering-patterns/
+> - Karpathy 公开表述：https://x.com/karpathy/status/1937902205765607626
 > **收录方式**：**提炼 + 判读**，不转载全文。
 
 ---
