@@ -1,7 +1,7 @@
 # 脱敏报告 · Sanitization Report
 
 > **本文件为生成物 · 原创。** 由 `tools/sanitize_check.py` 自动生成，不手改。
-> 生成：2026-12-11 · 脚本：`tools/sanitize_check.py`
+> 生成：2026-12-12 · 脚本：`tools/sanitize_check.py`
 > 扫描文件：**131** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
 > **自指排除**：本报告与两个检查脚本自身不计入统计——它们必然包含被检查的词。
 
