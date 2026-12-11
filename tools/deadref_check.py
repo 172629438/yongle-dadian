@@ -24,7 +24,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(ROOT, "90-meta", "deleted-files.txt")
 SKIP_DIRS = {".git", "__pycache__", "node_modules"}
 # 判定记录类文件本来就该提到被删的东西
-EXEMPT_FILES = {"deleted-files.txt", "逐份复核表.md", "intake-log.md", "sanitization-report.md"}
+EXEMPT_FILES = {"deleted-files.txt", "逐份复核表.md", "intake-log.md", "sanitization-report.md",
+                "删节补录.md"}
 
 
 def load_ledger():
