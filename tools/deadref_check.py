@@ -28,15 +28,26 @@ EXEMPT_FILES = {"deleted-files.txt", "逐份复核表.md", "intake-log.md", "san
 
 
 def load_ledger():
+    """返回 [(old, new_or_None)]。`a -> b` 表示改名，其余表示删除。"""
     if not os.path.exists(LEDGER):
         return []
+    out = []
     with io.open(LEDGER, encoding="utf-8") as f:
-        return [l.strip() for l in f if l.strip() and not l.startswith("#")]
+        for l in f:
+            l = l.strip()
+            if not l or l.startswith("#"):
+                continue
+            if "->" in l:
+                old, new = [x.strip() for x in l.split("->", 1)]
+                out.append((old, new))
+            else:
+                out.append((l, None))
+    return out
 
 
 def add(name):
-    names = load_ledger()
-    if name in names:
+    items = load_ledger()
+    if any(o == name for o, _ in items):
         print(f"已在台账里：{name}")
         return 0
     with io.open(LEDGER, "a", encoding="utf-8", newline="\n") as f:
@@ -73,15 +84,19 @@ def main():
                 continue
             # 已人工判定为「来源出处」的，在文件里加 <!-- deadref-ok: 名称 --> 即可跳过
             okmarks = set(re.findall(r"deadref-ok:\s*([^>]+?)\s*-->", t))
-            for name in deleted:
-                if name in okmarks:
+            for old, new in deleted:
+                if old in okmarks:
                     continue
                 # 文件名本身含该名称（如「能力图谱-company版」中的「能力图谱」）→ 不是引用
-                if name in rel:
+                if old in rel:
                     continue
                 # 名称后面紧跟 - 的（如「能力图谱」命中「能力图谱-company版」）算子串误报
-                if re.search(re.escape(name) + r"(?!-)", t):
-                    hits.append((rel, name))
+                if not re.search(re.escape(old) + r"(?!-)", t):
+                    continue
+                # 改名类：只要文中也出现了新名，就算已更新到位
+                if new and new in t:
+                    continue
+                hits.append((rel, f"{old} -> {new}" if new else old))
 
     print(f"台账 {len(deleted)} 个已删文件名，命中 {len(hits)} 处")
     for rel, name in hits:

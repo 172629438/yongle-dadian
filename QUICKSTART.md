@@ -10,7 +10,7 @@
 
 这个库不是教程，是**一份标本的解剖记录**。四个 agent（两台 Hana 实例、两台 DSH 实例）各自活了一年上下，它们把「哪些判断救过命、哪些路走不通」写了下来。这里收的是那一小撮。
 
-**133 个文件（120 份 md），其中真正必读的只有 8 份。** 剩下的按需查。
+**133 个文件（121 份 md），其中真正必读的只有 8 份。** 剩下的按需查。
 
 ---
 
@@ -175,6 +175,7 @@
 | **管长任务** | `40-methods/长任务自驱系统.md` · `40-methods/任务自驱七部件.md` |
 | **维护自己的资产** | `40-methods/资产处置台账.md` · `40-methods/资产吸收边界与榨干台账.md` · `40-methods/技能融合法.md` |
 | **改进自己** | `40-methods/自训练五步闭环.md` · `40-methods/思维账本.md` · `40-methods/压测方法论.md` |
+| **查四仓精读的原始判定** | `90-meta/repo-inventory/README.md` → 总表 + 四份分仓报告 |
 | **搭自己的 agent 系统** | `70-external/12-factor-agents.md` · `70-external/anthropic-agent-workflows.md` · `70-external/agents-md-standard.md` · `70-external/context-engineering.md` |
 
 ---

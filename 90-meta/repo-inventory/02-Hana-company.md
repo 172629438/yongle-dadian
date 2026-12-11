@@ -126,7 +126,7 @@
 | 源 | 去向 |
 |---|---|
 | `00-identity/AGENT-CONFIG.md` | `01-core/运行时配置范式.md`（脱敏：`旧命名空间占位符` → `%AGENT_HOME%`） |
-| `00-identity/path-registry.md` | `01-core/路径符号化.md` |
+| `00-identity/path-registry.md` | **拒收**（整份是本机路径注册表，含真实盘符与项目名）→ 方法归 `90-meta/通用性说明.md` 第二节 |
 
 ### `40-methods/`（14）
 
