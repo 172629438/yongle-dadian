@@ -1,10 +1,8 @@
-<!--
-来源仓：DSH-company
-原路径：40-tools/verify_write.py
-收录日期：2026-12-10
-收录方式：full
-脱敏：1 类 / 2 处已替换
--->
+# 来源仓：DSH-company
+# 原路径：40-tools/verify_write.py
+# 收录日期：2026-12-10
+# 收录方式：full
+# 脱敏：1 类 / 2 处已替换
 
 # -*- coding: utf-8 -*-
 """verify_write.py — 写操作结果验证器（M3 · GAP-20261028-001 / verification.write-result-unverified）

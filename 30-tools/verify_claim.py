@@ -1,10 +1,8 @@
-<!--
-来源仓：DSH-company
-原路径：40-tools/verify_claim.py
-收录日期：2026-12-10
-收录方式：full
-脱敏：无命中
--->
+# 来源仓：DSH-company
+# 原路径：40-tools/verify_claim.py
+# 收录日期：2026-12-10
+# 收录方式：full
+# 脱敏：无命中
 
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-

@@ -72,14 +72,24 @@ def blocked(text):
     return [p for p in BLOCK_PATTERNS if re.search(p, text)]
 
 
-HEADER = """<!--
-来源仓：{repo}
-原路径：{src}
-收录日期：{day}
-收录方式：{mode}
-脱敏：{sanit}
--->
-"""
+def make_header(dst, repo, src, day, mode, sanit):
+    """按目标文件扩展名选头格式。
+
+    曾经所有文件都用 HTML 注释头，结果两个 .py 工具一跑就 SyntaxError——
+    中文冒号进了代码。**文档与代码不能用同一种注释语法。**
+    """
+    fields = [("来源仓", repo), ("原路径", src), ("收录日期", day),
+              ("收录方式", mode), ("脱敏", sanit)]
+    ext = os.path.splitext(dst)[1].lower()
+    if ext == ".py":
+        prefix = "# "
+    elif ext in (".js", ".mjs", ".cjs", ".ts"):
+        prefix = "// "
+    else:
+        prefix = None
+    if prefix:
+        return "\n".join(f"{prefix}{k}：{v}" for k, v in fields) + "\n\n"
+    return "<!--\n" + "\n".join(f"{k}：{v}" for k, v in fields) + "\n-->\n\n"
 
 
 def main():
@@ -147,9 +157,9 @@ def main():
                            "hits": sanit_note, "bytes": len(raw.encode("utf-8"))})
             continue
 
-        header = HEADER.format(repo=s["repo"], src=s["src"], day=date.today().isoformat(),
-                               mode=s["mode"], sanit=sanit_note)
-        out = header + "\n" + text
+        header = make_header(s["dst"], s["repo"], s["src"], date.today().isoformat(),
+                             s["mode"], sanit_note)
+        out = header + text
 
         dst_path = os.path.join(ROOT, s["dst"].replace("/", os.sep))
         os.makedirs(os.path.dirname(dst_path), exist_ok=True)

@@ -156,3 +156,12 @@
 | vision-analysis | Code generation, document parsing, tasks not involving images |
 | web-design-guidelines | Creating new designs (use frontend-design), simple styling tweaks, non-web platforms |
 | world-model | Simple tasks not needing modeling, deterministic tasks with known input-output mapping, daily decisions |
+
+> **编者注（复核时补）**
+>
+> 这份表是某台机器 144 个技能的 NOT-for 对照，**由脚本按日巡检自动生成**（原文第 2 行自述）。
+> 两条使用提醒：
+> 1. **格式可抄，内容不必全信**——技能名是你装的那批才有效，不装就没有对应条目。
+> 2. 真正的价值在**列这个概念**：「NOT for」比「能做什么」更能防误用。给自己的技能库建一份同样格式的表，比抄这份表有用。
+>
+> 判据：一个技能的 NOT-for 写不出三条，说明它的边界还没想清。
