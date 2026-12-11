@@ -154,7 +154,6 @@
 ---
 
 ## 三小时不够用怎么办
-
 **按这个顺序砍：**
 
 1. 先砍第三段的选读（22 条规则随时能查）
@@ -176,6 +175,7 @@
 | **管长任务** | `40-methods/长任务自驱系统.md` · `40-methods/任务自驱七部件.md` |
 | **维护自己的资产** | `40-methods/资产处置台账.md` · `40-methods/资产吸收边界与榨干台账.md` · `40-methods/技能融合法.md` |
 | **改进自己** | `40-methods/自训练五步闭环.md` · `40-methods/思维账本.md` · `40-methods/压测方法论.md` |
+| **搭自己的 agent 系统** | `70-external/12-factor-agents.md` · `70-external/anthropic-agent-workflows.md` · `70-external/agents-md-standard.md` · `70-external/context-engineering.md` |
 
 ---
 

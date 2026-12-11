@@ -34,6 +34,11 @@
 | 完整案例 | `50-cases/` |
 | 可复用的结构 | `60-patterns/` |
 | 这个库自己的规矩 | `90-meta/editorial-principles.md` · `90-meta/sanitization.md` |
+| 外部一手方法论（12-factor / Anthropic / agents.md / 上下文工程） | **`70-external/`** |
+| 全网有哪些技能库可装 | `70-external/外部技能库清单.md` |
+| 该用哪种工作流形状（五种模式） | `70-external/anthropic-agent-workflows.md` |
+| 怎么给项目写 AGENTS.md | `70-external/agents-md-standard.md` |
+| 上下文该怎么喂 | `70-external/context-engineering.md` |
 
 ---
 
@@ -86,6 +91,23 @@
 
 ---
 
+## 70-external 的全貌（6 份）
+
+**只有四份是方法，另两份是导航。**
+
+| 文件 | 一句话 |
+|---|---|
+| `12-factor-agents.md` | 生产级 agent 的 12 条工程原则，作者访谈 100+ 团队后的收敛 |
+| `anthropic-agent-workflows.md` | workflow vs agent 的分界 + 五种模式的「何时用」 |
+| `agents-md-standard.md` | 60k+ 项目在用的指令文件标准 + 一份可直接抄的模板 |
+| `context-engineering.md` | 上下文是接口不是容器；三方收敛的三条判据 |
+| `外部技能库清单.md` | 全网技能库导航 + 从 4000 个里挑的四道筛 |
+| `README.md` | 三道收录门：一手 / 有判据 / 不重复 |
+
+收录判据与剔除理由见 `90-meta/external-sources.md`（21 个来源逐个判定，收录率 19%）。
+
+---
+
 ## 这个库不收录什么
 
 - **具体业务数据**（电价、负荷、财务、合同）——脱敏红线
@@ -103,4 +125,4 @@ python tools/sanitize_check.py                       # 脱敏三重检查
 python -c "import glob;print(len(glob.glob('**/*.md',recursive=True)))"   # 文件数
 ```
 
-当前：126 个 md · 4 个脚本 · 脱敏三重全绿（路径 0 / 凭据 0 / 必挡词 0）。
+当前：119 个 md · 5 个脚本 · 脱敏三重全绿（路径 0 / 凭据 0 / 必挡词 0）。

@@ -1,8 +1,8 @@
 # 脱敏报告 · Sanitization Report
 
 > **本文件为生成物 · 原创。** 由 `tools/sanitize_check.py` 自动生成，不手改。
-> 生成：2026-12-10 · 脚本：`tools/sanitize_check.py`
-> 扫描文件：**139** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
+> 生成：2026-12-11 · 脚本：`tools/sanitize_check.py`
+> 扫描文件：**127** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
 > **自指排除**：本报告与两个检查脚本自身不计入统计——它们必然包含被检查的词。
 
 ## 第一重 · 路径白名单
@@ -17,7 +17,7 @@
 
 **必挡级：0 命中。** 无客户名、无账号、无机名。
 
-保留级：124 个文件含仓名或平台名（来源可追，允许保留）。
+保留级：103 个文件含仓名或平台名（来源可追，允许保留）。
 
 | 文件 | 保留词（次数） |
 |---|---|
@@ -30,28 +30,28 @@
 | `40-methods/资产吸收边界与榨干台账.md` | Hana-home×5 · Hana-company×5 · DSH-home×1 · DSH-company×3 |
 | `40-methods/长任务自驱系统-v2融合.md` | Hana-home×1 · Hana-company×2 · DSH-home×5 · DSH-company×6 |
 | `90-meta/repo-inventory/01-Hana-home.md` | Hana-home×3 · DSH-home×2 · DSH-company×2 · hanako×6 · 金轮×1 |
-| `50-cases/用户画像写法.md` | Hana-company×1 · hanako×10 · 金轮×2 |
 | `60-patterns/一页定位法.md` | Hana-company×1 · hanako×10 · 金轮×2 |
 | `90-meta/repo-inventory/02-Hana-company.md` | Hana-home×1 · Hana-company×2 · DSH-home×7 · DSH-company×3 |
 | `90-meta/intake-log.md` | Hana-home×1 · Hana-company×3 · DSH-home×3 · DSH-company×4 · 金轮×1 |
 | `90-meta/specs-batch3.txt` | Hana-home×3 · Hana-company×2 · DSH-home×3 · DSH-company×3 · hanako×1 |
 | `01-core/运行时配置范式.md` | Hana-company×1 · hanako×7 · 金轮×3 |
 | `10-skills/技能装什么不装什么.md` | Hana-home×5 · Hana-company×2 · DSH-home×4 |
-| `40-methods/修复台账法.md` | Hana-home×1 · Hana-company×1 · DSH-home×1 · DSH-company×1 · hanako×6 |
 | `40-methods/资产同步机制.md` | Hana-home×4 · hanako×5 · 金轮×1 |
 | `40-methods/长任务自驱系统.md` | Hana-home×1 · Hana-company×2 · DSH-home×4 · DSH-company×1 · hanako×2 |
 | `01-core/rules/20-资产仓库写权限边界.md` | Hana-home×3 · Hana-company×4 · DSH-home×1 · DSH-company×1 |
 | `90-meta/specs-batch4.txt` | Hana-company×6 · DSH-home×1 · DSH-company×2 |
 | `40-methods/记忆分层架构.md` | Hana-home×1 · hanako×7 |
-| `40-methods/自我对标13模块.md` | Hana-company×1 · hanako×2 · 金轮×3 |
-| `40-methods/记忆系统认知.md` | Hana-home×1 · hanako×5 |
-| `20-experience/经验库怎么建.md` | Hana-home×1 · Hana-company×2 · DSH-home×1 · DSH-company×1 |
 | `40-methods/工具选型.md` | Hana-company×1 · hanako×4 |
-| `40-methods/知识层索引编排.md` | DSH-company×1 · hanako×3 · 金轮×1 |
-| `50-cases/pinned样本.md` | Hana-home×1 · hanako×3 · 金轮×1 |
 | `50-cases/人格样本-公开版.md` | Hana-company×1 · 金轮×4 |
 | `50-cases/人格样本-金轮.md` | Hana-company×1 · 金轮×4 |
-| … | 其余 94 个 |
+| `90-meta/repo-inventory/04-DSH-company.md` | Hana-company×1 · DSH-home×1 · DSH-company×3 |
+| `README.md` | Hana-home×1 · Hana-company×1 · DSH-home×1 · DSH-company×1 |
+| `01-core/能力边界自述.md` | DSH-company×1 · hanako×3 |
+| `01-core/路径符号化.md` | Hana-company×1 · 金轮×3 |
+| `30-tools/verify_write.py` | DSH-company×1 · hanako×3 |
+| `40-methods/记忆与知识工程.md` | Hana-company×1 · hanako×3 |
+| `60-patterns/agentic-工程模式.md` | Hana-home×1 · Hana-company×1 · 金轮×2 |
+| … | 其余 73 个 |
 
 **这些一律保留**：编辑原则第七条要求来源可追。删了仓名，读者就不知道这份判据是谁的经验。
 
@@ -64,4 +64,4 @@
 | 路径白名单 | 0 | 通过 |
 | 内容正则 | 0 | 通过 |
 | 必挡关键词 | 0 | 通过 |
-| 保留关键词 | 124 | 允许保留（来源可追） |
+| 保留关键词 | 103 | 允许保留（来源可追） |

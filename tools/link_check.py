@@ -98,6 +98,7 @@ def check_provenance():
                 head = f.read(1200)
             if ("来源仓" not in head and "本文件为原创" not in head
                     and "本文件为生成物" not in head
+                    and "**来源**" not in head
                     and "来源：" not in head and "本技能" not in head):
                 no_src.append(rel)
     return total, no_src
