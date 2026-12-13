@@ -71,7 +71,7 @@ SKIP_DIRS = {".git", "__pycache__", "node_modules", "_inbox"}
 SKIP_FILES = {
     "sanitize_check.py", "intake.py", "sanitization-report.md",
     "desensitize_pass2.py",   # 二轮脱敏的替换表
-    "import_source.py",       # 源库路径与路径正则
+    "import_source.py",       # 路径正则（硬编码路径已于 2026-12-13 改走 YD_REPOS_DIR）
     "build_provenance.py",    # read_vault 的单编号/双编号处理正则
     # diff_by_text.py / compare_company.py 2026-12-13 已撤豁免：
     # 它们原来只因为「含源库路径」被豁免，而路径已改走 YD_REPOS_DIR，理由不再成立。
