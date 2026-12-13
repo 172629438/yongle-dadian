@@ -131,7 +131,7 @@ python tools/verify_remote.py
 | 文件总数 | 201 | 2026-12-13（补录后 + stats.py） |
 | md | 161 | 2026-12-13（补录后） |
 | py | 26 | 2026-12-13（补录后 + stats.py） |
-| tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
+| tools/ 下检查器 | 25（逐个清单见 `tools/README.md`，**此处不列名**——曾经列了名字，然后新增脚本时忘了同步， 20 这个数就停在那里不再动）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（巡检修正） |
 
 当前实测：161 个 md / 201 文件 / 26 个 py / 25 个检查器。
 
