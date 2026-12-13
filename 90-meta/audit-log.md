@@ -35,6 +35,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 2026-12-13 | 🟡 | 修既成漂移：md 数字四版本统一、台账检查器 3→6、tools/README 补全 8 脚本 | 4 文件 | selfcheck/run_all 全绿 | 历史批次记录不回改，另立「当前实测」锚点
 2026-12-13 | 🟡 | 加 commit-msg hook 校验提交信息三要素 | 2 文件 | sh -n exit=0；本提交经其放行 | AUTONOMY 第三节的技术实现
 2026-12-13 | 🔴 | 删 971.7MB git 备份 + 删 Program Files junction | 2 处 | fsck exit=0；target exe 仍在 | 库主人当日「你看着办」授权；删前已证新仓库健康
+2026-12-13 | 🟡 | 按经验收录复核意见修正：结论反转 1 处、误剔 3 条、数字行 10 份 | 15 文件 | compare_source 实跑；fix_counts 全量校准；run_all 全绿 | 复核 thread subagent-1797168803797-td3mz0，6 条判定 2 成立 3 部分成立 1 不可验
 ```
 
 ## 待办（机制层面，尚未做）
