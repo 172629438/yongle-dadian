@@ -70,16 +70,29 @@ def main():
         only_remote = sorted(set(b) - set(a))
         diff = sorted(k for k in set(a) & set(b) if a[k] != b[k])
 
+        # 字节不同的，再跑一次文本模式：换行归一后如果一致，就不算内容差
+        text_diff, eol_only = [], []
+        if diff:
+            at, bt = snap(ROOT, True), snap(target, True)
+            for k in diff:
+                if at.get(k) == bt.get(k):
+                    eol_only.append(k)
+                else:
+                    text_diff.append(k)
+
         res = {
             "repo": repo, "branch": args.branch,
             "local": len(a), "remote": len(b),
             "only_local": only_local,
             "only_remote": only_remote,
             "content_diff": diff,
+            "eol_only": len(eol_only),
+            "real_diff": text_diff,
         }
         print(json.dumps(res, ensure_ascii=False, indent=1))
-        ok = not only_local and not only_remote and not diff
-        print("REMOTE_EQ_LOCAL:", ok)
+        ok = not only_local and not only_remote and not text_diff
+        print("REMOTE_EQ_LOCAL:", ok,
+              f"（字节差 {len(diff)} 个，换行归一后一致 {len(eol_only)} 个，真差 {len(text_diff)} 个）")
         return 0 if ok else 1
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
