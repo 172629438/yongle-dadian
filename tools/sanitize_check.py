@@ -72,14 +72,19 @@ SKIP_FILES = {
     "sanitize_check.py", "intake.py", "sanitization-report.md",
     "desensitize_pass2.py",   # 二轮脱敏的替换表
     "import_source.py",       # 源库路径与路径正则
-    "build_provenance.py",    # 源库路径
-    "diff_by_text.py",        # 源库路径
-    "compare_company.py",     # 源库路径
+    "build_provenance.py",    # read_vault 的单编号/双编号处理正则
+    # diff_by_text.py / compare_company.py 2026-12-13 已撤豁免：
+    # 它们原来只因为「含源库路径」被豁免，而路径已改走 YD_REPOS_DIR，理由不再成立。
+    "check_exempt_kw.py",     # 它必须包含 BLOCK_KW 词表才能检查别人——与本条第一句同理
 }
 
 # 报告里展示命中片段时先掩码，否则报告本身会把泄漏串写进库
+# 2026-12-13 补：原来只 mask 旧命名空间，**账号名没 mask**——
+# 结果报告里写了「验证记录.md 含 <账号>×1」，把账号名写进了报告。
+# 是 check_exempt_kw.py 上线后扫出来的（新规上线十分钟内抓到第三处）。
 MASK = [
-    ("%HANAKO%", "[旧命名空间]")
+    ("%HANAKO%", "[旧命名空间]"),
+    ("172629438", "[账号]"),
 ]
 
 

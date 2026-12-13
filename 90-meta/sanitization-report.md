@@ -2,7 +2,7 @@
 
 > **本文件为生成物 · 原创。** 由 `tools/sanitize_check.py` 自动生成，不手改。
 > 生成：2026-12-13 · 脚本：`tools/sanitize_check.py`
-> 扫描文件：**174** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
+> 扫描文件：**176** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
 > **自指排除**：本报告与两个检查脚本自身不计入统计——它们必然包含被检查的词。
 
 ## 第一重 · 路径白名单
@@ -15,13 +15,9 @@
 
 ## 第三重 · 关键词逐文件（人工复核清单）
 
-**必挡级：1 个文件命中客户名 / 账号 / 机器名。**
+**必挡级：0 命中。** 无客户名、无账号、无机名。
 
-| 文件 | 命中词（次数） |
-|---|---|
-| `90-meta/验证记录.md` | 172629438×1 |
-
-保留级：127 个文件含仓名或平台名（来源可追，允许保留）。
+保留级：129 个文件含仓名或平台名（来源可追，允许保留）。
 
 | 文件 | 保留词（次数） |
 |---|---|
@@ -47,6 +43,7 @@
 | `90-meta/specs-batch4.txt` | Hana-company×6 · DSH-home×1 · DSH-company×2 |
 | `20-experience/模型协作.md` | Hana-home×2 · hanako×6 |
 | `40-methods/记忆分层架构.md` | Hana-home×1 · hanako×7 |
+| `20-experience/动作索引.md` | hanako×7 |
 | `20-experience/数据与系统工程.md` | Hana-home×2 · hanako×5 |
 | `20-experience/输出质量与验证.md` | Hana-home×2 · hanako×5 |
 | `20-experience/代码审查.md` | Hana-home×2 · hanako×4 |
@@ -54,8 +51,7 @@
 | `40-methods/工具选型.md` | Hana-company×1 · hanako×4 |
 | `50-cases/人格样本-公开版.md` | Hana-company×1 · 金轮×4 |
 | `50-cases/人格样本-金轮.md` | Hana-company×1 · 金轮×4 |
-| `90-meta/精读记录-20261213.md` | Hana-home×1 · Hana-company×1 · DSH-home×1 · DSH-company×1 · 金轮×1 |
-| … | 其余 97 个 |
+| … | 其余 99 个 |
 
 **这些一律保留**：编辑原则第七条要求来源可追。删了仓名，读者就不知道这份判据是谁的经验。
 
@@ -67,5 +63,5 @@
 |---|---:|---|
 | 路径白名单 | 0 | 通过 |
 | 内容正则 | 0 | 通过 |
-| 必挡关键词 | 1 | 需修 |
-| 保留关键词 | 127 | 允许保留（来源可追） |
+| 必挡关键词 | 0 | 通过 |
+| 保留关键词 | 129 | 允许保留（来源可追） |
