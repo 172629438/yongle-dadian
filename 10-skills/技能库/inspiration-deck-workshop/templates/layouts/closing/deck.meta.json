@@ -1,0 +1,9 @@
+{
+  "id": "layout-closing",
+  "name": "结束页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "closing",
+  "hasSpeakerNotes": true
+}

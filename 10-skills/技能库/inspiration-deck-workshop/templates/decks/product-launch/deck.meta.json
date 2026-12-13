@@ -1,0 +1,9 @@
+{
+  "id": "product-launch",
+  "name": "产品发布",
+  "ratio": "16:9",
+  "theme": "platinum-launch",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["platinum-launch", "black-gold-stage"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "layout-timeline",
+  "name": "时间线",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "timeline",
+  "hasSpeakerNotes": true
+}

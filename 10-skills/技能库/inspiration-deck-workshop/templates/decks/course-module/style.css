@@ -1,0 +1,41 @@
+.editorial-page {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--accent) 10%, transparent), transparent 36%),
+    var(--bg);
+}
+
+.lesson-frame {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 28px;
+}
+
+.quote-rule {
+  border-left: 5px solid var(--accent);
+  padding-left: 22px;
+  font-size: 30px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.lesson-frame strong {
+  color: var(--accent);
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.lesson-frame h3 {
+  margin-top: 0;
+}
+
+.lesson-tag {
+  display: inline-flex;
+  width: fit-content;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 12px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 850;
+}

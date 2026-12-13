@@ -1,0 +1,9 @@
+{
+  "id": "business-report",
+  "name": "项目汇报",
+  "ratio": "16:9",
+  "theme": "signal-dashboard",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["signal-dashboard", "executive-ink"]
+}

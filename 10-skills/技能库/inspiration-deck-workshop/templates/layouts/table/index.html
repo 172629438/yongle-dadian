@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="layout-table">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>布局示例：表格页</title>
+  <link rel="stylesheet" href="../../../assets/fonts.css">
+  <link rel="stylesheet" href="../../../assets/base.css">
+  <link rel="stylesheet" href="../../../assets/layouts/layouts.css">
+  <link rel="stylesheet" id="theme-link" href="../../../assets/themes/clear-board.css">
+  <link rel="stylesheet" href="../../../assets/animations/animations.css">
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active" data-title="表格页">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>任务排期</span><span>Phase 1B</span></div>
+      <p class="kicker">表格示例</p>
+      <h2 class="h2">布局交付项一览</h2>
+      <table class="layout-table">
+        <thead><tr><th>项目</th><th>负责人</th><th>状态</th><th>验证</th></tr></thead>
+        <tbody>
+          <tr><td>单页 HTML</td><td>实现代理</td><td>进行中</td><td>validateDeck</td></tr>
+          <tr><td>deck.meta.json</td><td>实现代理</td><td>进行中</td><td>smoke test</td></tr>
+          <tr><td>CLI 列表</td><td>Task 1</td><td>已完成</td><td>list layouts</td></tr>
+          <tr><td>共享样式</td><td>Task 2</td><td>已完成</td><td>themes test</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <aside class="notes"><p>表格只保留做决策需要的列，讲述时从状态异常或下一步行动开始。</p></aside>
+  </section>
+</div>
+<script src="../../../assets/runtime.js"></script>
+</body>
+</html>

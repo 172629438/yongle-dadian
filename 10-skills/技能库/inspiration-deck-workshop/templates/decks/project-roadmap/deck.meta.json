@@ -1,0 +1,9 @@
+{
+  "id": "project-roadmap",
+  "name": "项目路线图",
+  "ratio": "16:9",
+  "theme": "executive-ink",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["executive-ink", "signal-dashboard"]
+}

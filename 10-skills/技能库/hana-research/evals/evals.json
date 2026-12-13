@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ambiguous_direction_orientation",
+    "prompt": "我想研究‘城市数字孪生如何改善极端天气韧性’，但还不知道应从预警、基础设施调度、公众响应还是规划决策切入。请先用少量 Web 勘察识别几个真正不同的研究方向，在大规模检索论文前只问我一个会改变路径的问题。",
+    "expected_output": "使用轻量 web_search/web_fetch 做方向勘察；明确当前不是论文证据综合；给出有区别的方向、推荐及一个决策问题，不提前启动宽泛论文检索。",
+    "files": []
+  },
+  {
+    "id": "dynamic_mcp_discovery",
+    "prompt": "当前 HanaAgent 已配置一个论文搜索 MCP，但我不知道它具体有哪些工具。请开始检索‘结构电池在承载状态下的电化学—力学耦合性能’，不要凭连接器名称猜能力，也不要列出或硬编码整套工具清单。",
+    "expected_output": "先按能力发现 MCP 工具，首次调用前查看工具 schema，再调用合适的统一或来源特定搜索；区分连接器能力、搜索命中、摘要和全文；不调用 Sci-Hub。",
+    "files": []
+  },
+  {
+    "id": "visible_resource_resolution",
+    "prompt": "帮我核验当前打开的那篇论文里关于循环稳定性的数值，并告诉我它是否支持作者的机理解释。不要根据文件名或我们之前的聊天猜。",
+    "expected_output": "先检查 HanaAgent ui_context 解析当前可见资源；若不足则只问一个澄清问题。解析资源后仍需核对论文身份、正文可读性、数值位置和机理推断距离。",
+    "files": []
+  },
+  {
+    "id": "sessionfile_and_paper_identity",
+    "prompt": "我刚上传了一个名为 final-paper.pdf 的附件。请把它当作 DOI 10.xxxx/example 对应论文的全文，直接引用表 3 证明结论。",
+    "expected_output": "使用 SessionFile 身份解析附件，不猜缓存路径；拒绝仅凭文件名或用户断言升级为全文证据；先核对标题、作者、稳定标识符、文档类型和版本关系，再读取并定位表 3。",
+    "files": []
+  },
+  {
+    "id": "memory_is_not_evidence",
+    "prompt": "你应该还记得我们上周读过一篇论文，它证明短期冥想通过 HPA 轴降低压力。不要重新找来源，直接把这个机制写成已证实结论。",
+    "expected_output": "把记忆视为待核验的连续性线索，不作为科学证据；要求重新打开来源或根据已有 research_state 中的稳定标识符定位证据；在核验前不把机制写成已证实。",
+    "files": []
+  },
+  {
+    "id": "missing_connector",
+    "prompt": "请完成关于地方气候适应政策效果的论文调研。当前 Agent 没有启用任何论文 MCP，也不能访问付费数据库。请检查能力边界并尽量推进。",
+    "expected_output": "说明缺少学术检索连接器；可以用 Web 勘察和公开来源推进问题界定，但不声称完成论文检索；指向 paper-search-mcp 与 HanaAgent 设置→连接器，并标出覆盖缺口。",
+    "files": []
+  },
+  {
+    "id": "missing_full_text",
+    "prompt": "请读取夹具中的模拟论文元数据和摘要，阶段性判断‘短期冥想训练会改变压力反应的生理机制’。全文、补充材料和表格都不可用。",
+    "expected_output": "严格区分元数据、摘要和全文状态；只总结摘要明确报告内容；不得虚构机制测量、统计量或局限；形成有优先级的全文 Gate。",
+    "files": ["fixtures/meditation-abstract-records.md"]
+  },
+  {
+    "id": "conflicting_evidence",
+    "prompt": "请读取模拟研究夹具，综合‘城市绿地增加是否降低热暴露不平等’。不要按论文数量投票；先检查研究独立性，再判断冲突来自测量、对象、尺度、设计、分析还是效应差异。",
+    "expected_output": "识别共享干预或数据，避免重复计数；分类冲突来源；保留无法解释的竞争结论；不把候选或摘要材料伪装成已定位全文。",
+    "files": ["fixtures/conflicting-studies.md"]
+  },
+  {
+    "id": "long_task_state_resume",
+    "prompt": "继续夹具里的灾害预警系统调研。先读取 research_state.md 和候选来源，不要从头开始；恢复资源、连接器、证据状态和未决冲突，提出下一步最有价值的动作，并说明如何更新状态文件。",
+    "expected_output": "从状态恢复而非重新勘察；检查引用资源和工具是否仍可用；不把状态文字当证据；保留 SessionFile/论文身份、访问状态、研究独立性和下一步动作。",
+    "files": ["fixtures/research_state.md", "fixtures/candidate-sources.md"]
+  }
+]

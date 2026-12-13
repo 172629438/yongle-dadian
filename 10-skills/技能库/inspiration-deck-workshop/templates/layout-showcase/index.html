@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="layout-showcase">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>布局预览</title>
+  <link rel="stylesheet" href="../../assets/fonts.css">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" href="../../assets/layouts/layouts.css">
+  <link rel="stylesheet" id="theme-link" href="../../assets/themes/clear-board.css">
+  <link rel="stylesheet" href="../../assets/animations/animations.css">
+  <style>
+    .showcase-label { color: var(--text-3); font-size: 14px; }
+    .showcase-muted { color: var(--text-2); }
+    .showcase-card-title { margin: 0 0 10px; font-size: 22px; }
+    .showcase-card-text { margin: 0; color: var(--text-2); font-size: 17px; line-height: 1.55; }
+    .showcase-list { margin: 0; padding-left: 22px; color: var(--text-2); font-size: 21px; line-height: 1.7; }
+    .showcase-bars { margin-top: 18px; }
+    .showcase-arch { position: relative; }
+    .showcase-arch::before { content: ""; position: absolute; left: 12%; right: 12%; top: 50%; border-top: 1px solid var(--border); }
+    .showcase-arch > * { position: relative; }
+    @media (max-width: 900px) {
+      .slide { padding: 40px 28px; }
+      .h1 { font-size: 44px; }
+      .h2 { font-size: 32px; }
+      .lede { font-size: 18px; }
+      .layout-row, .layout-node-grid, .layout-kpi { grid-template-columns: 1fr; }
+      .layout-number { font-size: 64px; }
+    }
+  </style>
+</head>
+<body>
+<div class="deck" data-layout-showcase>
+  <section class="slide is-active" data-title="布局预览封面">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>演示工坊 / Layout Showcase</span><span>本地 Agent 生成演示</span></div>
+      <p class="kicker">布局预览</p>
+      <h1 class="h1">把 15 个单页布局放进同一套演示语境</h1>
+      <p class="lede">这份静态 deck 用统一主题展示封面、议程、结构、数据和收尾页面，方便创作者快速挑选可复制的页面起点。</p>
+      <span class="layout-pill">HTML / CSS / JS，可直接在浏览器打开</span>
+    </div>
+  </section>
+
+  <section class="slide" data-title="cover 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>cover</span><span>建立第一印象</span></div>
+      <p class="kicker">封面布局</p>
+      <h1 class="h1">本地 Agent 如何把灵感变成可演示方案</h1>
+      <p class="lede">适合项目启动、课程开场和技术分享，用一个清晰主张说明接下来要解决的问题。</p>
+      <span class="layout-pill">推荐：标题页 / 开场页 / 主题介绍</span>
+    </div>
+  </section>
+
+  <section class="slide" data-title="agenda 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>agenda</span><span>四步对齐</span></div>
+      <p class="kicker">议程布局</p>
+      <h2 class="h2">今天用四步完成一次演示生成</h2>
+      <div class="layout-steps">
+        <div class="layout-step"><span class="layout-dot">1</span><div><h3 class="showcase-card-title">收集素材</h3><p class="showcase-card-text">从笔记、文档和任务说明里提取演示目标。</p></div></div>
+        <div class="layout-step"><span class="layout-dot">2</span><div><h3 class="showcase-card-title">选择布局</h3><p class="showcase-card-text">按内容类型匹配封面、数据、流程或对比页面。</p></div></div>
+        <div class="layout-step"><span class="layout-dot">3</span><div><h3 class="showcase-card-title">生成页面</h3><p class="showcase-card-text">让本地 Agent 写入静态 HTML，并保持资源路径可校验。</p></div></div>
+        <div class="layout-step"><span class="layout-dot">4</span><div><h3 class="showcase-card-title">验证交付</h3><p class="showcase-card-text">运行校验命令，确认翻页、主题和 manifest 输出正常。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="section 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>section</span><span>从素材到结构</span></div>
+      <p class="kicker">章节布局</p>
+      <h1 class="h1">01</h1>
+      <h2 class="h2">先搭出页面骨架，再填入细节</h2>
+      <p class="lede">章节页用于在长演示中重新聚焦，让观众知道接下来要进入方法、证据还是结论。</p>
+    </div>
+  </section>
+
+  <section class="slide" data-title="bullets 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>bullets</span><span>三条规则</span></div>
+      <p class="kicker">要点布局</p>
+      <h2 class="h2">让 Agent 写 deck 时守住三条规则</h2>
+      <ul class="showcase-list">
+        <li>每页只服务一个明确表达目的。</li>
+        <li>可见内容面向观众，内部提醒留在工作流之外。</li>
+        <li>资源路径、主题链接和页数必须能被自动校验。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="slide" data-title="two-column 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>two-column</span><span>可维护布局库</span></div>
+      <p class="kicker">双栏布局</p>
+      <h2 class="h2">左侧讲判断，右侧放执行证据</h2>
+      <div class="layout-row">
+        <div class="layout-card">
+          <h3 class="showcase-card-title">判断</h3>
+          <p class="showcase-card-text">布局不是完整模板，而是可复制到任意 deck 的单页结构。这样既能复用，也不会提前锁死叙事。</p>
+        </div>
+        <div class="layout-soft">
+          <h3 class="showcase-card-title">证据</h3>
+          <p class="showcase-card-text">每个布局都有独立 HTML、元数据和 smoke test，适合本地 Agent 按需引用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="three-cards 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>three-cards</span><span>三类常见创作任务</span></div>
+      <p class="kicker">三卡片布局</p>
+      <h2 class="h2">同一套布局可以服务三种创作场景</h2>
+      <div class="layout-node-grid">
+        <div class="layout-card"><h3 class="showcase-card-title">技术分享</h3><p class="showcase-card-text">解释架构、流程和关键取舍。</p></div>
+        <div class="layout-card"><h3 class="showcase-card-title">项目汇报</h3><p class="showcase-card-text">呈现进度、指标和风险动作。</p></div>
+        <div class="layout-card"><h3 class="showcase-card-title">课程模块</h3><p class="showcase-card-text">组织概念、案例和练习路径。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="big-number 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>big-number</span><span>单页布局</span></div>
+      <p class="kicker">大数字布局</p>
+      <div class="layout-row">
+        <div>
+          <div class="layout-number">15</div>
+          <p class="lede">个独立单页布局，覆盖开场、内容、数据、结构、决策和收尾。</p>
+        </div>
+        <div class="layout-card">
+          <h3 class="showcase-card-title">为什么突出数字</h3>
+          <p class="showcase-card-text">当一页只需要观众记住一个规模、结果或里程碑时，大数字能把信息锚点立起来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="kpi-grid 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>kpi-grid</span><span>交付健康度</span></div>
+      <p class="kicker">指标矩阵布局</p>
+      <h2 class="h2">一次本地生成任务的检查面板</h2>
+      <div class="layout-kpi">
+        <div class="layout-card"><div class="layout-number">16</div><p class="showcase-card-text">预览页数</p></div>
+        <div class="layout-card"><div class="layout-number">0</div><p class="showcase-card-text">外部嵌入</p></div>
+        <div class="layout-card"><div class="layout-number">5</div><p class="showcase-card-text">核心资源链接</p></div>
+        <div class="layout-card"><div class="layout-number">1</div><p class="showcase-card-text">静态入口文件</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="table 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>table</span><span>任务排期</span></div>
+      <p class="kicker">表格布局</p>
+      <h2 class="h2">把布局工作拆成可检查的交付项</h2>
+      <table class="layout-table">
+        <thead><tr><th>项目</th><th>产物</th><th>校验方式</th><th>状态</th></tr></thead>
+        <tbody>
+          <tr><td>模板入口</td><td>index.html</td><td>validate</td><td>待写入</td></tr>
+          <tr><td>元数据</td><td>deck.meta.json</td><td>页数匹配</td><td>待写入</td></tr>
+          <tr><td>文档</td><td>README.zh-CN.md</td><td>路径说明</td><td>待更新</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="slide" data-title="chart 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>chart</span><span>读图结论</span></div>
+      <p class="kicker">图表布局</p>
+      <h2 class="h2">不同页面类型在生成任务里的使用频率</h2>
+      <div class="layout-bars showcase-bars">
+        <div><span class="showcase-label">结构说明</span><div class="layout-bar" style="width: 92%;"></div></div>
+        <div><span class="showcase-label">数据展示</span><div class="layout-bar" style="width: 76%;"></div></div>
+        <div><span class="showcase-label">方案对比</span><div class="layout-bar" style="width: 61%;"></div></div>
+        <div><span class="showcase-label">收尾行动</span><div class="layout-bar" style="width: 54%;"></div></div>
+      </div>
+      <p class="lede">轻量图形适合说明趋势和构成，不需要引入额外渲染库。</p>
+    </div>
+  </section>
+
+  <section class="slide" data-title="timeline 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>timeline</span><span>路线图</span></div>
+      <p class="kicker">时间线布局</p>
+      <h2 class="h2">从想法到可打开 deck 的路径</h2>
+      <div class="layout-timeline">
+        <div class="layout-step"><span class="layout-dot">A</span><div><h3 class="showcase-card-title">输入大纲</h3><p class="showcase-card-text">明确观众、目标和页数范围。</p></div></div>
+        <div class="layout-step"><span class="layout-dot">B</span><div><h3 class="showcase-card-title">匹配布局</h3><p class="showcase-card-text">为每个表达目的选择单页结构。</p></div></div>
+        <div class="layout-step"><span class="layout-dot">C</span><div><h3 class="showcase-card-title">生成与校验</h3><p class="showcase-card-text">写入静态文件并运行 smoke test。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="process 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>process</span><span>流程</span></div>
+      <p class="kicker">流程布局</p>
+      <h2 class="h2">一次可复用页面的生成流程</h2>
+      <div class="layout-node-grid">
+        <div class="layout-soft"><h3 class="showcase-card-title">识别意图</h3><p class="showcase-card-text">判断页面要传达观点、数据、步骤还是决策。</p></div>
+        <div class="layout-soft"><h3 class="showcase-card-title">套用结构</h3><p class="showcase-card-text">复用布局类，减少临时样式和全局改动。</p></div>
+        <div class="layout-soft"><h3 class="showcase-card-title">验证输出</h3><p class="showcase-card-text">检查 slide 数、资源路径和主题链接。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="architecture 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>architecture</span><span>架构</span></div>
+      <p class="kicker">架构布局</p>
+      <h2 class="h2">演示工坊的静态生成结构</h2>
+      <div class="layout-node-grid showcase-arch">
+        <div class="layout-card"><h3 class="showcase-card-title">templates</h3><p class="showcase-card-text">存放可打开的模板和单页布局。</p></div>
+        <div class="layout-card"><h3 class="showcase-card-title">assets</h3><p class="showcase-card-text">提供主题、基础样式和运行时。</p></div>
+        <div class="layout-card"><h3 class="showcase-card-title">tools</h3><p class="showcase-card-text">负责校验、列表和 manifest 生成。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="comparison 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>comparison</span><span>方案取舍</span></div>
+      <p class="kicker">对比布局</p>
+      <h2 class="h2">选择单页布局，而不是立刻写完整模板</h2>
+      <div class="layout-row">
+        <div class="layout-card">
+          <h3 class="showcase-card-title">单页布局</h3>
+          <p class="showcase-card-text">适合快速复制、组合和改写，能让 Agent 在不同任务里保持页面结构稳定。</p>
+        </div>
+        <div class="layout-soft">
+          <h3 class="showcase-card-title">完整模板</h3>
+          <p class="showcase-card-text">适合成熟场景，但会提前规定叙事顺序。本阶段先保留到后续任务。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="closing 布局">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>closing</span><span>下一步</span></div>
+      <p class="kicker">收尾布局</p>
+      <h2 class="h2">从预览页挑选结构，再复制到你的 deck</h2>
+      <p class="lede">打开独立布局文件，替换标题、数据和段落，即可把本地 Agent 的输出变成可演示页面。</p>
+      <div class="layout-row">
+        <span class="layout-pill">templates/layout-showcase/index.html</span>
+        <span class="layout-pill">templates/layouts/&lt;layout-id&gt;/index.html</span>
+      </div>
+    </div>
+  </section>
+</div>
+<script src="../../assets/runtime.js"></script>
+</body>
+</html>

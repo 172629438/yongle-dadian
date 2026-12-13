@@ -1,0 +1,9 @@
+{
+  "id": "layout-data-command",
+  "name": "数据指挥舱",
+  "ratio": "16:9",
+  "theme": "signal-dashboard",
+  "layout": "data-command",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

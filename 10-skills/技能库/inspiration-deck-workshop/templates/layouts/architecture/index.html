@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="layout-architecture">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>布局示例：架构图</title>
+  <link rel="stylesheet" href="../../../assets/fonts.css">
+  <link rel="stylesheet" href="../../../assets/base.css">
+  <link rel="stylesheet" href="../../../assets/layouts/layouts.css">
+  <link rel="stylesheet" id="theme-link" href="../../../assets/themes/clear-board.css">
+  <link rel="stylesheet" href="../../../assets/animations/animations.css">
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active" data-title="架构图">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>系统视图</span><span>静态 deck 工具链</span></div>
+      <p class="kicker">架构示例</p>
+      <h2 class="h2">布局库位于模板和验证之间</h2>
+      <div class="layout-node-grid">
+        <div class="layout-card"><h3>templates/layouts</h3><p>存放 15 个可复制单页 deck。</p></div>
+        <div class="layout-card"><h3>assets/layouts</h3><p>提供页面组合 helper class。</p></div>
+        <div class="layout-card"><h3>tools/lib</h3><p>读取元数据并检查文件存在。</p></div>
+        <div class="layout-card"><h3>runtime.js</h3><p>保持键盘翻页、概览和演示辅助能力。</p></div>
+        <div class="layout-card"><h3>validateDeck</h3><p>验证 slide、主题、runtime 和 meta。</p></div>
+        <div class="layout-card"><h3>CLI</h3><p>给 Agent 和用户统一命令入口。</p></div>
+      </div>
+    </div>
+    <aside class="notes"><p>架构页重点讲关系和边界，不逐行解释实现；结尾指向验证命令。</p></aside>
+  </section>
+</div>
+<script src="../../../assets/runtime.js"></script>
+</body>
+</html>

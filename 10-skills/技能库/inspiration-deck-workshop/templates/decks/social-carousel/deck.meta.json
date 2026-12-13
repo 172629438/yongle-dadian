@@ -1,0 +1,9 @@
+{
+  "id": "social-carousel",
+  "name": "社媒图文",
+  "ratio": "4:5",
+  "theme": "vivid-pop",
+  "slides": 6,
+  "hasSpeakerNotes": false,
+  "recommendedThemes": ["vivid-pop", "editorial-luxe"]
+}

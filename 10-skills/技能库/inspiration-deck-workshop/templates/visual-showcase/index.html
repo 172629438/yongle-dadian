@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="visual-showcase">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Phase 2A 视觉升级套装 - 灵感演示工坊</title>
+  <link rel="stylesheet" href="../../assets/fonts.css">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" id="theme-link" href="../../assets/themes/neon-orbit.css">
+  <link rel="stylesheet" href="../../assets/layouts/layouts.css">
+  <link rel="stylesheet" href="../../assets/layouts/premium.css">
+  <link rel="stylesheet" href="../../assets/animations/animations.css">
+  <style>
+    html,
+    body,
+    .deck {
+      overflow: hidden;
+    }
+
+    .deck {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+      justify-content: flex-start;
+      padding: 72px 96px;
+    }
+
+    html:not(.showcase-animations-ready) [data-anim],
+    html:not(.showcase-animations-ready) [data-anim] * {
+      animation: none !important;
+      transition: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+      filter: none !important;
+      clip-path: inset(0 0 0 0) !important;
+    }
+
+    html:not(.showcase-animations-ready) .anim-card-cascade > *,
+    html:not(.showcase-animations-ready) .anim-stagger-list > * {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    html:not(.showcase-animations-ready) .slide {
+      transition: none !important;
+      transform: none !important;
+    }
+
+    html:not(.showcase-animations-ready) .slide:not(.is-active) {
+      opacity: 0 !important;
+    }
+
+    html:not(.showcase-animations-ready) .slide.is-active {
+      opacity: 1 !important;
+    }
+
+    .showcase-shell {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .showcase-topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      color: var(--text-3);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .showcase-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--surface) 76%, transparent);
+      color: var(--text-2);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .showcase-lede {
+      max-width: 820px;
+      margin: 22px 0 0;
+      color: var(--text-2);
+      font-size: 23px;
+      line-height: 1.52;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .showcase-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: color-mix(in srgb, var(--surface) 86%, transparent);
+      box-shadow: var(--shadow);
+      color: var(--text-1);
+      padding: 22px;
+    }
+
+    .showcase-card h3,
+    .showcase-card p {
+      margin: 0;
+    }
+
+    .showcase-card h3 {
+      color: var(--text-1);
+      font-size: 20px;
+      line-height: 1.22;
+    }
+
+    .showcase-card p {
+      margin-top: 10px;
+      color: var(--text-2);
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.55;
+    }
+
+    .showcase-metric-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .showcase-visual {
+      position: relative;
+      min-height: 320px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background:
+        radial-gradient(circle at 30% 26%, color-mix(in srgb, var(--accent) 28%, transparent), transparent 26%),
+        linear-gradient(135deg, color-mix(in srgb, var(--accent-2) 20%, transparent), transparent 56%),
+        var(--surface-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .showcase-visual::before,
+    .showcase-visual::after {
+      content: "";
+      position: absolute;
+      border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+      border-radius: 999px;
+      transform: rotate(-18deg);
+    }
+
+    .showcase-visual::before {
+      width: 320px;
+      height: 120px;
+      right: -44px;
+      top: 44px;
+    }
+
+    .showcase-visual::after {
+      width: 460px;
+      height: 180px;
+      left: -120px;
+      bottom: 24px;
+      border-color: color-mix(in srgb, var(--accent-2) 36%, transparent);
+    }
+
+    .signal-lines {
+      position: absolute;
+      inset: 34px;
+      display: grid;
+      gap: 12px;
+      align-content: center;
+    }
+
+    .signal-lines span {
+      display: block;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--grad);
+      opacity: .84;
+    }
+
+    .signal-lines span:nth-child(2) { width: 74%; }
+    .signal-lines span:nth-child(3) { width: 52%; }
+    .signal-lines span:nth-child(4) { width: 88%; }
+
+    .theme-swatch {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 20px;
+      align-items: stretch;
+      margin-top: 28px;
+    }
+
+    .theme-swatch .showcase-visual {
+      min-height: 360px;
+    }
+
+    .theme-note {
+      display: grid;
+      gap: 16px;
+    }
+
+    .compact-list {
+      display: grid;
+      gap: 12px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+      color: var(--text-2);
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .compact-list li {
+      padding-left: 16px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .dashboard-frame {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .bar-stack {
+      display: grid;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .bar-stack span {
+      display: block;
+      height: 13px;
+      border-radius: 999px;
+      background: var(--grad);
+    }
+
+    .bar-stack span:nth-child(1) { width: 92%; }
+    .bar-stack span:nth-child(2) { width: 68%; }
+    .bar-stack span:nth-child(3) { width: 81%; }
+
+    .ribbon-path {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .ribbon-path .showcase-card {
+      min-height: 172px;
+      border-top: 5px solid var(--accent);
+    }
+
+    .quote-mark {
+      margin: 0;
+      color: var(--text-1);
+      font-size: 58px;
+      line-height: 1.08;
+      font-weight: 850;
+    }
+
+    .editorial-lockup {
+      display: grid;
+      grid-template-columns: .86fr 1.14fr;
+      gap: 24px;
+      align-items: stretch;
+      margin-top: 22px;
+    }
+
+    .editorial-block {
+      min-height: 410px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background:
+        linear-gradient(155deg, color-mix(in srgb, var(--accent) 18%, transparent), transparent 42%),
+        repeating-linear-gradient(90deg, color-mix(in srgb, var(--accent-2) 13%, transparent) 0 12px, transparent 12px 28px),
+        var(--surface-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .closing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 900px) {
+      .slide {
+        padding: 40px 28px;
+      }
+
+      .showcase-topline,
+      .showcase-grid,
+      .theme-swatch,
+      .dashboard-frame,
+      .editorial-lockup,
+      .closing-grid,
+      .ribbon-path,
+      .showcase-metric-row {
+        grid-template-columns: 1fr;
+      }
+
+      .showcase-topline {
+        display: grid;
+      }
+
+      .showcase-shell,
+      .showcase-card,
+      .showcase-visual {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .premium-title-xl {
+        max-width: 310px;
+        font-size: clamp(36px, 9.5vw, 44px);
+        overflow-wrap: anywhere;
+        word-break: break-all;
+      }
+
+      .h2 {
+        max-width: 310px;
+        font-size: clamp(24px, 7vw, 28px);
+        line-height: 1.12;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+      }
+
+      .quote-mark {
+        font-size: clamp(34px, 10vw, 48px);
+        overflow-wrap: anywhere;
+      }
+
+      .showcase-lede {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active premium-stage" data-title="视觉升级套装封面">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Phase 2A / Visual Upgrade</span><span class="showcase-pill">8 themes + 10 layouts</span></div>
+      <p class="premium-kicker">灵感演示工坊</p>
+      <h1 class="premium-title-xl" data-anim="hero-slam">视觉升级套装</h1>
+      <p class="showcase-lede">这组样片把 AI 工作流、产品发布、经营指标、学习模块和创作者发布放在同一套高级视觉语言里，方便快速判断主题与布局是否足够有舞台感。</p>
+      <div class="showcase-metric-row anim-card-cascade">
+        <div class="showcase-card"><span class="premium-metric">8</span><p>高级主题覆盖技术、商业、数据、编辑和创作者场景。</p></div>
+        <div class="showcase-card"><span class="premium-metric">10</span><p>高级布局从封面、仪表盘、时间线到收尾决定完整串联。</p></div>
+        <div class="showcase-card"><span class="premium-metric">20</span><p>一份可验证 deck，用于后续预览导出和视觉验收。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="neon-orbit 主题" data-theme="neon-orbit">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>01 / neon-orbit</span><span class="showcase-pill">AI keynote</span></div>
+      <p class="premium-kicker">技术愿景</p>
+      <h2 class="h2" data-anim="reveal-mask">用轨道光感讲清 AI 工作系统的下一步</h2>
+      <div class="theme-swatch">
+        <div class="showcase-visual anim-image-drift"><div class="signal-lines"><span></span><span></span><span></span><span></span></div></div>
+        <div class="theme-note anim-card-cascade">
+          <div class="showcase-card"><h3>适合开场</h3><p>深色底座和霓虹强调能让 AI 路线图、模型能力和未来产品叙事更像发布会。</p></div>
+          <div class="showcase-card"><h3>信息节奏</h3><p>适合用大标题先定方向，再用少量指标和流程节点给出可信证据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="quantum-grid 主题" data-theme="quantum-grid">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>02 / quantum-grid</span><span class="showcase-pill">systems review</span></div>
+      <p class="premium-kicker">系统架构</p>
+      <h2 class="h2" data-anim="reveal-mask">把复杂平台拆成可扫描的网格与信号</h2>
+      <div class="theme-swatch">
+        <div class="showcase-visual anim-signal-scan"><div class="signal-lines"><span></span><span></span><span></span><span></span></div></div>
+        <div class="theme-note">
+          <div class="showcase-card"><h3>开发者演示</h3><p>适合解释数据管线、Agent 调度、权限边界和部署路径，画面精确但不枯燥。</p></div>
+          <div class="showcase-card"><h3>讨论效率</h3><p>通过网格、细线和冷色强调，把系统依赖关系放进一张可讨论的图。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="black-gold-stage 主题" data-theme="black-gold-stage">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>03 / black-gold-stage</span><span class="showcase-pill">premium launch</span></div>
+      <p class="premium-kicker">商业发布</p>
+      <h2 class="h2" data-anim="hero-slam">让关键发布像站上黑金舞台</h2>
+      <div class="theme-swatch">
+        <div class="showcase-visual"><div class="signal-lines"><span></span><span></span><span></span><span></span></div></div>
+        <div class="theme-note">
+          <div class="showcase-card"><h3>高端质感</h3><p>用于创始人叙事、投资人更新和高价值产品发布，强调判断、承诺和势能。</p></div>
+          <div class="showcase-card"><h3>少而有力</h3><p>黑底与金色让页面适合放更少对象，每个对象都承担舞台焦点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="platinum-launch 主题" data-theme="platinum-launch">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>04 / platinum-launch</span><span class="showcase-pill">product story</span></div>
+      <p class="premium-kicker">产品亮相</p>
+      <h2 class="h2" data-anim="reveal-mask">用铂金质感呈现清爽的产品发布节奏</h2>
+      <div class="theme-swatch">
+        <div class="showcase-visual"><div class="signal-lines"><span></span><span></span><span></span><span></span></div></div>
+        <div class="theme-note">
+          <div class="showcase-card"><h3>功能揭示</h3><p>适合软件产品新能力、AI 助手功能和工作台升级，画面明亮但有明确焦点。</p></div>
+          <div class="showcase-card"><h3>干净表达</h3><p>让产品框、功能卡和行动项互相配合，减少装饰噪声。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="executive-ink 主题" data-theme="executive-ink">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>05 / executive-ink</span><span class="showcase-pill">board memo</span></div>
+      <p class="premium-kicker">高管决策</p>
+      <h2 class="h2" data-anim="reveal-mask">把战略建议写成一页能拍板的墨色简报</h2>
+      <div class="theme-swatch">
+        <div class="showcase-visual"><div class="signal-lines"><span></span><span></span><span></span><span></span></div></div>
+        <div class="theme-note">
+          <div class="showcase-card"><h3>建议前置</h3><p>适合董事会更新、业务诊断和战略复盘，把结论、证据、下一步放在同一阅读秩序里。</p></div>
+          <div class="showcase-card"><h3>克制权威</h3><p>低饱和背景配合深色强调，减少会议材料常见的碎片感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="signal-dashboard 主题" data-theme="signal-dashboard">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>06 / signal-dashboard</span><span class="showcase-pill">KPI review</span></div>
+      <p class="premium-kicker">经营信号</p>
+      <h2 class="h2" data-anim="metric-pop">把指标、波动和动作组织成经营驾驶舱</h2>
+      <div class="dashboard-frame">
+        <div class="showcase-card">
+          <span class="premium-metric">+18%</span>
+          <p>示例：AI 写作工作台试用转化提升，主要来自模板选择路径缩短和首屏说明更清晰。</p>
+          <div class="bar-stack"><span></span><span></span><span></span></div>
+        </div>
+        <div class="showcase-card"><h3>决策提示</h3><p>保留新增主题的同时，优先检查导出后的文字可读性和指标卡密度。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="editorial-luxe 主题" data-theme="editorial-luxe">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>07 / editorial-luxe</span><span class="showcase-pill">learning module</span></div>
+      <p class="premium-kicker">课程与知识</p>
+      <h2 class="h2" data-anim="reveal-mask">像高级刊物一样组织学习内容与案例知识</h2>
+      <div class="editorial-lockup">
+        <div class="editorial-block"></div>
+        <div>
+          <p class="showcase-lede">适合课程模块、知识产品、案例复盘和创作方法论，用更宽的留白承载长句、引用和章节感。</p>
+          <ul class="compact-list">
+            <li>开头给出一个可记住的观点。</li>
+            <li>中段用案例、框架和练习串联。</li>
+            <li>结尾把学习动作落到下一步。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="vivid-pop 主题" data-theme="vivid-pop">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>08 / vivid-pop</span><span class="showcase-pill">creator publishing</span></div>
+      <p class="premium-kicker">创作者发布</p>
+      <h2 class="h2" data-anim="hero-slam">让活动复盘和内容发布更鲜活、更容易记住</h2>
+      <div class="showcase-metric-row anim-card-cascade">
+        <div class="showcase-card"><span class="premium-metric">48K</span><p>示例触达：短内容发布后的首日曝光。</p></div>
+        <div class="showcase-card"><span class="premium-metric">3</span><p>核心栏目：教程、案例、幕后复盘。</p></div>
+        <div class="showcase-card"><span class="premium-metric">12</span><p>可复用页面片段，方便连续发布。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="cinematic-cover 布局" data-layout="cinematic-cover">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 01 / cinematic-cover</span><span class="showcase-pill">opening impact</span></div>
+      <p class="premium-kicker">封面锚点</p>
+      <h2 class="premium-title-xl" data-anim="hero-slam">视觉升级套装</h2>
+      <p class="showcase-lede">用一个强主张、一组视觉轨道和三枚验证指标开场，让观众先感受到这不是普通模板库，而是一套可以直接进入演示现场的视觉资产。</p>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="split-hero 布局" data-layout="split-hero">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 02 / split-hero</span><span class="showcase-pill">narrative + proof</span></div>
+      <div class="theme-swatch">
+        <div>
+          <p class="premium-kicker">叙事拆分</p>
+          <h2 class="h2" data-anim="reveal-mask">把复杂想法讲成一个画面</h2>
+          <p class="showcase-lede">左侧讲清为什么要改变，右侧用产品框、指标或流程图证明这件事已经具备可执行路径。</p>
+        </div>
+        <div class="showcase-visual"><div class="signal-lines"><span></span><span></span><span></span><span></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="data-command 布局" data-layout="data-command">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 03 / data-command</span><span class="showcase-pill">operating review</span></div>
+      <p class="premium-kicker">数据指挥</p>
+      <h2 class="h2" data-anim="metric-pop">经营信号指挥舱</h2>
+      <div class="dashboard-frame">
+        <div class="showcase-card"><span class="premium-metric">86%</span><p>本周 AI 辅助交付准时率，主要受模板匹配和校验脚本稳定性影响。</p><div class="bar-stack"><span></span><span></span><span></span></div></div>
+        <div class="showcase-card"><h3>下个动作</h3><p>把高频失败路径整理成单页诊断模板，减少重复排查成本。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="metric-story 布局" data-layout="metric-story">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 04 / metric-story</span><span class="showcase-pill">change evidence</span></div>
+      <p class="premium-kicker">指标叙事</p>
+      <h2 class="h2" data-anim="reveal-mask">指标不是数字，是变化的证据</h2>
+      <div class="showcase-metric-row anim-card-cascade">
+        <div class="showcase-card"><span class="premium-metric">2.4x</span><p>首版 deck 产出速度提升，因为结构从空白页改为布局起步。</p></div>
+        <div class="showcase-card"><span class="premium-metric">-31%</span><p>返工页数下降，得益于主题、布局和验证规则提前固定。</p></div>
+        <div class="showcase-card"><span class="premium-metric">5</span><p>关键复盘问题沉淀成可复用页面，而不是散落在聊天记录里。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="product-stage 布局" data-layout="product-stage">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 05 / product-stage</span><span class="showcase-pill">launch reveal</span></div>
+      <p class="premium-kicker">产品舞台</p>
+      <h2 class="h2" data-anim="hero-slam">把产品能力推到舞台中央</h2>
+      <div class="theme-swatch">
+        <div class="showcase-visual"></div>
+        <div class="theme-note">
+          <div class="showcase-card"><h3>能力一</h3><p>从一句需求生成可验证 HTML deck，并保留本地文件可控性。</p></div>
+          <div class="showcase-card"><h3>能力二</h3><p>用主题和布局组合快速形成不同场景的发布节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="contrast-cards 布局" data-layout="contrast-cards">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 06 / contrast-cards</span><span class="showcase-pill">choice framing</span></div>
+      <p class="premium-kicker">取舍表达</p>
+      <h2 class="h2" data-anim="reveal-mask">把取舍讲清楚</h2>
+      <div class="showcase-metric-row anim-card-cascade">
+        <div class="showcase-card"><h3>旧方式</h3><p>从空白页开始，视觉风格依赖临场发挥，后续验证成本高。</p></div>
+        <div class="showcase-card"><h3>新方式</h3><p>先选主题和布局，再替换内容，展示质量和结构稳定性同步提升。</p></div>
+        <div class="showcase-card"><h3>保留边界</h3><p>不扩展产品边界，不把视觉升级变成范围膨胀。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="timeline-ribbon 布局" data-layout="timeline-ribbon">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 07 / timeline-ribbon</span><span class="showcase-pill">roadmap</span></div>
+      <p class="premium-kicker">推进路线</p>
+      <h2 class="h2" data-anim="reveal-mask">三段推进路线</h2>
+      <div class="ribbon-path anim-card-cascade">
+        <div class="showcase-card"><h3>第一段</h3><p>补齐主题、布局、动画这些视觉基础资产。</p></div>
+        <div class="showcase-card"><h3>第二段</h3><p>用 visual-showcase 做集中预览，确认画面变化足够明显。</p></div>
+        <div class="showcase-card"><h3>第三段</h3><p>导出图片后进行视觉抽查，再决定下一批模板方向。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="quote-impact 布局" data-layout="quote-impact">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 08 / quote-impact</span><span class="showcase-pill">thesis page</span></div>
+      <p class="premium-kicker">观点定调</p>
+      <p class="quote-mark" data-anim="hero-slam">一句话定调</p>
+      <p class="showcase-lede">好的演示不是堆满页面，而是让一个判断被看见、被相信，并自然导向下一步行动。</p>
+      <div class="closing-grid">
+        <div class="showcase-card"><h3>判断</h3><p>视觉升级必须服务表达，而不是只增加装饰。</p></div>
+        <div class="showcase-card"><h3>证据</h3><p>主题、布局、动画和验证测试共同约束交付质量。</p></div>
+        <div class="showcase-card"><h3>行动</h3><p>先完成可预览样片，再进入导出验收。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="image-editorial 布局" data-layout="image-editorial">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 09 / image-editorial</span><span class="showcase-pill">magazine structure</span></div>
+      <p class="premium-kicker">编辑图文</p>
+      <h2 class="h2" data-anim="reveal-mask">像杂志一样组织知识</h2>
+      <div class="editorial-lockup">
+        <div class="editorial-block"></div>
+        <div>
+          <p class="showcase-lede">用一个大面积视觉面板建立章节气质，再用短段落、编号和引用承载学习内容，适合课程、案例和创作者方法论。</p>
+          <ul class="compact-list">
+            <li>先给读者一个清晰入口。</li>
+            <li>再用层级组织例子和练习。</li>
+            <li>最后留下可执行的问题。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="closing-statement 布局" data-layout="closing-statement">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Layout 10 / closing-statement</span><span class="showcase-pill">decision close</span></div>
+      <p class="premium-kicker">最终收束</p>
+      <h2 class="h2" data-anim="hero-slam">最后留下一个决定</h2>
+      <p class="showcase-lede">这页适合把结论、证据和行动压缩到同一个画面，让观众明确接下来要批准、尝试或继续打磨什么。</p>
+      <div class="closing-grid anim-card-cascade">
+        <div class="showcase-card"><h3>结论</h3><p>Phase 2A 的视觉基础已经可以集中展示。</p></div>
+        <div class="showcase-card"><h3>证据</h3><p>20 页样片覆盖主题与布局，并由本地校验命令检查。</p></div>
+        <div class="showcase-card"><h3>行动</h3><p>下一步交给预览导出任务进行图片级验收。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide premium-stage" data-title="视觉升级套装收尾">
+    <div class="showcase-shell">
+      <div class="showcase-topline"><span>Close / review ready</span><span class="showcase-pill">Task 6 scope</span></div>
+      <p class="premium-kicker">收尾页</p>
+      <h2 class="premium-title-xl" data-anim="hero-slam">最后留下一个决定</h2>
+      <p class="showcase-lede">如果这套样片在导出预览中保持清晰、稳定、有差异，Phase 2A 就可以进入文档说明和最终导出验收，而不需要扩大产品范围。</p>
+      <div class="closing-grid anim-card-cascade">
+        <div class="showcase-card"><span class="premium-metric">0</span><p>外部图片或远程资源，保持本地静态可控。</p></div>
+        <div class="showcase-card"><span class="premium-metric">20</span><p>真实 slide sections，覆盖全部主题与布局。</p></div>
+        <div class="showcase-card"><span class="premium-metric">1</span><p>下一步：由 Task 8 生成预览图并进行视觉抽查。</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+  (function presetHashSlide() {
+    const match = /^#\/(\d+)/.exec(window.location.hash || "");
+    if (!match) return;
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    const index = Math.max(0, Math.min(slides.length - 1, Number(match[1]) - 1));
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("is-active", i === index);
+      slide.classList.toggle("is-prev", i < index);
+    });
+    window.scrollTo(0, 0);
+  })();
+</script>
+<script src="../../assets/runtime.js"></script>
+<script>
+  const link = document.getElementById("theme-link");
+  function applyTheme() {
+    window.scrollTo(0, 0);
+    const active = document.querySelector(".slide.is-active");
+    const theme = active?.getAttribute("data-theme") || "neon-orbit";
+    link.setAttribute("href", `../../assets/themes/${theme}.css`);
+  }
+  for (const slide of document.querySelectorAll(".slide")) {
+    new MutationObserver(applyTheme).observe(slide, { attributes: true, attributeFilter: ["class"] });
+  }
+  window.addEventListener("hashchange", applyTheme);
+  document.addEventListener("DOMContentLoaded", applyTheme);
+  applyTheme();
+  if (!/HeadlessChrome/i.test(navigator.userAgent)) {
+    window.setTimeout(() => {
+      document.documentElement.classList.add("showcase-animations-ready");
+    }, 1200);
+  }
+</script>
+</body>
+</html>

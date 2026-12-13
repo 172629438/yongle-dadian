@@ -1,0 +1,9 @@
+{
+  "id": "layout-contrast-cards",
+  "name": "强对比卡片",
+  "ratio": "16:9",
+  "theme": "vivid-pop",
+  "layout": "contrast-cards",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

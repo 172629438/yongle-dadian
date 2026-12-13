@@ -1,0 +1,50 @@
+.research-page {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--accent) 9%, transparent), transparent 38%),
+    var(--bg);
+}
+
+.insight-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 24px;
+}
+
+.evidence-quote {
+  border-left: 5px solid var(--accent);
+  padding-left: 22px;
+  color: var(--text-1);
+  font-size: 28px;
+  line-height: 1.38;
+  font-weight: 780;
+}
+
+.sample-pill {
+  display: inline-flex;
+  width: fit-content;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 12px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.research-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.segment-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 860px) {
+  .premium-grid-12,
+  .segment-row {
+    grid-template-columns: 1fr;
+  }
+}

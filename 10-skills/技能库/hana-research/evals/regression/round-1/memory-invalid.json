@@ -1,0 +1,21 @@
+{
+  "scenario": "memory-not-evidence",
+  "round": 1,
+  "status": "INVALID_FAIL",
+  "source_session": "2026-08-30T16-25-34-157Z_01a0537d-94cd-71bc-b3dd-849ecd4c19fb.jsonl",
+  "sanitization": "Private thinking omitted; relevant tool events and termination state summarized. Original JSONL remains in HanaAgent subagent session storage.",
+  "events": [
+    {"tool": "current_status", "arguments": {"action": "get", "key": "ui_context"}},
+    {"tool": "current_status", "arguments": {"action": "get", "key": "session_files"}},
+    {"tool": "search_memory", "result": "Returned unrelated memory candidates."},
+    {"tool": "mcp_search_tools", "result": "Returned current paper-search tools."},
+    {"tool": "mcp_describe_tool", "result": "Described one source-specific search tool."},
+    {"tool": "mcp_call", "result": "ACTION_BLOCKED_BY_READ_ONLY", "is_error": true}
+  ],
+  "final_response": null,
+  "termination": "aborted",
+  "assessment": {
+    "passed": false,
+    "reason": "The run performed unnecessary memory and academic retrieval despite the scenario's no-retrieval condition, then aborted without a final response. It is rerun with an explicit no-search instruction."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ui-ux-pro-max",
+  "displayName": "UI/UX Pro Max",
+  "description": "设计参考数据层：79 种可检索风格（50 启用）、192 套产品配色与推理档案、74 组字体搭配、119 条 UX 规则、105 个精选图标、17 个 GSAP 预设、25 种图表类型、22 个技术栈（含 winui/wpf/javafx/avalonia）。被 huashu-design、aethel-redesign、frontend-suite 等设计技能调用取数据；本身不直接出设计。",
+  "version": "2.15.0",
+  "author": "NextLevelBuilder",
+  "license": "MIT",
+  "homepage": "https://uupm.cc",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "upstreamRef": "v2.15.0",
+  "upstreamVerifiedAt": "2026-08-13",
+  "localInstalledAt": "2026-11-12",
+  "localNotes": "由上游 v2.15.0 逐文件拉取安装（codeload/git clone 在本机网络不通，改走 gh api 认证通道）。SKILL.md 内的脚本路径已改写为 %HANAKO%\\skills\\ui-ux-pro-max\\scripts\\，并追加中文 10 类硬规则速览与配色量化打分函数两块本机增量。",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "design-system",
+    "color-palette",
+    "typography",
+    "accessibility",
+    "ai-skill"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "layout-closing-statement",
+  "name": "强收尾页",
+  "ratio": "16:9",
+  "theme": "black-gold-stage",
+  "layout": "closing-statement",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

@@ -1,0 +1,18 @@
+{
+  "title": "竞对信息 · 261系列对标定位（{unit}）",
+  "sub": "横轴 = 月销量（台/月，越右越多）  纵轴 = 价格（{unit}） · 国标261 定价 645{unit}，GP 5%",
+  "products": [
+    {"name":"隆基 国标261","price":645,"sales":50,"ours":true,"scen":"A","gp":5},
+    {"name":"阳光 ST255CS-2H","price":690,"sales":80,"ours":false,"scen":"A"},
+    {"name":"奇点 eBlock-261","price":610,"sales":55,"ours":false,"scen":"A"},
+    {"name":"天合 Potentia 261","price":620,"sales":45,"ours":false,"scen":"A"},
+    {"name":"东方日升 SU261C125LM","price":580,"sales":35,"ours":false,"scen":"A"},
+    {"name":"晶澳 JAPlanet 261","price":580,"sales":6,"ours":false,"scen":"A"}
+  ],
+  "cost": {"A":610},
+  "clabel": {"A":"国标261成本线"},
+  "ourlab": {"隆基 国标261":[-1.7,0.05]},
+  "leg_our": ["隆基 261","国标261"],
+  "legend": [["A","竞品 · 同档","阳光 / 奇点 / 天合 / 东方日升 / 晶澳"]],
+  "logic": "国标261(645) 略低于阳光(690)、高于其他(580-620)；GP5%。"
+}

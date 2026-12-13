@@ -1,0 +1,9 @@
+{
+  "id": "layout-comparison",
+  "name": "对比页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "comparison",
+  "hasSpeakerNotes": true
+}

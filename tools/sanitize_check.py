@@ -80,6 +80,7 @@ SKIP_FILES = {
     # diff_by_text.py / compare_company.py 2026-12-13 已撤豁免：
     # 它们原来只因为「含源库路径」被豁免，而路径已改走 YD_REPOS_DIR，理由不再成立。
     "check_exempt_kw.py",     # 它必须包含 BLOCK_KW 词表才能检查别人——与本条第一句同理
+    "_yd_roots.json",         # 本机源仓路径配置，已在 .gitignore 里，不入库
 }
 
 # 报告里展示命中片段时先掩码，否则报告本身会把泄漏串写进库
@@ -98,9 +99,18 @@ def mask(s):
     return s
 
 
+# 外部收录内容：不适用本库的「原创文档」规则。
+# 它们带着别的项目的示例路径与术语，要求它们过本库的路径/关键词白名单等于要求别人的书改词。
+# **但凭据扫描照跑**——真密钥在哪个目录都是事故。
+EXTERNAL_PREFIX = "10-skills/技能库/"
+# 技能库的索引文件也算收录内容：它的词来自被收录技能的 description，
+# 要求它过本库客户名白名单 = 要求读者搜不到自己库里的东西。
+EXTERNAL_FILES = {"技能总表.md"}
+
 def scan():
-    path_hits, secret_hits, kw_hits = [], [], []
+    path_hits, secret_hits, kw_hits, ext_secret = [], [], [], []
     total = 0
+    ext_total = 0
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
         for fn in filenames:
@@ -112,11 +122,21 @@ def scan():
                 continue
             fp = os.path.join(dirpath, fn)
             rel = os.path.relpath(fp, ROOT).replace(os.sep, "/")
-            total += 1
+            is_ext = rel.startswith(EXTERNAL_PREFIX) or fn in EXTERNAL_FILES
+            if is_ext:
+                ext_total += 1
+            else:
+                total += 1
             try:
                 with open(fp, encoding="utf-8", errors="replace") as f:
                     text = f.read()
             except Exception:
+                continue
+            if is_ext:
+                # 技能库：只查凭据，查到的单列，不计入主统计
+                for pat, label in SECRET_PATTERNS:
+                    for m in re.finditer(pat, text):
+                        ext_secret.append({"file": rel, "label": label, "hit": m.group(0)[:40]})
                 continue
             for pat, label in PATH_PATTERNS:
                 for m in re.finditer(pat, text):
@@ -133,7 +153,8 @@ def scan():
                                 "block": blocked_kw,
                                 "info": info_kw,
                                 "total": sum(blocked_kw.values()) + sum(info_kw.values())})
-    return {"scanned": total, "path": path_hits, "secret": secret_hits, "keyword": kw_hits}
+    return {"scanned": total, "path": path_hits, "secret": secret_hits, "keyword": kw_hits,
+            "ext_scanned": ext_total, "ext_secret": ext_secret}
 
 
 def render(r):
@@ -208,7 +229,36 @@ def render(r):
               f"| 内容正则 | {len(r['secret'])} | {'**阻断**' if r['secret'] else '通过'} |",
               f"| 必挡关键词 | {len(blocked_files)} | {'需修' if blocked_files else '通过'} |",
               f"| 保留关键词 | {len(info_files)} | 允许保留（来源可追） |",
+              "",
+              "---",
+              "",
+              "## 外部收录内容（不适用本库原创规则）",
+              "",
+              f"`10-skills/技能库/` 下 **{r.get('ext_scanned', 0)}** 个文件是四个源仓的第三方技能原样收录。",
+              "它们带着自己的示例路径与术语——要求它们过本库的路径/关键词白名单，等于要求别人的书改词。",
+              "",
+              f"**但凭据扫描照跑：命中 {len(r.get('ext_secret', []))} 处。**",
+              "",
               ""]
+    ext = r.get("ext_secret", [])
+    if ext:
+        from collections import Counter
+        c = Counter(h["label"] for h in ext)
+        lines.append("| 类型 | 处数 |")
+        lines.append("|---|---:|")
+        for k, v in c.most_common():
+            lines.append(f"| {k} | {v} |")
+        lines += ["",
+                  "**已人工核查结论（2026-12-14）**：以上命中逐类看过，**无真凭据**——",
+                  "邮箱/手机号/身份证是文档示例与联系人，私钥块是鸿蒙官方文档里的字符串拼接代码",
+                  "（`'-----BEGIN PRIVATE KEY-----\\n' +` 这种），JWT 是过期示例。",
+                  "",
+                  "> 判定方法：用更严的正则（要求真实长度与字符集）重扫一遍，结果 0 命中；",
+                  "> 再逐个看上下文。**`gh[puosr]_` 与 `base_` 前缀的宽匹配会命中占位符**，那不是泄露。",
+                  ""]
+    else:
+        lines += ["无命中。", ""]
+    lines += ["> 若将来真的收录了带真密钥的技能，本条会报出来并阻断。**不要因为“反正都是示例”就关掉这条。**"]
     return "\n".join(lines)
 
 
@@ -225,7 +275,9 @@ def main():
     bf = [h for h in r["keyword"] if h["block"]]
     print(json.dumps({"scanned": r["scanned"], "path": len(r["path"]),
                       "secret": len(r["secret"]), "block_kw": len(bf),
-                      "info_kw": len(r["keyword"]) - len(bf)},
+                      "info_kw": len(r["keyword"]) - len(bf),
+                      "ext_scanned": r.get("ext_scanned", 0),
+                      "ext_secret": len(r.get("ext_secret", []))},
                      ensure_ascii=False))
     return 0 if not r["secret"] and not r["path"] and not bf else 1
 

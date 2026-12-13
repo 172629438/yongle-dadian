@@ -73,7 +73,10 @@ def walk(skip_git=True):
     out = []
     for base, dirs, files in os.walk(ROOT):
         if skip_git:
-            dirs[:] = [d for d in dirs if d not in (".git", "__pycache__")]
+            # 技能库是外部收录内容（523 个第三方技能，带自己的 references/assets）。
+            # 算进「本库有多少文件」会让这个数字失去意义（13045 md 里 99% 不是本库写的）。
+            # 技能库自己的规模单列在 check_skill_lib()。
+            dirs[:] = [d for d in dirs if d not in (".git", "__pycache__", "技能库", "_variants")]
         for f in files:
             out.append(os.path.join(base, f))
     return out
@@ -122,6 +125,49 @@ def check_empty():
 
 
 # ---------- 3. 目录 README ----------
+def check_skill_lib():
+    """技能库规模单列——它是外部收录内容，不计入本库原创统计。"""
+    print("\n=== 技能库规模（外部收录）===")
+    lib = os.path.join(ROOT, "10-skills", "技能库")
+    if not os.path.isdir(lib):
+        print("  技能库不存在")
+        return
+    n_files = n_skills = n_dep = n_variants = 0
+    total = 0
+    for base, dirs, files in os.walk(lib):
+        # 主份与变体分开算：只有主份才配 DEPENDENCIES.md
+        is_variant = os.sep + "_variants" + os.sep in base + os.sep
+        dirs[:] = [d for d in dirs if d not in (".git", "__pycache__")]
+        for f in files:
+            n_files += 1
+            if f == "SKILL.md":
+                if not is_variant:
+                    n_skills += 1
+            elif f == "DEPENDENCIES.md":
+                n_dep += 1
+            try:
+                total += os.path.getsize(os.path.join(base, f))
+            except OSError:
+                pass
+    vdir = os.path.join(lib, "_variants")
+    if os.path.isdir(vdir):
+        n_variants = sum(1 for d in os.listdir(vdir) if os.path.isdir(os.path.join(vdir, d)))
+    print(f"  {n_files} 文件 / {n_skills} 个主份 SKILL.md（含嵌套）/ {n_dep} 份 DEPENDENCIES / {n_variants} 个同名变体 / {total/1048576:.1f} MB")
+    # 基准以 _deps.json 为准：它的 key 数就是「应当有 DEPENDENCIES.md 的技能数」
+    deps_json = os.path.join(lib, "_deps.json")
+    expect = None
+    if os.path.exists(deps_json):
+        try:
+            import json as _json
+            expect = len(_json.load(open(deps_json, encoding="utf-8")))
+        except Exception:
+            expect = None
+    if expect is not None and n_dep < expect:
+        F(f"DEPENDENCIES.md 少 {expect - n_dep} 份（应 {expect} / 已有 {n_dep}）——跑 python tools/gen_deps_md.py")
+    elif expect is not None:
+        print(f"  {expect} 个技能都有 DEPENDENCIES.md")
+
+
 def check_readme_per_dir():
     print("\n=== 目录 README ===")
     missing = [d for d in REQUIRED_DIRS
@@ -253,8 +299,9 @@ def check_governance_covers_tools():
 
 def main():
     print("selfcheck · %s" % ROOT)
+    from collections import Counter
     checks = [check_structure, check_empty, check_readme_per_dir, check_numbers,
-              check_intake, check_autonomy, check_governance_covers_tools]
+              check_skill_lib, check_intake, check_autonomy, check_governance_covers_tools]
     for c in checks:
         c()
 

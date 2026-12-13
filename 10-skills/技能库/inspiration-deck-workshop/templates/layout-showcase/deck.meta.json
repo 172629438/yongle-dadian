@@ -1,0 +1,8 @@
+{
+  "id": "layout-showcase",
+  "name": "布局预览",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 16,
+  "hasSpeakerNotes": false
+}

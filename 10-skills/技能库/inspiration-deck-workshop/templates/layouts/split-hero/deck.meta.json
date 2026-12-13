@@ -1,0 +1,9 @@
+{
+  "id": "layout-split-hero",
+  "name": "分屏叙事",
+  "ratio": "16:9",
+  "theme": "platinum-launch",
+  "layout": "split-hero",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

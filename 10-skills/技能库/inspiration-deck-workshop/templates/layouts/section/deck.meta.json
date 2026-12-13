@@ -1,0 +1,9 @@
+{
+  "id": "layout-section",
+  "name": "章节页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "section",
+  "hasSpeakerNotes": true
+}

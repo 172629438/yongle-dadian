@@ -1,0 +1,9 @@
+{
+  "id": "campaign-review",
+  "name": "活动复盘",
+  "ratio": "16:9",
+  "theme": "platinum-launch",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["platinum-launch", "signal-dashboard"]
+}

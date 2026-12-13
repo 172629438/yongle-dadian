@@ -1,0 +1,9 @@
+{
+  "id": "layout-image-editorial",
+  "name": "杂志图文",
+  "ratio": "16:9",
+  "theme": "editorial-luxe",
+  "layout": "image-editorial",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

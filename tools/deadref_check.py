@@ -22,7 +22,9 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(ROOT, "90-meta", "deleted-files.txt")
-SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+SKIP_DIRS = {".git", "__pycache__", "node_modules", "技能库", "_variants"}
+# `技能库` 同 link_check：第三方技能自己的 references 会提它们自己历史里的名字，
+# 拿本库的删除台账去查它们是错位。**代价**：技能库内部的真死引用看不见。
 # 判定记录类文件本来就该提到被删的东西
 EXEMPT_FILES = {"deleted-files.txt", "逐份复核表.md", "intake-log.md", "sanitization-report.md",
                 "删节补录.md", "收录判据-清单还是方法.md"}

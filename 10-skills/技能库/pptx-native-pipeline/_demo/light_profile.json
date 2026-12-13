@@ -1,0 +1,641 @@
+{
+  "clrScheme": {
+    "dk1": "windowText",
+    "lt1": "window",
+    "dk2": "5A5A5A",
+    "lt2": "C9CACA",
+    "accent1": "E60012",
+    "accent2": "F8B62D",
+    "accent3": "EA5514",
+    "accent4": "D59207",
+    "accent5": "AF3F0E",
+    "accent6": "70AD47",
+    "hlink": "FFFFFF",
+    "folHlink": "FFFFFF"
+  },
+  "fonts": [
+    "Arial",
+    "Arial"
+  ],
+  "masters": 1,
+  "layouts": 14,
+  "slides": [
+    {
+      "idx": 1,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 3,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "FFFFFF",
+        "E8E8E8"
+      ]
+    },
+    {
+      "idx": 2,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "5F5F5F",
+        "808080"
+      ]
+    },
+    {
+      "idx": 3,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 2
+      },
+      "wordart": 0,
+      "colors": []
+    },
+    {
+      "idx": 4,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 5,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 2,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "5F5F5F",
+        "808080"
+      ]
+    },
+    {
+      "idx": 6,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 7,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F",
+        "E60012",
+        "333333"
+      ]
+    },
+    {
+      "idx": 8,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "333333",
+        "5F5F5F",
+        "808080",
+        "C9A063"
+      ]
+    },
+    {
+      "idx": 9,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": []
+    },
+    {
+      "idx": 10,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "5F5F5F",
+        "808080",
+        "FFFFFF",
+        "E60012",
+        "333333"
+      ]
+    },
+    {
+      "idx": 11,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 12,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "333333",
+        "5F5F5F",
+        "808080",
+        "E60012"
+      ]
+    },
+    {
+      "idx": 13,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "E60012",
+        "333333",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 14,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "5F5F5F",
+        "808080",
+        "E60012"
+      ]
+    },
+    {
+      "idx": 15,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "5F5F5F",
+        "E60012",
+        "333333",
+        "808080"
+      ]
+    },
+    {
+      "idx": 16,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 2
+      },
+      "wordart": 0,
+      "colors": []
+    },
+    {
+      "idx": 17,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "333333",
+        "5F5F5F",
+        "E60012",
+        "C9A063"
+      ]
+    },
+    {
+      "idx": 18,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "333333",
+        "E60012",
+        "5F5F5F",
+        "808080"
+      ]
+    },
+    {
+      "idx": 19,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "E60012",
+        "333333",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 20,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "5F5F5F",
+        "808080",
+        "E60012",
+        "333333"
+      ]
+    },
+    {
+      "idx": 21,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 22,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F",
+        "E60012",
+        "333333"
+      ]
+    },
+    {
+      "idx": 23,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 2,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 24,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "FFFFFF",
+        "CCCCCC",
+        "E8E8E8"
+      ]
+    },
+    {
+      "idx": 25,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "333333",
+        "5F5F5F",
+        "808080"
+      ]
+    },
+    {
+      "idx": 26,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "808080",
+        "5F5F5F",
+        "333333"
+      ]
+    },
+    {
+      "idx": 27,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "333333",
+        "5F5F5F",
+        "E60012",
+        "C9A063"
+      ]
+    },
+    {
+      "idx": 28,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "333333",
+        "E60012",
+        "808080",
+        "5F5F5F",
+        "C9A063"
+      ]
+    },
+    {
+      "idx": 29,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 30,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "333333",
+        "808080",
+        "5F5F5F"
+      ]
+    },
+    {
+      "idx": 31,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "808080"
+      ]
+    }
+  ],
+  "reuse": {
+    "images": [
+      {
+        "name": "图片 3",
+        "w": 13.46,
+        "h": 7.57
+      },
+      {
+        "name": "图形 30",
+        "w": 0.88,
+        "h": 0.33
+      },
+      {
+        "name": "图片 9",
+        "w": 7.0,
+        "h": 2.97
+      },
+      {
+        "name": "图片 13",
+        "w": 5.76,
+        "h": 7.5
+      },
+      {
+        "name": "图片 3",
+        "w": 13.33,
+        "h": 7.5
+      },
+      {
+        "name": "图片 2",
+        "w": 13.33,
+        "h": 7.5
+      },
+      {
+        "name": "图片 3",
+        "w": 13.33,
+        "h": 7.5
+      },
+      {
+        "name": "Picture 1",
+        "w": 13.33,
+        "h": 7.5
+      },
+      {
+        "name": "Picture 9",
+        "w": 1.3,
+        "h": 0.49
+      },
+      {
+        "name": "图片 1",
+        "w": 0.97,
+        "h": 0.6
+      }
+    ],
+    "wordart": [],
+    "tables": 21,
+    "charts": 0,
+    "groups": 16
+  },
+  "_note": "colors=dark1-6/accent1-6; slides每页bg/组件/主色 用于理解整份主题并复用"
+}

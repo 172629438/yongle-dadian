@@ -1,0 +1,69 @@
+.campaign-stage {
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, transparent), transparent 44%),
+    var(--bg);
+}
+
+.campaign-scorecard {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.channel-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.retro-decision {
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 22px;
+  background: var(--surface);
+}
+
+.campaign-chip {
+  display: inline-flex;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 7px 13px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.campaign-mix {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 18px;
+}
+
+.creative-patterns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.experiment-ladder {
+  display: grid;
+  gap: 14px;
+}
+
+.experiment-ladder .premium-panel {
+  min-height: 124px;
+}
+
+@media (max-width: 860px) {
+  .premium-grid-12,
+  .campaign-mix,
+  .creative-patterns {
+    grid-template-columns: 1fr;
+  }
+}

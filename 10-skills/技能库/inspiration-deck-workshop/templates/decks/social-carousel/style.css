@@ -1,0 +1,48 @@
+.carousel-cover {
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--accent) 18%, transparent), transparent 46%),
+    var(--bg);
+}
+
+.carousel-chip {
+  display: inline-flex;
+  width: fit-content;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.carousel-step {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 22px;
+}
+
+.carousel-step h3 {
+  margin-top: 0;
+}
+
+.carousel-step .carousel-chip + h3 {
+  margin-top: 16px;
+}
+
+@media print {
+  @page {
+    size: 4in 5in;
+    margin: 0;
+  }
+
+  .deck {
+    width: 4in;
+    height: 5in;
+  }
+
+  .slide {
+    width: 4in;
+    height: 5in;
+  }
+}

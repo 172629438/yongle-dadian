@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="tech-talk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>技术分享</title>
+  <link rel="stylesheet" href="../../../assets/fonts.css">
+  <link rel="stylesheet" href="../../../assets/base.css">
+  <link rel="stylesheet" id="theme-link" href="../../../assets/themes/quantum-grid.css">
+  <link rel="stylesheet" href="../../../assets/layouts/layouts.css">
+  <link rel="stylesheet" href="../../../assets/layouts/premium.css">
+  <link rel="stylesheet" href="../../../assets/animations/animations.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active premium-stage theme-stage" data-title="系统架构">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>Phase 2B-A</span><span>技术分享</span></div>
+      <p class="premium-kicker">Local AI Deck System</p>
+      <h1 class="premium-title-xl" data-anim="hero-slam">系统架构：本地 AI 工作流的演示总览</h1>
+      <p class="lede">把需求、Agent 编排、静态模板和验证门禁连接成一条可复用的演示生产线。</p>
+      <div class="tech-line" data-anim="signal-scan"></div>
+    </div>
+    <aside class="notes"><p>开场先说明本次分享聚焦系统方法：如何让本地文件、模型协作和校验命令组成稳定流程。</p></aside>
+  </section>
+
+  <section class="slide theme-stage" data-title="本地 AI 工作流">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>01</span><span>Workflow</span></div>
+      <p class="premium-kicker">From request to deck</p>
+      <h2 class="h2" data-anim="reveal-mask">本地 AI 工作流：从需求到可验证 deck</h2>
+      <div class="premium-grid-12 anim-card-cascade">
+        <div class="premium-panel tech-node" style="grid-column: span 4;"><h3>输入收敛</h3><p>把目标、受众、页数和边界写成可执行规格，减少后续猜测。</p></div>
+        <div class="premium-panel tech-node" style="grid-column: span 4;"><h3>模板落位</h3><p>优先使用已有主题、布局和动画资产，让页面结构先稳定下来。</p></div>
+        <div class="premium-panel tech-node" style="grid-column: span 4;"><h3>命令验收</h3><p>用 validate 和 smoke tests 检查资源、页数、锚点与元数据。</p></div>
+      </div>
+    </div>
+    <aside class="notes"><p>强调这条链路的价值是可复现：每一步都有文件、命令或检查点，而不是只靠人工记忆。</p></aside>
+  </section>
+
+  <section class="slide theme-stage" data-title="Agent 编排">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>02</span><span>Orchestration</span></div>
+      <p class="premium-kicker">Human in control</p>
+      <h2 class="h2">Agent 编排：人、模型、文件和验证门禁</h2>
+      <div class="tech-map">
+        <div class="premium-panel">
+          <h3>协作拓扑</h3>
+          <p>人负责目标和边界，模型负责生成与修改，仓库文件保存事实，测试命令负责给出是否通过。</p>
+          <div class="tech-line"></div>
+        </div>
+        <div class="premium-panel anim-card-cascade">
+          <div><strong>规格</strong><p>约束可读、可执行、可追踪。</p></div>
+          <div><strong>实现</strong><p>只改允许文件，保留项目原有约定。</p></div>
+          <div><strong>验收</strong><p>失败指向下一块工作，而不是模糊结论。</p></div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes"><p>可以用当前任务举例：实现子任务只碰指定模板，验证失败如果转移到下一个 deck 就代表范围推进。</p></aside>
+  </section>
+
+  <section class="slide theme-stage" data-title="验证管线">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>03</span><span>Quality gates</span></div>
+      <p class="premium-kicker">Validate every handoff</p>
+      <h2 class="h2" data-anim="reveal-mask">验证管线：validate、smoke tests、export preview</h2>
+      <div class="premium-grid-12">
+        <div class="premium-panel" style="grid-column: span 4;"><p class="premium-metric">01</p><h3>结构验证</h3><p>检查页面、辅助区、元数据和资源路径是否一致。</p></div>
+        <div class="premium-panel" style="grid-column: span 4;"><p class="premium-metric">02</p><h3>契约测试</h3><p>确认主题、锚点、动画和本地样式满足阶段要求。</p></div>
+        <div class="premium-panel" style="grid-column: span 4;"><p class="premium-metric">03</p><h3>预览确认</h3><p>导出预览只在显式路径内执行，避免覆盖未知产物。</p></div>
+      </div>
+      <p class="premium-caption">默认 validate 不写入文件，测试输出用于定位下一块需要升级的模板。</p>
+    </div>
+    <aside class="notes"><p>这里说明验证不是最后补救，而是每次交付前必须经过的门禁。</p></aside>
+  </section>
+
+  <section class="slide theme-stage" data-title="架构面板">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>04</span><span>Boundaries</span></div>
+      <p class="premium-kicker">Clear surfaces</p>
+      <h2 class="h2">架构面板：HTML、CSS、runtime、CLI 的边界</h2>
+      <div class="premium-grid-12 anim-card-cascade">
+        <div class="premium-panel tech-node" style="grid-column: span 3;"><h3>HTML</h3><p>承载内容、页序和局部语义。</p></div>
+        <div class="premium-panel tech-node" style="grid-column: span 3;"><h3>CSS</h3><p>主题 token、布局 helper 和 deck 局部增强。</p></div>
+        <div class="premium-panel tech-node" style="grid-column: span 3;"><h3>Runtime</h3><p>处理翻页、概览和播放体验。</p></div>
+        <div class="premium-panel tech-node" style="grid-column: span 3;"><h3>CLI</h3><p>读取模板，执行校验，汇总结构事实。</p></div>
+      </div>
+    </div>
+    <aside class="notes"><p>讲清楚边界能避免把临时需求塞进错误层级，例如不要为了单个模板改 runtime。</p></aside>
+  </section>
+
+  <section class="slide theme-stage" data-title="风险处理">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>05</span><span>Stability</span></div>
+      <p class="premium-kicker">Operational risks</p>
+      <h2 class="h2">风险处理：路径、中文、浏览器和导出稳定性</h2>
+      <table class="layout-table">
+        <thead><tr><th>风险点</th><th>影响</th><th>处理方式</th></tr></thead>
+        <tbody>
+          <tr><td>路径越界</td><td>误写非项目产物</td><td>只接受显式项目根内输出路径</td></tr>
+          <tr><td>中文损坏</td><td>标题和锚点失真</td><td>以 UTF-8 文件和测试锚点为准</td></tr>
+          <tr><td>浏览器差异</td><td>动画或排版不稳定</td><td>使用共享布局和渐进增强动画</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <aside class="notes"><p>提醒听众稳定性来自边界，而不是把所有情况都做成复杂兜底。</p></aside>
+  </section>
+
+  <section class="slide theme-stage" data-title="实现经验">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>06</span><span>Lessons</span></div>
+      <p class="premium-kicker">Implementation lessons</p>
+      <h2 class="h2" data-anim="reveal-mask">实现经验：少而完整、token 优先、模板优先</h2>
+      <div class="premium-ribbon anim-card-cascade">
+        <div class="premium-panel"><h3>少而完整</h3><p>每个 deck 覆盖完整叙事，不堆无关组件。</p></div>
+        <div class="premium-panel"><h3>token 优先</h3><p>颜色、边框和阴影从主题继承，减少局部硬编码。</p></div>
+        <div class="premium-panel"><h3>模板优先</h3><p>把常用结构沉淀为模板，而不是每次重新生成。</p></div>
+      </div>
+    </div>
+    <aside class="notes"><p>这一页可以落到工程习惯：优先复用共享能力，让后续模板升级成本更低。</p></aside>
+  </section>
+
+  <section class="slide premium-stage theme-stage" data-title="下一步">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>07</span><span>Next</span></div>
+      <p class="premium-kicker">Reusable process</p>
+      <h2 class="premium-title-xl" data-anim="hero-slam">下一步：把演示系统变成可复制流程</h2>
+      <div class="premium-grid-12">
+        <div class="premium-panel" style="grid-column: span 6;"><h3>模板矩阵</h3><p>继续升级产品发布、课程模块、提案路演等高频场景。</p></div>
+        <div class="premium-panel" style="grid-column: span 6;"><h3>验证记录</h3><p>让每次提交都能说明通过了什么、还剩哪个 deck。</p></div>
+      </div>
+      <p class="premium-caption">目标不是一次性做完所有能力，而是让每个小步都能被复用和验证。</p>
+    </div>
+    <aside class="notes"><p>收尾时把行动聚焦到下一批模板升级和验证记录，不展开新平台功能。</p></aside>
+  </section>
+</div>
+<script src="../../../assets/runtime.js"></script>
+</body>
+</html>

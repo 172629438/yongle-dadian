@@ -1,0 +1,9 @@
+{
+  "id": "layout-table",
+  "name": "表格页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "table",
+  "hasSpeakerNotes": true
+}

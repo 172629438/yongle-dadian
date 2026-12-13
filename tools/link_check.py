@@ -22,7 +22,10 @@ import json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # v3：空列表 = 扫全库所有 md。保留这个变量是为了需要时收窄范围（调试用）。
 INDEX_FILES = []
-SKIP_DIRS = {".git", "__pycache__", "_inbox", "node_modules"}
+SKIP_DIRS = {".git", "__pycache__", "_inbox", "node_modules", "技能库", "_variants"}
+# `技能库` 为什么可跳：523 个第三方技能原样收录，自带各自的互相引用（SKILL.md / package.json）。
+# 本库的路径规则针对「本库自己写的文档」；拿它去查别人的技能，报的 2000+ 条全是噪声。
+# **代价**：技能库内部的真死链本检查器看不见。补偿在下——”技能库入口体检“只查三个入口文件。
 # 判定记录类文件：它们本来就该引用已删/已改的路径
 LINK_EXEMPT = {"deleted-files.txt", "逐份复核表.md", "intake-log.md", "sanitization-report.md",
                "删节补录.md"}

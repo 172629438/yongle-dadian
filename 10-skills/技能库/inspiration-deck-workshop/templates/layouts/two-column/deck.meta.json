@@ -1,0 +1,9 @@
+{
+  "id": "layout-two-column",
+  "name": "双栏页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "two-column",
+  "hasSpeakerNotes": true
+}

@@ -1,0 +1,9 @@
+{
+  "id": "layout-quote-impact",
+  "name": "观点定调",
+  "ratio": "16:9",
+  "theme": "editorial-luxe",
+  "layout": "quote-impact",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

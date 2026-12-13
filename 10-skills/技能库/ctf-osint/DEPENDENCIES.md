@@ -1,0 +1,32 @@
+# 依赖与环境 · ctf-osint
+
+> 本文件由 `tools/gen_deps_md.py` 从 `_deps.json` 生成。改了技能内容要重跑 `python tools/deps_scan.py && python tools/gen_deps_md.py`。
+
+**判定：需要系统工具。** 缺了它命令会「不是内部或外部命令」，技能里的调用全部失效。
+
+## Python 包
+
+| 包 | 装法 |
+|---|---|
+| `playwright` | `pip install playwright`（或 `uv pip install playwright`） |
+| `shodan` | `pip install shodan`（或 `uv pip install shodan`） |
+
+> Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import playwright"` 确认。
+
+## 系统工具
+
+| 工具 | 用途 | Windows | macOS | Linux |
+|---|---|---|---|---|
+| `gh` | GitHub CLI | `winget install GitHub.cli` | `brew install gh` | `sudo apt install gh` |
+| `nmap` | 端口扫描 | `winget install Insecure.Nmap` | `brew install nmap` | `sudo apt install nmap` |
+
+> 装完要开新终端（PATH 才会刷新）。Windows 上用 `where <工具>`、macOS/Linux 用 `which <工具>` 确认。
+
+## 判定依据（抓到的原文片段）
+
+- `SKILL.md pip install: shodan`
+- `SKILL.md 安装语境/命令: gh`
+- `SKILL.md 安装语境/命令: nmap`
+- `SKILL.md 提及库: playwright（浏览器自动化）`
+
+> 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

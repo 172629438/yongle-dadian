@@ -1,0 +1,9 @@
+{
+  "id": "layout-metric-story",
+  "name": "指标故事",
+  "ratio": "16:9",
+  "theme": "executive-ink",
+  "layout": "metric-story",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

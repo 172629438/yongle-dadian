@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-07-14T09:30:00Z",
+  "weights": {
+    "skill_bias": {},
+    "synergy_pairs": {},
+    "negative_routes": {},
+    "context_boosts": {}
+  },
+  "stats": {
+    "total_corrections": 0,
+    "locked_weights": 0,
+    "active_weights": 0,
+    "decayed_count": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "layout-timeline-ribbon",
+  "name": "绶带时间线",
+  "ratio": "16:9",
+  "theme": "quantum-grid",
+  "layout": "timeline-ribbon",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

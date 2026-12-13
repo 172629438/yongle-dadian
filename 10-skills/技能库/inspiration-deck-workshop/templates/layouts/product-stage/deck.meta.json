@@ -1,0 +1,9 @@
+{
+  "id": "layout-product-stage",
+  "name": "产品舞台",
+  "ratio": "16:9",
+  "theme": "black-gold-stage",
+  "layout": "product-stage",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

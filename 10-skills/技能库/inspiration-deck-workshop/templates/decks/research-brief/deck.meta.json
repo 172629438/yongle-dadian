@@ -1,0 +1,9 @@
+{
+  "id": "research-brief",
+  "name": "调研简报",
+  "ratio": "16:9",
+  "theme": "editorial-luxe",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["editorial-luxe", "quantum-grid"]
+}

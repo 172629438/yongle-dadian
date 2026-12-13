@@ -1,0 +1,9 @@
+{
+  "id": "tech-talk",
+  "name": "技术分享",
+  "ratio": "16:9",
+  "theme": "quantum-grid",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["quantum-grid", "neon-orbit"]
+}

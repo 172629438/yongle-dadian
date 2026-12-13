@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="theme-showcase">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>主题预览</title>
+  <link rel="stylesheet" href="../../assets/fonts.css">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" id="theme-link" href="../../assets/themes/clear-board.css">
+  <link rel="stylesheet" href="../../assets/animations/animations.css">
+  <style>
+    .showcase-head { max-width: 900px; }
+    .showcase-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) 280px; gap: 28px; align-items: stretch; margin-top: 28px; }
+    .showcase-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .showcase-card h3 { margin: 0 0 10px; font-size: 22px; line-height: 1.2; }
+    .showcase-card p { margin: 0; color: var(--text-2); font-size: 16px; line-height: 1.5; }
+    .showcase-side { display: grid; gap: 18px; }
+    .showcase-kpi { padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .showcase-number { display: block; margin-bottom: 8px; font-size: 58px; line-height: .95; font-weight: 800; color: var(--accent); }
+    .showcase-kpi span:last-child { color: var(--text-2); font-size: 16px; }
+    .mini-block { padding: 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-soft); color: var(--text-2); }
+    .mini-block h3 { margin: 0 0 12px; color: var(--text-1); font-size: 18px; }
+    .mini-block ul { margin: 0; padding-left: 20px; line-height: 1.7; }
+    .mini-block table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .mini-block th, .mini-block td { padding: 8px 0; border-bottom: 1px solid var(--border); text-align: left; }
+    .theme-tag { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 999px; color: var(--text-2); background: var(--surface); }
+    @media (max-width: 900px) {
+      .slide { padding: 40px 28px; }
+      .h1 { font-size: 48px; }
+      .h2 { font-size: 34px; }
+      .lede { font-size: 19px; }
+      .showcase-layout { grid-template-columns: 1fr; gap: 18px; }
+      .showcase-cards { grid-template-columns: 1fr; }
+      .showcase-number { font-size: 42px; }
+    }
+  </style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active" data-title="主题预览封面" data-theme="clear-board">
+    <p class="kicker">Theme Showcase</p>
+    <div class="showcase-head">
+      <h1 class="h1" data-anim="rise-in">主题预览</h1>
+      <p class="lede">用一份静态 deck 浏览 15 个内置主题。每一页都使用相同的信息结构，方便比较标题、正文、卡片、数字和表格的视觉表现。</p>
+      <span class="theme-tag">默认主题：clear-board</span>
+    </div>
+  </section>
+
+  <section class="slide" data-title="clear-board 主题" data-theme="clear-board">
+    <p class="kicker">01 / clear-board</p>
+    <h2 class="h2">清爽白板的工作节奏</h2>
+    <p class="lede">适合培训、工作坊和团队同步，强调明确层级与轻量信息组织。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>结构清楚</h3><p>标题、摘要和模块边界都保持直接可读。</p></div>
+        <div class="card showcase-card"><h3>留白稳定</h3><p>页面承载信息时仍能保持舒展。</p></div>
+        <div class="card showcase-card"><h3>协作友好</h3><p>适合在评审和课堂里快速解释。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">15</span><span>个主题可连续预览</span></div>
+        <div class="mini-block"><h3>检查项</h3><ul><li>标题对比</li><li>卡片阴影</li><li>正文灰阶</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="mist-blue 主题" data-theme="mist-blue">
+    <p class="kicker">02 / mist-blue</p>
+    <h2 class="h2">平静的业务汇报页</h2>
+    <p class="lede">用克制的色彩处理策略、提案和阶段性复盘，让重点不被装饰抢走。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>语气稳健</h3><p>适合面向管理层的节奏和密度。</p></div>
+        <div class="card showcase-card"><h3>层级温和</h3><p>强调内容而不是制造视觉噪声。</p></div>
+        <div class="card showcase-card"><h3>适配长文</h3><p>摘要和结论可以并列呈现。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">3.2x</span><span>更快定位重点模块</span></div>
+        <div class="mini-block"><h3>样例表</h3><table><tr><th>区域</th><th>状态</th></tr><tr><td>目标</td><td>清晰</td></tr><tr><td>风险</td><td>可控</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="data-brief 主题" data-theme="data-brief">
+    <p class="kicker">03 / data-brief</p>
+    <h2 class="h2">数据简报的快速阅读</h2>
+    <p class="lede">围绕指标、洞察和行动建议组织信息，适合仪表盘讲解和市场分析。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>指标优先</h3><p>数字区块可以作为页面锚点。</p></div>
+        <div class="card showcase-card"><h3>结论前置</h3><p>读者先看到判断，再进入证据。</p></div>
+        <div class="card showcase-card"><h3>表格清晰</h3><p>小型数据块用于补足上下文。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">82%</span><span>示例指标完成率</span></div>
+        <div class="mini-block"><h3>指标表</h3><table><tr><th>项</th><th>值</th></tr><tr><td>样本</td><td>240</td></tr><tr><td>波动</td><td>+6%</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="deep-code 主题" data-theme="deep-code">
+    <p class="kicker">04 / deep-code</p>
+    <h2 class="h2">工程演示的深色焦点</h2>
+    <p class="lede">适合代码走查、工具演示和技术主题发布，让屏幕环境更接近开发语境。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>暗色底座</h3><p>降低环境光干扰，突出重点内容。</p></div>
+        <div class="card showcase-card"><h3>高对比文本</h3><p>便于展示终端、接口和架构片段。</p></div>
+        <div class="card showcase-card"><h3>技术气质</h3><p>适合开发者会议和内部评审。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">99.9</span><span>示例服务可用性</span></div>
+        <div class="mini-block"><h3>运行清单</h3><ul><li>构建通过</li><li>接口稳定</li><li>日志清楚</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="terminal-signal 主题" data-theme="terminal-signal">
+    <p class="kicker">05 / terminal-signal</p>
+    <h2 class="h2">终端信号的紧凑表达</h2>
+    <p class="lede">为运维、安全和系统工具场景准备，页面密度更高，强调状态和反馈。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>状态明显</h3><p>快速区分成功、等待和异常信息。</p></div>
+        <div class="card showcase-card"><h3>节奏利落</h3><p>适合较短句和命令式内容。</p></div>
+        <div class="card showcase-card"><h3>边界明确</h3><p>模块之间的分隔更适合扫描。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">24</span><span>小时监控窗口</span></div>
+        <div class="mini-block"><h3>事件表</h3><table><tr><th>级别</th><th>数量</th></tr><tr><td>Info</td><td>18</td></tr><tr><td>Warn</td><td>2</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="blueprint-grid 主题" data-theme="blueprint-grid">
+    <p class="kicker">06 / blueprint-grid</p>
+    <h2 class="h2">架构讨论的蓝图感</h2>
+    <p class="lede">适合平台规划、系统设计和路线图拆解，让空间关系更容易被理解。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>空间秩序</h3><p>卡片可以承载模块、服务或阶段。</p></div>
+        <div class="card showcase-card"><h3>推演友好</h3><p>适合逐步解释依赖和接口。</p></div>
+        <div class="card showcase-card"><h3>计划导向</h3><p>帮助读者把抽象结构落到执行。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">4</span><span>个核心模块</span></div>
+        <div class="mini-block"><h3>模块表</h3><table><tr><th>层</th><th>角色</th></tr><tr><td>Core</td><td>计算</td></tr><tr><td>View</td><td>呈现</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="soft-card 主题" data-theme="soft-card">
+    <p class="kicker">07 / soft-card</p>
+    <h2 class="h2">柔和卡片的课程笔记</h2>
+    <p class="lede">适合教学、作品集和创作者更新，信息亲切，模块边界轻柔。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>阅读轻松</h3><p>卡片内容可以承载小结和提示。</p></div>
+        <div class="card showcase-card"><h3>语气友好</h3><p>适合面向学习者的说明文字。</p></div>
+        <div class="card showcase-card"><h3>组织自然</h3><p>段落、清单和数字可以柔和共存。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">6</span><span>分钟完成一页复盘</span></div>
+        <div class="mini-block"><h3>课堂清单</h3><ul><li>概念</li><li>示例</li><li>练习</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="editorial-space 主题" data-theme="editorial-space">
+    <p class="kicker">08 / editorial-space</p>
+    <h2 class="h2">编辑留白里的案例叙事</h2>
+    <p class="lede">用于案例研究、视觉随笔和品牌故事，让内容像一篇结构化长文。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>篇章感</h3><p>每张卡片像一个短章节。</p></div>
+        <div class="card showcase-card"><h3>留白充足</h3><p>适合搭配较长摘要和引用。</p></div>
+        <div class="card showcase-card"><h3>节制表达</h3><p>让观点与证据保持均衡。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">12</span><span>页案例故事线</span></div>
+        <div class="mini-block"><h3>段落表</h3><table><tr><th>章</th><th>用途</th></tr><tr><td>开场</td><td>背景</td></tr><tr><td>结尾</td><td>启发</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="journal-spark 主题" data-theme="journal-spark">
+    <p class="kicker">09 / journal-spark</p>
+    <h2 class="h2">灵感手账的创作过程</h2>
+    <p class="lede">适合反思、草稿和想法合集，页面允许更个人化的表达。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>想法收束</h3><p>把碎片整理成可讲述的线索。</p></div>
+        <div class="card showcase-card"><h3>过程可见</h3><p>适合展示探索、选择和取舍。</p></div>
+        <div class="card showcase-card"><h3>温度更高</h3><p>用于创意复盘时更像手边笔记。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">27</span><span>条灵感片段</span></div>
+        <div class="mini-block"><h3>整理步骤</h3><ul><li>收集</li><li>归类</li><li>讲述</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="future-gradient 主题" data-theme="future-gradient">
+    <p class="kicker">10 / future-gradient</p>
+    <h2 class="h2">未来发布的高能开场</h2>
+    <p class="lede">适合产品发布、愿景提案和创新展示，画面更有推进感。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>动势强</h3><p>适合讲述增长、发布和突破。</p></div>
+        <div class="card showcase-card"><h3>视觉鲜明</h3><p>让主张和数字更容易被记住。</p></div>
+        <div class="card showcase-card"><h3>适合首屏</h3><p>在演示开场建立情绪与方向。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">2.0</span><span>版本发布节奏</span></div>
+        <div class="mini-block"><h3>发布清单</h3><ul><li>亮点</li><li>演示</li><li>行动</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="glass-light 主题" data-theme="glass-light">
+    <p class="kicker">11 / glass-light</p>
+    <h2 class="h2">轻透质感的功能展示</h2>
+    <p class="lede">适合功能揭晓、投资人预览和应用展示，强调现代感与层次。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>层次轻盈</h3><p>模块看起来更像界面组件。</p></div>
+        <div class="card showcase-card"><h3>适配截图</h3><p>可与产品画面或流程图搭配。</p></div>
+        <div class="card showcase-card"><h3>表达精致</h3><p>适合展示新能力和关键细节。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">8</span><span>个核心功能点</span></div>
+        <div class="mini-block"><h3>功能表</h3><table><tr><th>项</th><th>状态</th></tr><tr><td>搜索</td><td>已上线</td></tr><tr><td>导出</td><td>预览中</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="brand-pop 主题" data-theme="brand-pop">
+    <p class="kicker">12 / brand-pop</p>
+    <h2 class="h2">品牌活动的明快节拍</h2>
+    <p class="lede">适合活动提案、增长更新和品牌激活，节奏更直接，记忆点更强。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>情绪明亮</h3><p>用于活动页时能快速建立氛围。</p></div>
+        <div class="card showcase-card"><h3>重点醒目</h3><p>数字和行动项有更强的存在感。</p></div>
+        <div class="card showcase-card"><h3>表达轻快</h3><p>适合短句和高频翻页场景。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">48K</span><span>示例触达人数</span></div>
+        <div class="mini-block"><h3>活动清单</h3><ul><li>主题</li><li>渠道</li><li>复盘</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="paper-research 主题" data-theme="paper-research">
+    <p class="kicker">13 / paper-research</p>
+    <h2 class="h2">研究摘要的证据秩序</h2>
+    <p class="lede">用于文献综述、研究总结和研讨课，适合呈现安静、严谨的内容。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>证据导向</h3><p>把观察、方法和结论拆开呈现。</p></div>
+        <div class="card showcase-card"><h3>阅读耐心</h3><p>适合承载较密的学术表达。</p></div>
+        <div class="card showcase-card"><h3>引用友好</h3><p>小表格可记录样本和方法差异。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">36</span><span>篇文献样本</span></div>
+        <div class="mini-block"><h3>研究表</h3><table><tr><th>维度</th><th>说明</th></tr><tr><td>方法</td><td>访谈</td></tr><tr><td>结论</td><td>支持</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="consulting-pro 主题" data-theme="consulting-pro">
+    <p class="kicker">14 / consulting-pro</p>
+    <h2 class="h2">咨询提案的建议框架</h2>
+    <p class="lede">适合决策备忘、政策建议和咨询 deck，强调问题、路径与推荐动作。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>逻辑清晰</h3><p>三段式卡片适合承载论证链。</p></div>
+        <div class="card showcase-card"><h3>结论明确</h3><p>适合把建议放在页面中心。</p></div>
+        <div class="card showcase-card"><h3>行动导向</h3><p>方便安排下一步和责任人。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">5</span><span>项优先建议</span></div>
+        <div class="mini-block"><h3>决策表</h3><table><tr><th>动作</th><th>优先级</th></tr><tr><td>评估</td><td>高</td></tr><tr><td>试点</td><td>中</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="minimal-stage 主题" data-theme="minimal-stage">
+    <p class="kicker">15 / minimal-stage</p>
+    <h2 class="h2">极简演讲的现场焦点</h2>
+    <p class="lede">用于演讲、会议发言和答辩，页面减少噪声，把注意力留给讲述者。</p>
+    <div class="showcase-layout">
+      <div class="showcase-cards">
+        <div class="card showcase-card"><h3>主张突出</h3><p>大标题适合承载一句关键判断。</p></div>
+        <div class="card showcase-card"><h3>节奏从容</h3><p>每页只保留必要的信息密度。</p></div>
+        <div class="card showcase-card"><h3>现场友好</h3><p>适合投影、讲台和快速切页。</p></div>
+      </div>
+      <div class="showcase-side">
+        <div class="showcase-kpi"><span class="showcase-number">18</span><span>分钟演讲窗口</span></div>
+        <div class="mini-block"><h3>讲述节奏</h3><ul><li>开题</li><li>论证</li><li>收束</li></ul></div>
+      </div>
+    </div>
+  </section>
+</div>
+<script src="../../assets/runtime.js"></script>
+<script>
+  (function () {
+    "use strict";
+
+    const link = document.getElementById("theme-link");
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    if (!link || slides.length === 0) return;
+
+    function applyTheme() {
+      const active = document.querySelector(".slide.is-active") || slides[0];
+      const theme = active.getAttribute("data-theme") || "clear-board";
+      link.setAttribute("href", `../../assets/themes/${theme}.css`);
+    }
+
+    slides.forEach((slide) => {
+      new MutationObserver(applyTheme).observe(slide, { attributes: true, attributeFilter: ["class"] });
+    });
+    window.addEventListener("hashchange", applyTheme);
+    document.addEventListener("DOMContentLoaded", applyTheme);
+    applyTheme();
+  })();
+</script>
+</body>
+</html>

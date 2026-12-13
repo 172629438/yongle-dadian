@@ -1,0 +1,9 @@
+{
+  "id": "layout-three-cards",
+  "name": "三卡片",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "three-cards",
+  "hasSpeakerNotes": true
+}

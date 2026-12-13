@@ -1,0 +1,9 @@
+{
+  "id": "layout-chart",
+  "name": "图表页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "chart",
+  "hasSpeakerNotes": true
+}

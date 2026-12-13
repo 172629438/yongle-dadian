@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en" data-deck-id="fx-showcase">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Canvas FX Showcase</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/fonts.css">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" id="theme-link" href="../../assets/themes/deep-code.css">
+  <link rel="stylesheet" href="../../assets/animations/animations.css">
+  <style>
+    .fx-cover,
+    .fx-layout {
+      max-width: 1040px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .fx-cover {
+      display: grid;
+      gap: 24px;
+    }
+
+    .fx-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .fx-copy {
+      display: grid;
+      gap: 18px;
+    }
+
+    .fx-copy .lede {
+      max-width: 720px;
+    }
+
+    .fx-panel,
+    .fx-stat {
+      border: 1px solid color-mix(in srgb, var(--border) 72%, white);
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(8px);
+    }
+
+    .fx-panel {
+      display: grid;
+      gap: 18px;
+      padding: 26px;
+    }
+
+    .fx-panel h3,
+    .fx-panel p {
+      margin: 0;
+    }
+
+    .fx-panel h3 {
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    .fx-panel p {
+      color: var(--text-2);
+      font-size: 17px;
+      line-height: 1.55;
+    }
+
+    .fx-chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .fx-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--text-2);
+      background: color-mix(in srgb, var(--surface-soft) 86%, transparent);
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .fx-stat {
+      padding: 24px;
+    }
+
+    .fx-stat strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-size: 58px;
+      line-height: .95;
+    }
+
+    .fx-stat span {
+      color: var(--text-2);
+      font-size: 16px;
+      line-height: 1.45;
+    }
+
+    .fx-showcase-slide::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(90deg, color-mix(in srgb, var(--bg) 92%, transparent), transparent 52%),
+        radial-gradient(circle at 72% 38%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 34%);
+    }
+
+    @media (max-width: 900px) {
+      .slide {
+        padding: 40px 28px;
+      }
+
+      .h1 {
+        font-size: 46px;
+      }
+
+      .h2 {
+        font-size: 34px;
+      }
+
+      .lede {
+        font-size: 18px;
+      }
+
+      .fx-layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .fx-stat strong {
+        font-size: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active" data-title="Canvas FX Showcase Cover">
+    <div class="fx-cover">
+      <p class="kicker">Canvas FX Showcase</p>
+      <h1 class="h1" data-anim="rise-in">Five lightweight canvas effects for live HTML decks</h1>
+      <p class="lede">Each slide activates one canvas layer behind readable content, then stops it when navigation moves on.</p>
+      <div class="fx-chip-row">
+        <span class="fx-chip">active slide only</span>
+        <span class="fx-chip">readable foreground text</span>
+        <span class="fx-chip">reduced-motion aware</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide fx-showcase-slide" data-title="Particle Field FX" data-fx="particle-field">
+    <div class="fx-layout">
+      <div class="fx-copy">
+        <p class="kicker">01 / particle-field</p>
+        <h2 class="h2" data-anim="fade-up">A calm field for exploration and discovery</h2>
+        <p class="lede">Use this when a topic is still forming: ideas are visible, lightly connected, and not yet locked into a final structure.</p>
+      </div>
+      <div class="fx-panel">
+        <h3>Best for</h3>
+        <p>Research openings, brainstorming recaps, concept maps, and any slide that needs motion without stealing focus.</p>
+        <div class="fx-stat"><strong>28</strong><span>low-intensity points drift behind the slide content</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide fx-showcase-slide" data-title="Starfield FX" data-fx="starfield">
+    <div class="fx-layout">
+      <div class="fx-copy">
+        <p class="kicker">02 / starfield</p>
+        <h2 class="h2" data-anim="fade-up">A quiet backdrop for vision and scale</h2>
+        <p class="lede">The starfield gives broad strategy pages a sense of depth while keeping the headline and supporting copy in the foreground.</p>
+      </div>
+      <div class="fx-panel">
+        <h3>Best for</h3>
+        <p>Roadmaps, future-state narratives, product vision, launch openings, and closing slides with a broad horizon.</p>
+        <div class="fx-stat"><strong>36</strong><span>soft stars move slowly across the canvas layer</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide fx-showcase-slide" data-title="Knowledge Graph FX" data-fx="knowledge-graph">
+    <div class="fx-layout">
+      <div class="fx-copy">
+        <p class="kicker">03 / knowledge-graph</p>
+        <h2 class="h2" data-anim="fade-up">Visible relationships without a heavy diagram</h2>
+        <p class="lede">Use it to suggest systems, dependencies, or learning paths while the actual argument remains in clean text blocks.</p>
+      </div>
+      <div class="fx-panel">
+        <h3>Best for</h3>
+        <p>Architecture explanations, topic clusters, second-brain workflows, and evidence chains that need a connected atmosphere.</p>
+        <div class="fx-stat"><strong>18</strong><span>nodes move gently and redraw nearby connections</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide fx-showcase-slide" data-title="Data Stream FX" data-fx="data-stream">
+    <div class="fx-layout">
+      <div class="fx-copy">
+        <p class="kicker">04 / data-stream</p>
+        <h2 class="h2" data-anim="fade-up">A signal layer for technical or analytical stories</h2>
+        <p class="lede">The moving stream works well behind dashboards, diagnostics, operations updates, and brief moments of data atmosphere.</p>
+      </div>
+      <div class="fx-panel">
+        <h3>Best for</h3>
+        <p>System monitoring, model evaluation, data pipelines, security reviews, and engineering progress reports.</p>
+        <div class="fx-stat"><strong>18</strong><span>columns of compact values animate at low contrast</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide fx-showcase-slide" data-title="Spark Burst FX" data-fx="spark-burst">
+    <div class="fx-layout">
+      <div class="fx-copy">
+        <p class="kicker">05 / spark-burst</p>
+        <h2 class="h2" data-anim="fade-up">A restrained burst for reveals and milestones</h2>
+        <p class="lede">Use this sparingly when a slide announces a result, a launch, or a decision that deserves a short visual lift.</p>
+      </div>
+      <div class="fx-panel">
+        <h3>Best for</h3>
+        <p>Milestone reveals, final recommendations, launch moments, and transition slides that need a quick pulse of energy.</p>
+        <div class="fx-stat"><strong>24</strong><span>brief sparks reset in a soft repeating cycle</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+<script src="../../assets/animations/fx-runtime.js"></script>
+<script src="../../assets/runtime.js"></script>
+</body>
+</html>

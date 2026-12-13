@@ -1,0 +1,15 @@
+{
+  "name": "longi-dark",
+  "style": "premium dark · full-bleed photo/navy gradient",
+  "palette": {
+    "bg0": "070D1A", "bg1": "101F3A", "bloom": "2B4A73",
+    "card": "14233E", "card2": "0F1B31", "border": "2A3D5C",
+    "txt": "FFFFFF", "body": "AEBBD0", "gold": "D8A948",
+    "gold_measured": "F9F2CF", "gold_deep": "8A643E", "gold_solid": "C08B2F",
+    "red": "E60012"
+  },
+  "gold_note": "gold=D8A948 为早期提取值；2026-09-26 实测（deck-apprentice 8 份）金家族为 高光端 F9F2CF / 暗端 8A643E / 纯色金 C08B2F，渐变配方 #FFFFFF@0->#F9F2CF@75->#8A643E@100 / 40deg",
+  "fonts": {"display": "Nunito Sans"},
+  "layout": {"w": 18.9, "h": 10.63, "margin": 0.95},
+  "signature": "暗夜渐变底+光晕，白色大字标题+灰引导，圆角细边框卡片，页脚面包屑+金字章节+页码，白/金/红细线数据"
+}

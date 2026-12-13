@@ -1,0 +1,13 @@
+{
+  "name": "longi-light",
+  "style": "corporate light · price meeting",
+  "palette": {
+    "bg": "F4F6F9", "card": "FFFFFF", "border": "DCE3EA",
+    "title": "1F2430", "sub": "404655", "gray": "6B7280",
+    "red": "E60012", "gold": "F8B62D", "orange": "EA5514",
+    "highlight_bg": "FBE9E9", "tag": "商密 AA"
+  },
+  "fonts": {"display": "Arial"},
+  "layout": {"w": 13.33, "h": 7.5, "margin": 0.7},
+  "signature": "浅蓝灰底+白卡片：左上红竖条+加粗标题，右上logo+商密标；卡片左侧红/金竖条+大号数值+灰正文；红色箭头流程；粉红高亮条装结论；胶囊chip区域；页码右下"
+}

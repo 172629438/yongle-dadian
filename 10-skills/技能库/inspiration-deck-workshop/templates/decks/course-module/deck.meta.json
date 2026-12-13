@@ -1,0 +1,9 @@
+{
+  "id": "course-module",
+  "name": "课程模块",
+  "ratio": "16:9",
+  "theme": "editorial-luxe",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["editorial-luxe", "executive-ink"]
+}

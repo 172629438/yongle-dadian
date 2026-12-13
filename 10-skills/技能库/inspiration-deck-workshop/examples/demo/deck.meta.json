@@ -1,0 +1,8 @@
+{
+  "id": "starter",
+  "name": "Starter Deck",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 3,
+  "hasSpeakerNotes": true
+}

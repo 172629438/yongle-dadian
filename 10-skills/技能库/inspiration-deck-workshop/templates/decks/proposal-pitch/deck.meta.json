@@ -1,0 +1,9 @@
+{
+  "id": "proposal-pitch",
+  "name": "提案路演",
+  "ratio": "16:9",
+  "theme": "black-gold-stage",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["black-gold-stage", "executive-ink"]
+}

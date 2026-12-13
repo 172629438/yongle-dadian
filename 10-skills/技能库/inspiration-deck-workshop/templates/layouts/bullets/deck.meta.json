@@ -1,0 +1,9 @@
+{
+  "id": "layout-bullets",
+  "name": "要点页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "bullets",
+  "hasSpeakerNotes": true
+}

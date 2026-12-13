@@ -1,0 +1,9 @@
+{
+  "id": "layout-big-number",
+  "name": "大数字",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "big-number",
+  "hasSpeakerNotes": true
+}

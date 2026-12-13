@@ -1,0 +1,53 @@
+.roadmap-stage {
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, transparent), transparent 42%),
+    var(--bg);
+}
+
+.roadmap-line {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.roadmap-milestone {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 22px;
+}
+
+.dependency-tag {
+  display: inline-flex;
+  width: fit-content;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 12px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.roadmap-list {
+  display: grid;
+  gap: 14px;
+}
+
+.roadmap-list .premium-panel {
+  min-height: 150px;
+}
+
+.risk-score {
+  color: var(--accent);
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1;
+  margin: 8px 0 12px;
+}
+
+@media (max-width: 860px) {
+  .roadmap-line,
+  .premium-grid-12 {
+    grid-template-columns: 1fr;
+  }
+}

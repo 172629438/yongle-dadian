@@ -1,0 +1,29 @@
+{
+  "name": "inspiration-deck-workshop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "灵感演示工坊：面向本地 Agent 的跨平台 HTML 演示文稿工具包。",
+  "scripts": {
+    "doctor": "node tools/cli.mjs doctor",
+    "build:theme-showroom": "node tools/build-theme-showroom-site.mjs",
+    "list": "node tools/cli.mjs list templates",
+    "validate": "node tools/cli.mjs validate templates/starter",
+    "test": "node test/validate-smoke.mjs",
+    "test:scripts": "node test/script-smoke.mjs",
+    "test:doctor": "node test/doctor-smoke.mjs",
+    "test:export": "node test/export-smoke.mjs",
+    "test:animations": "node test/animations-smoke.mjs",
+    "test:fx": "node test/fx-smoke.mjs",
+    "test:themes": "node test/themes-smoke.mjs",
+    "test:layouts": "node test/layouts-smoke.mjs",
+    "test:decks": "node test/decks-smoke.mjs",
+    "test:visual": "node test/visual-showcase-smoke.mjs",
+    "test:theme-gallery": "node test/theme-animation-gallery-smoke.mjs",
+    "test:catalog": "node test/catalog-smoke.mjs",
+    "test:delivery": "node test/client-delivery-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

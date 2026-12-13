@@ -1,0 +1,9 @@
+{
+  "id": "layout-cover",
+  "name": "封面页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "cover",
+  "hasSpeakerNotes": true
+}

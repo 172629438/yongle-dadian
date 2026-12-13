@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tech-talk",
+    "name": "技术分享",
+    "scenario": "技术分享",
+    "ratio": "16:9",
+    "theme": "deep-code",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["架构讲解", "Agent 工作流", "工程复盘"]
+  },
+  {
+    "id": "business-report",
+    "name": "项目汇报",
+    "scenario": "商业/项目汇报",
+    "ratio": "16:9",
+    "theme": "data-brief",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["周报", "项目复盘", "业务进展"]
+  },
+  {
+    "id": "product-launch",
+    "name": "产品发布",
+    "scenario": "产品发布",
+    "ratio": "16:9",
+    "theme": "future-gradient",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["新功能发布", "AI 工具展示", "版本发布"]
+  },
+  {
+    "id": "social-carousel",
+    "name": "社媒图文",
+    "scenario": "小红书/社媒图文",
+    "ratio": "4:5",
+    "theme": "brand-pop",
+    "slides": 6,
+    "hasSpeakerNotes": false,
+    "recommendedFor": ["小红书图文", "知识卡片", "社媒轮播"]
+  },
+  {
+    "id": "course-module",
+    "name": "课程模块",
+    "scenario": "课程/教学模块",
+    "ratio": "16:9",
+    "theme": "soft-card",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["课程单元", "教学讲义", "训练营"]
+  },
+  {
+    "id": "proposal-pitch",
+    "name": "提案路演",
+    "scenario": "投资/提案 pitch",
+    "ratio": "16:9",
+    "theme": "consulting-pro",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["客户提案", "投资路演", "方案评审"]
+  },
+  {
+    "id": "project-roadmap",
+    "name": "项目路线图",
+    "scenario": "项目规划",
+    "ratio": "16:9",
+    "theme": "executive-ink",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["路线规划", "里程碑对齐", "项目启动"]
+  },
+  {
+    "id": "research-brief",
+    "name": "调研简报",
+    "scenario": "研究/洞察简报",
+    "ratio": "16:9",
+    "theme": "editorial-luxe",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["用户调研", "市场洞察", "竞品分析"]
+  },
+  {
+    "id": "workshop-playbook",
+    "name": "工作坊手册",
+    "scenario": "工作坊/共创流程",
+    "ratio": "16:9",
+    "theme": "vivid-pop",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["共创工作坊", "团队对齐", "练习说明"]
+  },
+  {
+    "id": "campaign-review",
+    "name": "活动复盘",
+    "scenario": "营销/增长复盘",
+    "ratio": "16:9",
+    "theme": "platinum-launch",
+    "slides": 8,
+    "hasSpeakerNotes": true,
+    "recommendedFor": ["营销复盘", "增长实验", "内容发布回顾"]
+  }
+]

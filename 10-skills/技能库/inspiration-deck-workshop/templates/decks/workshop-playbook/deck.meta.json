@@ -1,0 +1,9 @@
+{
+  "id": "workshop-playbook",
+  "name": "工作坊手册",
+  "ratio": "16:9",
+  "theme": "vivid-pop",
+  "slides": 8,
+  "hasSpeakerNotes": true,
+  "recommendedThemes": ["vivid-pop", "editorial-luxe"]
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Travel checklist</title>
+<script type="application/json" data-card-manifest>
+{"spec":"1.0","stateSchema":{"type":"object","properties":{"items":{"type":"array"}}}}
+</script>
+<script type="application/json" data-card-state>
+{"items":[{"text":"Passport","done":false},{"text":"Charger","done":false}],"uiLanguage":"en"}
+</script>
+</head>
+<body>
+<h1>Travel checklist</h1>
+<p>This default snapshot stays useful before any host capability is available.</p>
+<p id="save-status" role="status">Changes stay in this open file; open in a supporting host to keep progress.</p>
+<ul id="checklist">
+  <li><label><input type="checkbox" data-item="Passport"> Passport</label></li>
+  <li><label><input type="checkbox" data-item="Charger"> Charger</label></li>
+</ul>
+<script>
+(function () {
+  var api = window.card;
+  var inputs = [];
+  var canPersist = false;
+  var status = document.getElementById('save-status');
+  var snapshot = JSON.parse(document.querySelector('[data-card-state]').textContent);
+  function render(values) {
+    if (!Array.isArray(values)) return;
+    var list = document.getElementById('checklist');
+    list.replaceChildren();
+    inputs = values.map(function (item) {
+      var row = document.createElement('li');
+      var label = document.createElement('label');
+      var input = document.createElement('input');
+      input.type = 'checkbox';
+      input.setAttribute('data-item', item.text);
+      input.checked = item.done === true;
+      input.addEventListener('change', save);
+      label.append(input, document.createTextNode(' ' + item.text));
+      row.append(label);
+      list.append(row);
+      return input;
+    });
+  }
+  function items() {
+    return inputs.map(function (input) { return { text: input.getAttribute('data-item'), done: input.checked }; });
+  }
+  function save() {
+    if (!canPersist) return;
+    api.state.set('items', items()).then(function (envelope) {
+      status.textContent = envelope.ok === true ? 'Progress saved.' : 'Progress could not be saved. Try again.';
+    });
+  }
+  render(snapshot.items);
+  if (!api) return;
+  inputs.forEach(function (input) { input.disabled = true; });
+  api.capabilities().then(function (envelope) {
+    var word = envelope.ok === true ? envelope.result.capabilities.state : null;
+    if (word !== 'available' && word !== 'local_fallback') {
+      status.textContent = 'This host cannot save progress.';
+      return;
+    }
+    api.state.get().then(function (saved) {
+      if (saved.ok !== true) {
+        status.textContent = 'Saved progress could not be loaded. Reopen the card to retry.';
+        return;
+      }
+      render(saved.result.state.items);
+      canPersist = true;
+      inputs.forEach(function (input) { input.disabled = false; });
+      status.textContent = 'Progress is saved by this host.';
+    });
+  });
+}());
+</script>
+</body>
+</html>

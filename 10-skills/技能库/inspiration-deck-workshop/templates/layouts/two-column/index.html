@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="layout-two-column">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>布局示例：双栏页</title>
+  <link rel="stylesheet" href="../../../assets/fonts.css">
+  <link rel="stylesheet" href="../../../assets/base.css">
+  <link rel="stylesheet" href="../../../assets/layouts/layouts.css">
+  <link rel="stylesheet" id="theme-link" href="../../../assets/themes/clear-board.css">
+  <link rel="stylesheet" href="../../../assets/animations/animations.css">
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active" data-title="双栏页">
+    <div class="layout-frame">
+      <div class="layout-topline"><span>前后对照</span><span>项目复盘</span></div>
+      <p class="kicker">双栏示例</p>
+      <h2 class="h2">从临时页面到可维护布局库</h2>
+      <div class="layout-row">
+        <div class="layout-card"><h3>过去</h3><p>每次汇报临时拼页面，路径、样式和内容规则容易漂移。</p><p>复用成本高，验证依赖人工检查。</p></div>
+        <div class="layout-card"><h3>现在</h3><p>15 个布局有固定入口、meta 和 smoke test，Agent 可以按 id 选择。</p><p>每页都能独立打开并通过 validate。</p></div>
+      </div>
+    </div>
+    <aside class="notes"><p>对照要落到协作成本，而不只是视觉变化；结论指向可维护性。</p></aside>
+  </section>
+</div>
+<script src="../../../assets/runtime.js"></script>
+</body>
+</html>

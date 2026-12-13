@@ -1,0 +1,742 @@
+{
+  "clrScheme": {
+    "dk1": "windowText",
+    "lt1": "window",
+    "dk2": "44546A",
+    "lt2": "E7E6E6",
+    "accent1": "4472C4",
+    "accent2": "ED7D31",
+    "accent3": "A5A5A5",
+    "accent4": "FFC000",
+    "accent5": "5B9BD5",
+    "accent6": "70AD47",
+    "hlink": "0563C1",
+    "folHlink": "954F72"
+  },
+  "fonts": [
+    "Nunito Sans ExtraBold",
+    "Nunito Sans"
+  ],
+  "masters": 1,
+  "layouts": 10,
+  "slides": [
+    {
+      "idx": 1,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": []
+    },
+    {
+      "idx": 2,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "C08B2F"
+      ]
+    },
+    {
+      "idx": 3,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 5
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 4,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 3,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 5,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 5
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 6,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "C08B2F"
+      ]
+    },
+    {
+      "idx": 7,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 4,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 7
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "E60012"
+      ]
+    },
+    {
+      "idx": 8,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 9,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 4,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 3
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 10,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "E60012"
+      ]
+    },
+    {
+      "idx": 11,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 7
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 12,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 10,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E3EBEE",
+        "F9F2CF",
+        "D1E1EF"
+      ]
+    },
+    {
+      "idx": 13,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 12,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 4
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "BC9754"
+      ]
+    },
+    {
+      "idx": 14,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "C08B2F"
+      ]
+    },
+    {
+      "idx": 15,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 4,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 2
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 16,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 6
+      },
+      "wordart": 0,
+      "colors": [
+        "D1E1EF",
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 17,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 4,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 4
+      },
+      "wordart": 0,
+      "colors": [
+        "D1E1EF",
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 18,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 8
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 19,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 2
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "D1E1EF"
+      ]
+    },
+    {
+      "idx": 20,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 2
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "D1E1EF"
+      ]
+    },
+    {
+      "idx": 21,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 1,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 22,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 5,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 4
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 23,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 24,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 5,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 25,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "C08B2F"
+      ]
+    },
+    {
+      "idx": 26,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 27,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 4
+      },
+      "wordart": 0,
+      "colors": [
+        "FF0000",
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 28,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 4
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "FF0000"
+      ]
+    },
+    {
+      "idx": 29,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 6
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF",
+        "FF0000"
+      ]
+    },
+    {
+      "idx": 30,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 8,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 31,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 6,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "C08B2F"
+      ]
+    },
+    {
+      "idx": 32,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 11
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 33,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 19,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "E60012",
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 34,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 1,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 2
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 35,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 36,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 37,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 4,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 38,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 2,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 39,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 4,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": [
+        "F9F2CF"
+      ]
+    },
+    {
+      "idx": 40,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 7,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 1
+      },
+      "wordart": 0,
+      "colors": []
+    }
+  ],
+  "reuse": {
+    "images": [
+      {
+        "name": "图片 6",
+        "w": 18.91,
+        "h": 10.63
+      },
+      {
+        "name": "图片 9",
+        "w": 1.57,
+        "h": 1.57
+      },
+      {
+        "name": "图片 48",
+        "w": 4.92,
+        "h": 2.76
+      },
+      {
+        "name": "图片 46",
+        "w": 4.53,
+        "h": 2.76
+      },
+      {
+        "name": "图片 45",
+        "w": 18.9,
+        "h": 7.83
+      },
+      {
+        "name": "图片 33",
+        "w": 4.53,
+        "h": 2.76
+      },
+      {
+        "name": "图片 37",
+        "w": 4.92,
+        "h": 2.76
+      },
+      {
+        "name": "图片 9",
+        "w": 1.77,
+        "h": 0.44
+      },
+      {
+        "name": "图片 158",
+        "w": 18.9,
+        "h": 5.71
+      },
+      {
+        "name": "图片 3",
+        "w": 1.77,
+        "h": 0.44
+      },
+      {
+        "name": "图片 15",
+        "w": 8.66,
+        "h": 4.33
+      },
+      {
+        "name": "图片 17",
+        "w": 8.66,
+        "h": 4.33
+      }
+    ],
+    "wordart": [],
+    "tables": 1,
+    "charts": 0,
+    "groups": 95
+  },
+  "_note": "colors=dark1-6/accent1-6; slides每页bg/组件/主色 用于理解整份主题并复用"
+}

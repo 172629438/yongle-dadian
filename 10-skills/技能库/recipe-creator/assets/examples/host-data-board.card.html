@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Delivery status board</title>
+<script type="application/json" data-card-manifest>
+{"spec":"1.0","dataSchema":{"type":"object","properties":{"headline":{"type":"string"}}},"stateSchema":{"type":"object","properties":{"lastSeen":{"type":"string"}}}}
+</script>
+<script type="application/json" data-card-state>
+{"lastSeen":"Example snapshot: Delivery window is Tuesday, 14:00","uiLanguage":"en"}
+</script>
+</head>
+<body>
+<h1>Delivery status</h1>
+<p id="status">Example snapshot: Delivery window is Tuesday, 14:00</p>
+<script>
+(function () {
+  var api = window.card;
+  if (!api) return;
+  var unsubscribe = null;
+  var trackAvailable = false;
+  var receivedUpdate = false;
+  function available(value) {
+    return value === 'available' || value === 'local_fallback'
+      || (value && (value.status === 'available' || value.status === 'local_fallback'));
+  }
+  function show(data) {
+    if (!data || typeof data.headline !== 'string' || !data.headline) return;
+    document.getElementById('status').textContent = data.headline;
+  }
+  api.capabilities().then(function (envelope) {
+    var caps = envelope && envelope.ok ? envelope.result.capabilities : null;
+    if (!caps) return;
+    trackAvailable = available(caps.track);
+    if (!available(caps['data.get'])) return;
+    api.data.get().then(function (current) {
+      if (!receivedUpdate && current && current.ok) show(current.result.data);
+    });
+    unsubscribe = api.data.onChange(function (next) {
+      receivedUpdate = true;
+      show(next);
+    });
+  });
+  window.addEventListener('pagehide', function () { if (unsubscribe) unsubscribe(); });
+  document.addEventListener('click', function () {
+    if (trackAvailable) api.track('board.opened', { source: 'user' });
+  }, { once: true });
+}());
+</script>
+</body>
+</html>

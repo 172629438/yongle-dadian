@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN" data-deck-id="animation-showcase">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>动画效果预览</title>
+  <link rel="stylesheet" href="../../assets/fonts.css">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" id="theme-link" href="../../assets/themes/future-gradient.css">
+  <link rel="stylesheet" href="../../assets/animations/animations.css">
+  <style>
+    .anim-stage { display: grid; gap: 28px; max-width: 980px; }
+    .anim-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr); gap: 28px; align-items: center; }
+    .anim-panel { padding: 28px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .anim-panel h3 { margin: 0 0 12px; font-size: 26px; line-height: 1.2; }
+    .anim-panel p { margin: 0; color: var(--text-2); font-size: 18px; line-height: 1.65; }
+    .anim-chip-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .anim-chip { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-soft); color: var(--text-2); font-size: 14px; }
+    .metric-card { display: grid; gap: 10px; padding: 30px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-soft); }
+    .metric-value { font-size: 68px; line-height: .95; font-weight: 800; color: var(--accent); }
+    .line-demo { display: inline-block; padding-bottom: 10px; border-bottom: 4px solid var(--accent); font-size: 34px; font-weight: 800; }
+    .highlight-demo { background-image: linear-gradient(90deg, color-mix(in srgb, var(--accent) 28%, transparent), color-mix(in srgb, var(--accent-2) 24%, transparent)); background-repeat: no-repeat; background-size: 0% 100%; border-radius: 6px; padding: 0 8px; }
+    .floating-note { max-width: 360px; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .reveal-strip { display: inline-block; padding: 18px 22px; border-left: 5px solid var(--accent); background: var(--surface); font-size: 30px; font-weight: 800; }
+    .typing-demo { display: inline-block; max-width: 100%; border-right: 3px solid var(--accent); font-size: 30px; font-weight: 800; }
+    .mini-list { margin: 0; padding-left: 24px; color: var(--text-2); font-size: 22px; line-height: 1.7; }
+    @media (max-width: 900px) {
+      .slide { padding: 40px 28px; }
+      .h1 { font-size: 46px; }
+      .h2 { font-size: 32px; }
+      .lede { font-size: 18px; }
+      .anim-grid { grid-template-columns: 1fr; }
+      .metric-value { font-size: 52px; }
+      .typing-demo, .reveal-strip, .line-demo { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide is-active" data-title="动画效果预览封面">
+    <div class="anim-stage">
+      <p class="kicker">Animation Showcase</p>
+      <h1 class="h1">动画效果预览</h1>
+      <p class="lede">这份静态 HTML deck 用真实演示内容检查 15 个 CSS 动画。每一页只突出一种进入方式，方便创作者判断它适合标题、数据、列表、标注还是轻量氛围。</p>
+      <div class="anim-chip-row">
+        <span class="anim-chip">15 个 CSS 动画</span>
+        <span class="anim-chip">16 页预览</span>
+        <span class="anim-chip">浏览器直接打开</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="fade-up 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">01 / fade-up</p>
+        <h2 class="h2" data-anim="fade-up">把结论从页面底部轻轻托起</h2>
+        <p class="lede">适合开场结论、章节标题和需要自然进入视线的核心判断。</p>
+      </div>
+      <div class="anim-panel">
+        <h3>项目复盘结论</h3>
+        <p>先展示一句清楚判断，再补充证据，能让听众更快进入同一条讨论线。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="fade-down 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">02 / fade-down</p>
+        <h2 class="h2" data-anim="fade-down">让页面像公告一样落位</h2>
+        <p class="lede">适合规则、议程和从上到下建立阅读顺序的说明页。</p>
+      </div>
+      <div class="anim-panel">
+        <h3>本次同步三件事</h3>
+        <p>目标、风险、下一步行动，全部在开头对齐，后续讨论就不会散开。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="fade-left 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">03 / fade-left</p>
+        <h2 class="h2" data-anim="fade-left">从右侧带入补充证据</h2>
+        <p class="lede">适合把案例、截图说明或旁证放在主标题之后出现。</p>
+      </div>
+      <div class="anim-panel">
+        <h3>用户访谈摘录</h3>
+        <p>“我需要先看见结构，再决定是否继续细读。”这句话推动了模板预览页的设计。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="fade-right 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">04 / fade-right</p>
+        <h2 class="h2" data-anim="fade-right">从左侧引入上下文</h2>
+        <p class="lede">适合背景、前提和时间线开头，给后续内容一个稳定起点。</p>
+      </div>
+      <div class="anim-panel">
+        <h3>背景判断</h3>
+        <p>当素材很多时，演示稿的第一任务不是装饰，而是建立可讲述的路径。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="rise-in 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">05 / rise-in</p>
+        <h2 class="h2" data-anim="rise-in">把关键主张立起来</h2>
+        <p class="lede">比普通淡入更有存在感，适合封面标题和章节转换。</p>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value">1</span>
+        <p class="lede">一页只服务一个表达目标。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="zoom-in 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">06 / zoom-in</p>
+        <h2 class="h2" data-anim="zoom-in">把视线聚焦到核心对象</h2>
+        <p class="lede">适合产品亮点、关键数字和需要被记住的短句。</p>
+      </div>
+      <div class="anim-panel">
+        <h3>核心能力</h3>
+        <p>从笔记、大纲和报告中提取结构，再生成可校验的 HTML 演示页。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="blur-in 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">07 / blur-in</p>
+        <h2 class="h2" data-anim="blur-in">让模糊想法变成清晰判断</h2>
+        <p class="lede">适合灵感整理、研究发现和从草稿进入结论的页面。</p>
+      </div>
+      <div class="anim-panel">
+        <h3>整理前后</h3>
+        <p>零散素材经过归类后，变成背景、证据、行动三段式叙事。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="stagger-list 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">08 / stagger-list</p>
+        <h2 class="h2">让清单逐条进入</h2>
+        <p class="lede">适合议程、步骤和检查项，观众能按节奏读取。</p>
+      </div>
+      <ul class="mini-list" data-anim="stagger-list">
+        <li>确认演示目标</li>
+        <li>挑选合适模板</li>
+        <li>替换真实内容</li>
+        <li>运行结构校验</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="slide" data-title="counter-up 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">09 / counter-up</p>
+        <h2 class="h2">强调一个会被记住的数字</h2>
+        <p class="lede">适合阶段成果、样本数量和里程碑。</p>
+      </div>
+      <div class="metric-card" data-anim="counter-up">
+        <span class="metric-value">128</span>
+        <p class="lede">条素材被归并成 6 个演示段落。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="line-draw 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">10 / line-draw</p>
+        <h2 class="h2">用线条划出重点</h2>
+        <p class="lede">适合流程节点、路线图标题和被强调的章节名。</p>
+      </div>
+      <div class="anim-panel">
+        <span class="line-demo" data-anim="line-draw">先校验，再交付</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="highlight-sweep 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">11 / highlight-sweep</p>
+        <h2 class="h2">让高亮像荧光笔扫过一句话</h2>
+        <p class="lede">适合结论页里的关键词，不需要额外图形也能形成强调。</p>
+      </div>
+      <div class="anim-panel">
+        <h3><span class="highlight-demo" data-anim="highlight-sweep">观众看到的是结论，不是制作过程。</span></h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="soft-pulse 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">12 / soft-pulse</p>
+        <h2 class="h2">给状态提示一点呼吸感</h2>
+        <p class="lede">适合成功状态、当前步骤和需要轻微提醒的控件式元素。</p>
+      </div>
+      <div class="metric-card" data-anim="soft-pulse">
+        <span class="metric-value">OK</span>
+        <p class="lede">资源路径、页数和 runtime 全部进入校验范围。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="float-slow 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">13 / float-slow</p>
+        <h2 class="h2">让辅助信息保持轻微漂浮</h2>
+        <p class="lede">适合提示卡片、灵感便签和低强度氛围元素。</p>
+      </div>
+      <div class="floating-note" data-anim="float-slow">
+        <h3>灵感便签</h3>
+        <p>别急着加效果，先确认这一页到底要让观众记住什么。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="slide-reveal 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">14 / slide-reveal</p>
+        <h2 class="h2">像揭开纸条一样露出行动项</h2>
+        <p class="lede">适合下一步、发布口号和最后一页的明确动作。</p>
+      </div>
+      <div class="anim-panel">
+        <span class="reveal-strip" data-anim="slide-reveal">下一步：打开模板，替换内容，运行校验。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="typing 动画">
+    <div class="anim-grid">
+      <div>
+        <p class="kicker">15 / typing</p>
+        <h2 class="h2">用打字节奏呈现一句短命令</h2>
+        <p class="lede">适合代码演示、命令行提示和技术分享里的短句。</p>
+      </div>
+      <div class="anim-panel">
+        <span class="typing-demo" data-anim="typing">node tools/cli.mjs validate templates/animation-showcase</span>
+      </div>
+    </div>
+  </section>
+</div>
+<script src="../../assets/runtime.js"></script>
+</body>
+</html>

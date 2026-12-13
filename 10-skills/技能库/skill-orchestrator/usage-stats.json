@@ -1,0 +1,3599 @@
+{
+ "version": 2,
+ "last_updated": "2026-12-09T16:13:24",
+ "skills": {
+  "skill-orchestrator": {
+   "count": 65,
+   "first_used": "2026-08-22T13:48:44",
+   "last_used": "2026-12-09T16:13:24",
+   "chains": [
+    "测试",
+    "智能性提升",
+    "技能管理-v9.1进化",
+    "技能管理-v9.2技能清退",
+    "技能库-v9.2硬化",
+    "技能库体检P0-20260914",
+    "链路18 技能管理",
+    "链路12 记忆与学习",
+    "自我审查与修复-20260927"
+   ]
+  },
+  "ds-vision": {
+   "count": 23,
+   "first_used": "2026-08-22T13:54:12",
+   "last_used": "2026-12-05T07:50:35",
+   "chains": [
+    "链路21视觉理解",
+    "链路21-ONEOS-PPT重构",
+    "链路21-ONEOS重构v2",
+    "链路21-ONEOS艺术版v3",
+    "视觉能力增强",
+    "链路21-四工具全量优化",
+    "链路21-看图理解增强v3",
+    "链路21-OCR混合+编排+基准",
+    "链路21-稳定性+真实基准+diff管道",
+    "设计美学深度学习",
+    "ESS美学版重做"
+   ]
+  },
+  "vision_check": {
+   "count": 1,
+   "first_used": "2026-08-22T22:46:51",
+   "last_used": "2026-08-22T22:46:51",
+   "chains": [
+    "交付检查习惯"
+   ]
+  },
+  "seedance": {
+   "count": 8,
+   "first_used": "2026-09-10T22:05:59",
+   "last_used": "2026-11-12T15:32:49",
+   "chains": [
+    "技能管理-v9.1进化"
+   ]
+  },
+  "agent-evolver": {
+   "count": 7,
+   "first_used": "2026-09-10T22:05:59",
+   "last_used": "2026-11-12T15:18:51",
+   "chains": [
+    "技能管理-v9.1进化"
+   ]
+  },
+  "agent-memory": {
+   "count": 7,
+   "first_used": "2026-09-10T22:14:44",
+   "last_used": "2026-11-12T15:18:51",
+   "chains": [
+    "技能管理-v9.2技能清退",
+    "链路18 技能管理",
+    "自我审查与修复-20260927"
+   ]
+  },
+  "find-skills": {
+   "count": 7,
+   "first_used": "2026-09-14T21:40:07",
+   "last_used": "2026-11-12T15:21:47",
+   "chains": [
+    "链路18 技能管理"
+   ]
+  },
+  "scrapling-official": {
+   "count": 3,
+   "first_used": "2026-09-14T21:40:07",
+   "last_used": "2026-11-12T15:32:11",
+   "chains": [
+    "链路18 技能管理"
+   ]
+  },
+  "rigor-guard": {
+   "count": 7,
+   "first_used": "2026-09-27T14:04:05",
+   "last_used": "2026-12-05T07:50:22",
+   "chains": [
+    "链路12 记忆与学习"
+   ]
+  },
+  "agent-safety": {
+   "count": 12,
+   "first_used": "2026-09-27T21:25:47",
+   "last_used": "2026-12-05T07:50:30",
+   "chains": [
+    "自我审查与修复-20260927"
+   ]
+  },
+  "harmonyos-fix-layout-issues": {
+   "count": 1,
+   "first_used": "2026-10-11T15:52:16",
+   "chains": [],
+   "last_used": "2026-10-11T15:52:16"
+  },
+  "harmonyos-apply-architecture-best-practices": {
+   "count": 1,
+   "first_used": "2026-10-11T15:52:21",
+   "chains": [],
+   "last_used": "2026-10-11T15:52:21"
+  },
+  "harmonyos-add-widget-test": {
+   "count": 1,
+   "first_used": "2026-10-11T15:52:21",
+   "chains": [],
+   "last_used": "2026-10-11T15:52:21"
+  },
+  "harmonyos-add-integration-test": {
+   "count": 1,
+   "first_used": "2026-10-11T15:52:21",
+   "chains": [],
+   "last_used": "2026-10-11T15:52:21"
+  },
+  "harmonyos-development": {
+   "count": 4,
+   "first_used": "2026-10-11T15:54:22",
+   "chains": [],
+   "last_used": "2026-10-13T00:39:14"
+  },
+  "harmonyos-next-dev": {
+   "count": 3,
+   "first_used": "2026-10-11T15:55:22",
+   "chains": [],
+   "last_used": "2026-10-13T00:37:16"
+  },
+  "harmonyos-docs": {
+   "count": 3,
+   "first_used": "2026-10-11T16:21:17",
+   "chains": [],
+   "last_used": "2026-10-13T00:37:10"
+  },
+  "deepseek-reasoning-boost": {
+   "count": 10,
+   "first_used": "2026-10-12T00:46:12",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:34"
+  },
+  "offensive-oauth": {
+   "count": 5,
+   "first_used": "2026-10-12T15:42:13",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-reporting": {
+   "count": 5,
+   "first_used": "2026-10-12T15:42:31",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "agent-browser": {
+   "count": 7,
+   "first_used": "2026-10-12T15:42:35",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:47"
+  },
+  "browser-act": {
+   "count": 2,
+   "first_used": "2026-10-12T15:42:35",
+   "chains": [],
+   "last_used": "2026-10-13T00:37:33"
+  },
+  "browser-automation": {
+   "count": 9,
+   "first_used": "2026-10-12T15:42:35",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:12"
+  },
+  "cli-anything": {
+   "count": 7,
+   "first_used": "2026-10-12T15:42:35",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:19"
+  },
+  "cli-hub-meta-skill": {
+   "count": 3,
+   "first_used": "2026-10-12T15:42:35",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:19"
+  },
+  "academic-deep-research": {
+   "count": 4,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:30"
+  },
+  "academic-writing": {
+   "count": 6,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:09"
+  },
+  "academic-writing-refiner": {
+   "count": 6,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:57"
+  },
+  "article-writing": {
+   "count": 6,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:22"
+  },
+  "company-research-method": {
+   "count": 8,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:30"
+  },
+  "daily-report": {
+   "count": 2,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-10-12T15:44:20"
+  },
+  "financial-analysis": {
+   "count": 7,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:47"
+  },
+  "humanize-chinese": {
+   "count": 4,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:23:34"
+  },
+  "humanizer-academic": {
+   "count": 7,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:23:39"
+  },
+  "industry-research-method": {
+   "count": 7,
+   "first_used": "2026-10-12T15:42:46",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:26"
+  },
+  "harmony-dev": {
+   "count": 1,
+   "first_used": "2026-10-12T15:42:48",
+   "chains": [],
+   "last_used": "2026-10-12T15:42:48"
+  },
+  "harmony-next": {
+   "count": 2,
+   "first_used": "2026-10-12T15:42:48",
+   "chains": [],
+   "last_used": "2026-10-13T00:37:10"
+  },
+  "harmonyos-practices": {
+   "count": 2,
+   "first_used": "2026-10-12T15:42:48",
+   "chains": [],
+   "last_used": "2026-10-13T00:37:16"
+  },
+  "literature": {
+   "count": 2,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-10-12T15:44:55"
+  },
+  "literature-review-v2": {
+   "count": 9,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:30"
+  },
+  "research-suite": {
+   "count": 10,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:32"
+  },
+  "tech-doc-writer": {
+   "count": 7,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:36"
+  },
+  "technical-blog-writing": {
+   "count": 5,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:41"
+  },
+  "thesis-research-workflow": {
+   "count": 3,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-10-13T00:43:26"
+  },
+  "translation": {
+   "count": 4,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:44"
+  },
+  "translator": {
+   "count": 2,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-10-12T15:44:03"
+  },
+  "work-log": {
+   "count": 5,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:33"
+  },
+  "writing-guard": {
+   "count": 8,
+   "first_used": "2026-10-12T15:42:59",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:24"
+  },
+  "browser-testing-with-devtools": {
+   "count": 8,
+   "first_used": "2026-10-12T15:43:06",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:16"
+  },
+  "vision-assist": {
+   "count": 8,
+   "first_used": "2026-10-12T15:43:06",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:38"
+  },
+  "dev-environment": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:06",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:34"
+  },
+  "api-and-interface-design": {
+   "count": 5,
+   "first_used": "2026-10-12T15:43:06",
+   "chains": [],
+   "last_used": "2026-11-12T15:19:08"
+  },
+  "autoresearch": {
+   "count": 5,
+   "first_used": "2026-10-12T15:43:06",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:30"
+  },
+  "ios-application-dev": {
+   "count": 6,
+   "first_used": "2026-10-12T15:43:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:21"
+  },
+  "react-native-dev": {
+   "count": 5,
+   "first_used": "2026-10-12T15:43:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:55"
+  },
+  "android-native-dev": {
+   "count": 7,
+   "first_used": "2026-10-12T15:43:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:31"
+  },
+  "flutter-dev": {
+   "count": 6,
+   "first_used": "2026-10-12T15:43:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:52"
+  },
+  "landify": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:40"
+  },
+  "seo-audit": {
+   "count": 6,
+   "first_used": "2026-10-12T15:43:16",
+   "chains": [],
+   "last_used": "2026-12-06T16:41:13"
+  },
+  "huashu-nuwa": {
+   "count": 1,
+   "first_used": "2026-10-12T15:43:28",
+   "chains": [],
+   "last_used": "2026-10-12T15:43:28"
+  },
+  "nuwa": {
+   "count": 14,
+   "first_used": "2026-10-12T15:43:28",
+   "chains": [],
+   "last_used": "2026-12-06T15:47:04"
+  },
+  "recipe-creator": {
+   "count": 3,
+   "first_used": "2026-10-12T15:43:28",
+   "chains": [],
+   "last_used": "2026-11-12T15:33:43"
+  },
+  "skill-creator": {
+   "count": 20,
+   "first_used": "2026-10-12T15:43:28",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "cnki-vip-reader": {
+   "count": 7,
+   "first_used": "2026-10-12T15:43:31",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:19"
+  },
+  "chemeng-literature-search": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:31",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:11"
+  },
+  "ai-output-qa": {
+   "count": 5,
+   "first_used": "2026-10-12T15:43:31",
+   "chains": [],
+   "last_used": "2026-11-12T15:19:27"
+  },
+  "security-audit": {
+   "count": 5,
+   "first_used": "2026-10-12T15:43:34",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:32"
+  },
+  "thinking-red-team": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:34",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:22"
+  },
+  "frontend-suite": {
+   "count": 16,
+   "first_used": "2026-10-12T15:43:36",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:26"
+  },
+  "frontend-design": {
+   "count": 16,
+   "first_used": "2026-10-12T15:43:36",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:20"
+  },
+  "gsap-scrolltrigger": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:36",
+   "chains": [],
+   "last_used": "2026-10-13T04:30:14"
+  },
+  "data-visualization": {
+   "count": 6,
+   "first_used": "2026-10-12T15:43:36",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:24"
+  },
+  "hana-app-creator": {
+   "count": 15,
+   "first_used": "2026-10-12T15:43:47",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:35"
+  },
+  "hanako-skill-forge": {
+   "count": 11,
+   "first_used": "2026-10-12T15:43:47",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:41"
+  },
+  "tool-design": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:47",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "gsap-advanced": {
+   "count": 7,
+   "first_used": "2026-10-12T15:43:58",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:18"
+  },
+  "gsap-core": {
+   "count": 6,
+   "first_used": "2026-10-12T15:43:58",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:18"
+  },
+  "gsap-performance": {
+   "count": 4,
+   "first_used": "2026-10-12T15:43:58",
+   "chains": [],
+   "last_used": "2026-10-13T04:30:14"
+  },
+  "python-dataviz": {
+   "count": 5,
+   "first_used": "2026-10-12T15:43:58",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:24"
+  },
+  "sc-datav": {
+   "count": 1,
+   "first_used": "2026-10-12T15:43:58",
+   "chains": [],
+   "last_used": "2026-10-12T15:43:58"
+  },
+  "deep-research": {
+   "count": 8,
+   "first_used": "2026-10-12T15:44:03",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:03"
+  },
+  "academic-suite": {
+   "count": 5,
+   "first_used": "2026-10-12T15:44:03",
+   "chains": [],
+   "last_used": "2026-12-06T16:27:09"
+  },
+  "huaban-image-crawler": {
+   "count": 5,
+   "first_used": "2026-10-12T15:44:18",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:06"
+  },
+  "frontend-dev": {
+   "count": 13,
+   "first_used": "2026-10-12T15:44:18",
+   "chains": [],
+   "last_used": "2026-12-06T16:27:06"
+  },
+  "huashu-design": {
+   "count": 18,
+   "first_used": "2026-10-12T15:44:18",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:14"
+  },
+  "datav-dashboard": {
+   "count": 13,
+   "first_used": "2026-10-12T15:44:18",
+   "chains": [],
+   "last_used": "2026-12-06T16:27:26"
+  },
+  "canvas-design": {
+   "count": 7,
+   "first_used": "2026-10-12T15:44:18",
+   "chains": [],
+   "last_used": "2026-11-12T17:05:41"
+  },
+  "journal-figures": {
+   "count": 5,
+   "first_used": "2026-10-12T15:44:20",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:12"
+  },
+  "thesis-docx": {
+   "count": 4,
+   "first_used": "2026-10-12T15:44:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "hana-research": {
+   "count": 2,
+   "first_used": "2026-10-12T15:44:55",
+   "chains": [],
+   "last_used": "2026-10-13T00:36:58"
+  },
+  "color-expert": {
+   "count": 9,
+   "first_used": "2026-10-12T15:44:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:22"
+  },
+  "spec-do": {
+   "count": 8,
+   "first_used": "2026-10-12T15:45:14",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:33"
+  },
+  "spec-driven-development": {
+   "count": 6,
+   "first_used": "2026-10-12T15:45:14",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:33"
+  },
+  "source-driven-development": {
+   "count": 6,
+   "first_used": "2026-10-12T15:45:14",
+   "chains": [],
+   "last_used": "2026-11-12T15:33:37"
+  },
+  "subagent-driven-development": {
+   "count": 3,
+   "first_used": "2026-10-12T15:45:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:30"
+  },
+  "prompt-optimizer": {
+   "count": 4,
+   "first_used": "2026-10-12T15:45:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:43"
+  },
+  "resume-optimizer": {
+   "count": 3,
+   "first_used": "2026-10-12T15:45:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:20"
+  },
+  "test-driven-development": {
+   "count": 4,
+   "first_used": "2026-10-12T15:46:15",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:36"
+  },
+  "incremental-implementation": {
+   "count": 5,
+   "first_used": "2026-10-12T15:46:15",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:38"
+  },
+  "inversion": {
+   "count": 4,
+   "first_used": "2026-10-12T15:46:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:14"
+  },
+  "worst-idea": {
+   "count": 4,
+   "first_used": "2026-10-12T15:46:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:24"
+  },
+  "ba-student-creator": {
+   "count": 4,
+   "first_used": "2026-10-12T15:46:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:26"
+  },
+  "character-creator": {
+   "count": 4,
+   "first_used": "2026-10-12T15:46:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:54"
+  },
+  "deck-suite": {
+   "count": 21,
+   "first_used": "2026-10-12T15:46:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "office-suite": {
+   "count": 17,
+   "first_used": "2026-10-12T15:46:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:15:31"
+  },
+  "energy-procurement": {
+   "count": 7,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-12-03T13:51:46"
+  },
+  "ess-calculator": {
+   "count": 10,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:35"
+  },
+  "ess-solution-suite": {
+   "count": 15,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:19"
+  },
+  "math-modeling": {
+   "count": 5,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:24"
+  },
+  "ultramath": {
+   "count": 3,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:09"
+  },
+  "auto-research-preloader": {
+   "count": 4,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:22"
+  },
+  "skill-advisor": {
+   "count": 6,
+   "first_used": "2026-10-12T15:47:12",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "thinking-model-router": {
+   "count": 10,
+   "first_used": "2026-10-12T15:47:48",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:53"
+  },
+  "offensive-fuzzing": {
+   "count": 5,
+   "first_used": "2026-10-12T15:48:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "offensive-fuzzing-course": {
+   "count": 9,
+   "first_used": "2026-10-12T15:48:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "thinking-partner": {
+   "count": 8,
+   "first_used": "2026-10-12T15:56:09",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:53"
+  },
+  "lateral": {
+   "count": 6,
+   "first_used": "2026-10-12T15:56:09",
+   "chains": [],
+   "last_used": "2026-12-03T15:09:04"
+  },
+  "thinking-model-combination": {
+   "count": 3,
+   "first_used": "2026-10-12T15:56:09",
+   "chains": [],
+   "last_used": "2026-11-12T15:36:05"
+  },
+  "abstract-thinking": {
+   "count": 4,
+   "first_used": "2026-10-12T15:56:09",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:54"
+  },
+  "grilling-zh": {
+   "count": 1,
+   "first_used": "2026-10-12T15:56:15",
+   "chains": [],
+   "last_used": "2026-10-12T15:56:15"
+  },
+  "analogical-reasoning": {
+   "count": 3,
+   "first_used": "2026-10-12T15:56:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:17"
+  },
+  "thinking-first-principles": {
+   "count": 4,
+   "first_used": "2026-10-12T15:56:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:52"
+  },
+  "adaptive-reasoning": {
+   "count": 7,
+   "first_used": "2026-10-12T15:56:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:20"
+  },
+  "analogy": {
+   "count": 4,
+   "first_used": "2026-10-12T15:56:42",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:20"
+  },
+  "brainstorming": {
+   "count": 6,
+   "first_used": "2026-10-12T15:56:42",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:48"
+  },
+  "quiet-musing": {
+   "count": 6,
+   "first_used": "2026-10-12T15:56:51",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:38"
+  },
+  "world-model": {
+   "count": 8,
+   "first_used": "2026-10-12T15:56:51",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:24"
+  },
+  "repo-analysis": {
+   "count": 5,
+   "first_used": "2026-10-12T15:56:59",
+   "chains": [],
+   "last_used": "2026-10-13T00:58:54"
+  },
+  "ponytail": {
+   "count": 8,
+   "first_used": "2026-10-12T15:56:59",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:40"
+  },
+  "doubt-driven-development": {
+   "count": 5,
+   "first_used": "2026-10-12T15:57:10",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:38"
+  },
+  "workbuddy-ppt": {
+   "count": 2,
+   "first_used": "2026-10-12T16:04:31",
+   "chains": [],
+   "last_used": "2026-10-13T00:44:02"
+  },
+  "do-review": {
+   "count": 2,
+   "first_used": "2026-10-12T16:08:10",
+   "chains": [],
+   "last_used": "2026-10-13T00:37:00"
+  },
+  "offensive-bug-identification": {
+   "count": 12,
+   "first_used": "2026-10-12T16:08:29",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "longi-visual-system": {
+   "count": 8,
+   "first_used": "2026-10-12T16:08:29",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:33"
+  },
+  "office-documents": {
+   "count": 6,
+   "first_used": "2026-10-12T16:11:16",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:22"
+  },
+  "ppt-master": {
+   "count": 13,
+   "first_used": "2026-10-12T16:11:22",
+   "chains": [],
+   "last_used": "2026-12-07T13:50:44"
+  },
+  "thinking-bounded-rationality": {
+   "count": 3,
+   "first_used": "2026-10-12T16:11:45",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:52"
+  },
+  "thinking-systems": {
+   "count": 4,
+   "first_used": "2026-10-12T16:11:45",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:28"
+  },
+  "intent-router": {
+   "count": 13,
+   "first_used": "2026-10-12T16:14:03",
+   "chains": [],
+   "last_used": "2026-11-12T15:23:50"
+  },
+  "thinking-thought-experiment": {
+   "count": 3,
+   "first_used": "2026-10-12T16:15:51",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:35"
+  },
+  "oss-intake-suite": {
+   "count": 8,
+   "first_used": "2026-10-12T23:44:25",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:07"
+  },
+  "work-convert": {
+   "count": 3,
+   "first_used": "2026-10-12T23:45:22",
+   "chains": [],
+   "last_used": "2026-10-13T01:01:16"
+  },
+  "handoff": {
+   "count": 4,
+   "first_used": "2026-10-12T23:46:42",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:52"
+  },
+  "offensive-osint": {
+   "count": 5,
+   "first_used": "2026-10-13T00:26:32",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-osint-methodology": {
+   "count": 5,
+   "first_used": "2026-10-13T00:26:32",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "deep-research-pro": {
+   "count": 9,
+   "first_used": "2026-10-13T00:26:44",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:26"
+  },
+  "energy-project-assessment": {
+   "count": 5,
+   "first_used": "2026-10-13T00:26:44",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:19"
+  },
+  "minimax-docx": {
+   "count": 9,
+   "first_used": "2026-10-13T00:36:47",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "minimax-multimodal-toolkit": {
+   "count": 8,
+   "first_used": "2026-10-13T00:36:47",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:49"
+  },
+  "dsh-buddy": {
+   "count": 6,
+   "first_used": "2026-10-13T00:36:50",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:12"
+  },
+  "dsh-ppt": {
+   "count": 3,
+   "first_used": "2026-10-13T00:36:50",
+   "chains": [],
+   "last_used": "2026-10-17T15:23:47"
+  },
+  "dws": {
+   "count": 4,
+   "first_used": "2026-10-13T00:36:50",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:17"
+  },
+  "edu-game-design": {
+   "count": 6,
+   "first_used": "2026-10-13T00:36:50",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:56"
+  },
+  "financial-statement-analyzer": {
+   "count": 10,
+   "first_used": "2026-10-13T00:36:50",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:21"
+  },
+  "defense-preparation": {
+   "count": 4,
+   "first_used": "2026-10-13T00:36:51",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:34"
+  },
+  "agent-video-production": {
+   "count": 4,
+   "first_used": "2026-10-13T00:36:52",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:59"
+  },
+  "ai-image-prompts-skill": {
+   "count": 7,
+   "first_used": "2026-10-13T00:36:52",
+   "chains": [],
+   "last_used": "2026-11-12T15:19:22"
+  },
+  "cicd-pipeline": {
+   "count": 4,
+   "first_used": "2026-10-13T00:36:53",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:15"
+  },
+  "logicprobe-datamodel": {
+   "count": 6,
+   "first_used": "2026-10-13T00:36:55",
+   "chains": [],
+   "last_used": "2026-12-06T15:49:30"
+  },
+  "long-horizon-prompting": {
+   "count": 4,
+   "first_used": "2026-10-13T00:36:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:53"
+  },
+  "longi-cni-storage": {
+   "count": 17,
+   "first_used": "2026-10-13T00:36:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:21"
+  },
+  "minimax-music-gen": {
+   "count": 7,
+   "first_used": "2026-10-13T00:36:55",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:49"
+  },
+  "minimax-music-playlist": {
+   "count": 8,
+   "first_used": "2026-10-13T00:36:55",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:53"
+  },
+  "kali-pentest": {
+   "count": 11,
+   "first_used": "2026-10-13T00:36:58",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:16"
+  },
+  "knowledge-distiller": {
+   "count": 4,
+   "first_used": "2026-10-13T00:36:58",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:40"
+  },
+  "guizang-ppt-skill": {
+   "count": 8,
+   "first_used": "2026-10-13T00:36:58",
+   "chains": [],
+   "last_used": "2026-11-12T15:23:23"
+  },
+  "diagnosing-bugs": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:00",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:36"
+  },
+  "docker-deploy": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:00",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:51"
+  },
+  "docling-parser": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:00",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:56"
+  },
+  "offensive-open-redirect": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:01",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-parameter-pollution": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:01",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "ess-report": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:01",
+   "chains": [],
+   "last_used": "2026-12-03T13:14:47"
+  },
+  "creative-voice": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:02",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:20"
+  },
+  "cross-platform-publisher": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:02",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:42"
+  },
+  "csharp-developer": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:02",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:48"
+  },
+  "code-audit": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:02",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:31"
+  },
+  "code-engineering": {
+   "count": 20,
+   "first_used": "2026-10-13T00:37:02",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:32"
+  },
+  "algorithmic-art": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:03",
+   "chains": [],
+   "last_used": "2026-11-12T17:05:36"
+  },
+  "minimax-pdf": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "minimax-xlsx": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "codebase-design": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:05",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:38"
+  },
+  "codebase-navigator": {
+   "count": 15,
+   "first_used": "2026-10-13T00:37:05",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:40"
+  },
+  "active-directory-recon-authenticated-linux": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:05",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:13"
+  },
+  "observability-and-instrumentation": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:06",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:22"
+  },
+  "latent-briefing": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:07",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:57"
+  },
+  "bdi-mental-states": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:07",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:53"
+  },
+  "beagle-python-code-review": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:07",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:31"
+  },
+  "lora-fullstack": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:07",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:04"
+  },
+  "lu-xun-perspective": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:07",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:32"
+  },
+  "markitdown": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:07",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:47"
+  },
+  "dark-saas": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:10",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:59"
+  },
+  "data-analysis": {
+   "count": 7,
+   "first_used": "2026-10-13T00:37:10",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:24"
+  },
+  "data-format": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:10",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:06"
+  },
+  "evaluation": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:10",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "filesystem-context": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:10",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:31"
+  },
+  "documentation-and-adrs": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:38"
+  },
+  "domain-modeling": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:38"
+  },
+  "offensive-race-condition": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-rce": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-request-smuggling": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "multi-agent-patterns": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "multi-engine-search": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:11",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:47"
+  },
+  "code-qc": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:13",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:36"
+  },
+  "code-review-and-quality": {
+   "count": 19,
+   "first_used": "2026-10-13T00:37:13",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:36"
+  },
+  "code-review-zh": {
+   "count": 3,
+   "first_used": "2026-10-13T00:37:13",
+   "chains": [],
+   "last_used": "2026-10-13T01:31:37"
+  },
+  "code-simplification": {
+   "count": 2,
+   "first_used": "2026-10-13T00:37:13",
+   "chains": [],
+   "last_used": "2026-10-13T00:52:42"
+  },
+  "advanced-evaluation": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:14",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:53"
+  },
+  "legacy-game-site-scraping": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:53"
+  },
+  "concept-fan": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:01"
+  },
+  "config-generator": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:02"
+  },
+  "context-compression": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "context-degradation": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:31"
+  },
+  "apple-minimal": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:01"
+  },
+  "archify": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:07"
+  },
+  "bilibili-learner": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:48"
+  },
+  "fswe": {
+   "count": 10,
+   "first_used": "2026-10-13T00:37:17",
+   "chains": [],
+   "last_used": "2026-11-12T15:23:13"
+  },
+  "git-workflow": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:17",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:02"
+  },
+  "offensive-business-logic": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:18",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "database-design": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:19",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:06"
+  },
+  "ncmdump": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:19",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:47"
+  },
+  "netload-prep": {
+   "count": 7,
+   "first_used": "2026-10-13T00:37:19",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:21"
+  },
+  "offensive-sqli": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-ssrf": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-ssti": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-vuln-classes": {
+   "count": 22,
+   "first_used": "2026-10-13T00:37:20",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "aethel-redesign": {
+   "count": 9,
+   "first_used": "2026-10-13T00:37:23",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:22"
+  },
+  "llm-security": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:23",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:02"
+  },
+  "brand-docx": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:25",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "brand-pptx": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:25",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "context-engineering": {
+   "count": 10,
+   "first_used": "2026-10-13T00:37:25",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "context-fundamentals": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:25",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "context-optimization": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:25",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "creative-thinking-for-research": {
+   "count": 4,
+   "first_used": "2026-10-13T00:37:25",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:35"
+  },
+  "offensive-cloud": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:28",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "offensive-deserialization": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:28",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "deck-apprentice": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:28",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "news-briefing": {
+   "count": 7,
+   "first_used": "2026-10-13T00:37:29",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:33"
+  },
+  "log-analyzer": {
+   "count": 3,
+   "first_used": "2026-10-13T00:37:32",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:24"
+  },
+  "logicprobe": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:32",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:24"
+  },
+  "brand-xlsx": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:33",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "offensive-fast-checking": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:36",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "offensive-file-upload": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:36",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "harness-engineering": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:37",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "hosted-agents": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:37",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:57"
+  },
+  "github-repo-workflow": {
+   "count": 8,
+   "first_used": "2026-10-13T00:37:41",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:02"
+  },
+  "mckinsey-research": {
+   "count": 7,
+   "first_used": "2026-10-13T00:37:45",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:26"
+  },
+  "mcp-builder": {
+   "count": 7,
+   "first_used": "2026-10-13T00:37:45",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:56"
+  },
+  "memory-systems": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:45",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "mermaid-diagrams": {
+   "count": 3,
+   "first_used": "2026-10-13T00:37:45",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:14"
+  },
+  "offensive-graphql": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:46",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "glassmorphism": {
+   "count": 6,
+   "first_used": "2026-10-13T00:37:53",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:07"
+  },
+  "offensive-idor": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "offensive-jwt": {
+   "count": 5,
+   "first_used": "2026-10-13T00:37:55",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "graphify": {
+   "count": 6,
+   "first_used": "2026-10-13T00:38:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:40"
+  },
+  "grill-me": {
+   "count": 7,
+   "first_used": "2026-10-13T00:38:03",
+   "chains": [],
+   "last_used": "2026-12-07T14:23:20"
+  },
+  "improve-codebase-architecture": {
+   "count": 6,
+   "first_used": "2026-10-13T00:38:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:23:45"
+  },
+  "sql-review": {
+   "count": 6,
+   "first_used": "2026-10-13T00:38:16",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:17"
+  },
+  "inspiration-deck-workshop": {
+   "count": 5,
+   "first_used": "2026-10-13T00:38:37",
+   "chains": [],
+   "last_used": "2026-11-12T15:24:02"
+  },
+  "prompt-injection-review": {
+   "count": 4,
+   "first_used": "2026-10-13T00:39:14",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:40"
+  },
+  "secret-scan": {
+   "count": 4,
+   "first_used": "2026-10-13T00:39:38",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:28"
+  },
+  "ui-ux-pro-max": {
+   "count": 9,
+   "first_used": "2026-10-13T00:39:38",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:20"
+  },
+  "offensive-waf-bypass": {
+   "count": 11,
+   "first_used": "2026-10-13T00:41:16",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-xss": {
+   "count": 5,
+   "first_used": "2026-10-13T00:41:16",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-xxe": {
+   "count": 5,
+   "first_used": "2026-10-13T00:41:16",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "office-format-analyzer": {
+   "count": 5,
+   "first_used": "2026-10-13T00:41:36",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:27"
+  },
+  "optimus-flow": {
+   "count": 4,
+   "first_used": "2026-10-13T00:41:59",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:07"
+  },
+  "package-management": {
+   "count": 4,
+   "first_used": "2026-10-13T00:41:59",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:14"
+  },
+  "ponytail-debt": {
+   "count": 5,
+   "first_used": "2026-10-13T00:42:10",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:40"
+  },
+  "ponytail-review": {
+   "count": 10,
+   "first_used": "2026-10-13T00:42:10",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:42"
+  },
+  "ppt-agent-sunbigfly": {
+   "count": 2,
+   "first_used": "2026-10-13T00:42:21",
+   "chains": [],
+   "last_used": "2026-10-13T01:18:01"
+  },
+  "prototype": {
+   "count": 7,
+   "first_used": "2026-10-13T00:42:26",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:43"
+  },
+  "provocation": {
+   "count": 4,
+   "first_used": "2026-10-13T00:42:26",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:50"
+  },
+  "perf-optimizer": {
+   "count": 4,
+   "first_used": "2026-10-13T00:42:27",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:14"
+  },
+  "ponytail-audit": {
+   "count": 3,
+   "first_used": "2026-10-13T00:42:27",
+   "chains": [],
+   "last_used": "2026-10-13T00:57:18"
+  },
+  "ppt-design-skill": {
+   "count": 2,
+   "first_used": "2026-10-13T00:42:39",
+   "chains": [],
+   "last_used": "2026-10-13T00:45:58"
+  },
+  "web-design-guidelines": {
+   "count": 7,
+   "first_used": "2026-10-13T00:42:39",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:22"
+  },
+  "python-code-surgeon": {
+   "count": 3,
+   "first_used": "2026-10-13T00:42:42",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:17"
+  },
+  "python-dev": {
+   "count": 3,
+   "first_used": "2026-10-13T00:42:42",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:35"
+  },
+  "ppt-template-fidelity": {
+   "count": 2,
+   "first_used": "2026-10-13T00:42:48",
+   "chains": [],
+   "last_used": "2026-10-13T00:58:03"
+  },
+  "pptx-native-pipeline": {
+   "count": 6,
+   "first_used": "2026-10-13T00:42:48",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:22"
+  },
+  "rag-workspace": {
+   "count": 3,
+   "first_used": "2026-10-13T00:42:53",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:41"
+  },
+  "random-stimulus": {
+   "count": 3,
+   "first_used": "2026-10-13T00:42:53",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:44"
+  },
+  "pptx-pro": {
+   "count": 6,
+   "first_used": "2026-10-13T00:42:58",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:22"
+  },
+  "presentation-builder": {
+   "count": 3,
+   "first_used": "2026-10-13T00:42:58",
+   "chains": [],
+   "last_used": "2026-10-13T01:35:02"
+  },
+  "regex-builder": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:00",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:09"
+  },
+  "self-improvement-loops": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:57"
+  },
+  "refactor-safely": {
+   "count": 5,
+   "first_used": "2026-10-13T00:43:04",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:36"
+  },
+  "project-development": {
+   "count": 5,
+   "first_used": "2026-10-13T00:43:05",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "project-init": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:05",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:36"
+  },
+  "test-generator": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:36"
+  },
+  "session-resume": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:15",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:40"
+  },
+  "thinking-scientific-method": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:17",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:22"
+  },
+  "thinking-second-order": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:17",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:22"
+  },
+  "thinking-socratic": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:17",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:28"
+  },
+  "thinking-steel-manning": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:17",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:28"
+  },
+  "thinking-lindy-effect": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:18",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:58"
+  },
+  "thinking-map-territory": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:18",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:58"
+  },
+  "thinking-margin-of-safety": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:18",
+   "chains": [],
+   "last_used": "2026-11-12T15:36:05"
+  },
+  "rmtpt-export": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:19",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:31"
+  },
+  "shader-dev": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:24",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:43"
+  },
+  "shell-scripting": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:24",
+   "chains": [],
+   "last_used": "2026-11-12T15:33:37"
+  },
+  "thinking-theory-of-constraints": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:28",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:28"
+  },
+  "thinking-triz": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:28",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:35"
+  },
+  "thinking-ooda": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:29",
+   "chains": [],
+   "last_used": "2026-11-12T15:36:05"
+  },
+  "thinking-opportunity-cost": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:29",
+   "chains": [],
+   "last_used": "2026-11-12T15:36:05"
+  },
+  "rmtpt-publish": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:29",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:36"
+  },
+  "saas-scaffolder": {
+   "count": 6,
+   "first_used": "2026-10-13T00:43:29",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:39"
+  },
+  "shipping-and-launch": {
+   "count": 7,
+   "first_used": "2026-10-13T00:43:32",
+   "chains": [],
+   "last_used": "2026-11-12T15:33:41"
+  },
+  "six-hats": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:32",
+   "chains": [],
+   "last_used": "2026-11-12T15:33:46"
+  },
+  "thinking-circle-of-competence": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:36",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:52"
+  },
+  "thinking-cynefin": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:36",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:52"
+  },
+  "thinking-effectuation": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:36",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:52"
+  },
+  "thinking-pre-mortem": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:38",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:10"
+  },
+  "thinking-probabilistic": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:38",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:10"
+  },
+  "thinking-reversibility": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:38",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:22"
+  },
+  "scamper": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:38",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:43"
+  },
+  "thinking-via-negativa": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:39",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:35"
+  },
+  "to-tickets": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:39",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:38"
+  },
+  "tool-failure-analyzer": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:39",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:44"
+  },
+  "trailmark": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:43",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:42"
+  },
+  "triage": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:43",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:48"
+  },
+  "work-export": {
+   "count": 2,
+   "first_used": "2026-10-13T00:43:44",
+   "chains": [],
+   "last_used": "2026-10-13T01:02:08"
+  },
+  "supply-chain-review": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:44",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:30"
+  },
+  "thinking-five-whys-plus": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:47",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:58"
+  },
+  "thinking-jobs-to-be-done": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:47",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:58"
+  },
+  "thinking-kepner-tregoe": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:47",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:58"
+  },
+  "skill-improver": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:52",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "work-sc-document-sop-builder": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:53",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:09"
+  },
+  "task-clarifier": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:54",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:36"
+  },
+  "task-forest": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:54",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:36"
+  },
+  "unified-reverse": {
+   "count": 7,
+   "first_used": "2026-10-13T00:43:55",
+   "chains": [],
+   "last_used": "2026-11-13T00:31:35"
+  },
+  "user-guide": {
+   "count": 3,
+   "first_used": "2026-10-13T00:43:55",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:29"
+  },
+  "video-summarizer": {
+   "count": 4,
+   "first_used": "2026-10-13T00:43:55",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:29"
+  },
+  "work-sc-docx-comment-reply": {
+   "count": 4,
+   "first_used": "2026-10-13T00:44:02",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:17"
+  },
+  "tech-spec-review": {
+   "count": 11,
+   "first_used": "2026-10-13T00:44:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:21"
+  },
+  "template-replicator": {
+   "count": 13,
+   "first_used": "2026-10-13T00:44:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:25"
+  },
+  "wayfinder": {
+   "count": 5,
+   "first_used": "2026-10-13T00:44:07",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:38"
+  },
+  "winui-app": {
+   "count": 6,
+   "first_used": "2026-10-13T00:44:07",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:38"
+  },
+  "writing-for-agents-zh": {
+   "count": 3,
+   "first_used": "2026-10-13T00:44:21",
+   "chains": [],
+   "last_used": "2026-10-13T01:41:15"
+  },
+  "rules-manager": {
+   "count": 11,
+   "first_used": "2026-10-13T02:44:19",
+   "chains": [],
+   "last_used": "2026-11-12T16:24:13"
+  },
+  "template": {
+   "count": 2,
+   "first_used": "2026-10-13T16:19:27",
+   "chains": [],
+   "last_used": "2026-11-12T17:05:13"
+  },
+  "brand-guidelines": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:33",
+   "chains": [],
+   "last_used": "2026-11-12T17:05:36"
+  },
+  "theme-factory": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:35",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:12"
+  },
+  "web-artifacts-builder": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:37",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:31"
+  },
+  "slack-gif-creator": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:37",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:12"
+  },
+  "academy-guide": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:44",
+   "chains": [],
+   "last_used": "2026-11-12T17:06:28"
+  },
+  "claude-api": {
+   "count": 14,
+   "first_used": "2026-10-13T16:19:46",
+   "chains": [],
+   "last_used": "2026-11-12T17:06:14"
+  },
+  "discernment-nudge": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:46",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:30"
+  },
+  "docx": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:55",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:39"
+  },
+  "pptx": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:55",
+   "chains": [],
+   "last_used": "2026-11-12T17:08:12"
+  },
+  "xlsx": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:56",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:31"
+  },
+  "pdf": {
+   "count": 4,
+   "first_used": "2026-10-13T16:19:56",
+   "chains": [],
+   "last_used": "2026-11-12T17:08:07"
+  },
+  "webapp-testing": {
+   "count": 3,
+   "first_used": "2026-10-13T16:19:58",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:31"
+  },
+  "doc-coauthoring": {
+   "count": 2,
+   "first_used": "2026-10-13T16:20:01",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:35"
+  },
+  "internal-comms": {
+   "count": 3,
+   "first_used": "2026-10-13T16:20:01",
+   "chains": [],
+   "last_used": "2026-11-12T17:07:47"
+  },
+  "taste": {
+   "count": 2,
+   "first_used": "2026-10-13T16:25:19",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:56"
+  },
+  "grill": {
+   "count": 2,
+   "first_used": "2026-10-13T16:25:45",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:56"
+  },
+  "presentations": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:54",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:54"
+  },
+  "slides-artifact": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:54",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:54"
+  },
+  "write-page": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:54",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:54"
+  },
+  "writing-style": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:54",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:54"
+  },
+  "requirements-clarification": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:56",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:56"
+  },
+  "plan": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:56",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:56"
+  },
+  "create-skill": {
+   "count": 1,
+   "first_used": "2026-10-13T16:25:59",
+   "chains": [],
+   "last_used": "2026-10-13T16:25:59"
+  },
+  "workflow-authoring": {
+   "count": 2,
+   "first_used": "2026-10-13T16:25:59",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "make-a-deck": {
+   "count": 1,
+   "first_used": "2026-10-13T16:26:43",
+   "chains": [],
+   "last_used": "2026-10-13T16:26:43"
+  },
+  "aesthetic-core": {
+   "count": 15,
+   "first_used": "2026-10-14T04:02:21",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:25"
+  },
+  "schedule": {
+   "count": 2,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "artifact-capabilities": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "artifact-design": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "artifact-diagramming": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "batch": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "built-in-browser": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "chrome-browser": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "claude-in-chrome": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:32",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:32"
+  },
+  "code-review": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "computer-use": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "dataviz": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "debug": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "design-sync": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "docs": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "doctor": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:39",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:39"
+  },
+  "fewer-permission-prompts": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "google-workspace": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "import-memory": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "init": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "init-new": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "keybindings-help": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "loop": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "morning": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:48",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:48"
+  },
+  "plugin-authoring": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "run": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "run-skill-generator": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "security-review": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "session-start-hook": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "simplify": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "update-config": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "verify": {
+   "count": 1,
+   "first_used": "2026-10-14T13:32:57",
+   "chains": [],
+   "last_used": "2026-10-14T13:32:57"
+  },
+  "voice-transfer": {
+   "count": 3,
+   "first_used": "2026-10-14T14:28:08",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:38"
+  },
+  "cad": {
+   "count": 3,
+   "first_used": "2026-10-15T12:18:22",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:16"
+  },
+  "subagent-model-picker": {
+   "count": 7,
+   "first_used": "2026-10-16T00:42:27",
+   "chains": [],
+   "last_used": "2026-12-03T05:57:14"
+  },
+  "motion-prompt-writer": {
+   "count": 1,
+   "first_used": "2026-10-16T00:53:01",
+   "chains": [],
+   "last_used": "2026-10-16T00:53:01"
+  },
+  "brand-intake": {
+   "count": 1,
+   "first_used": "2026-10-16T00:53:01",
+   "chains": [],
+   "last_used": "2026-10-16T00:53:01"
+  },
+  "motion-effects": {
+   "count": 1,
+   "first_used": "2026-10-16T00:53:06",
+   "chains": [],
+   "last_used": "2026-10-16T00:53:06"
+  },
+  "web-access": {
+   "count": 5,
+   "first_used": "2026-10-16T05:03:24",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:50"
+  },
+  "hyperframes": {
+   "count": 7,
+   "first_used": "2026-10-16T15:48:48",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:43"
+  },
+  "apple-design-system": {
+   "count": 10,
+   "first_used": "2026-10-17T14:56:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:20"
+  },
+  "hyperframes-cli": {
+   "count": 3,
+   "first_used": "2026-10-17T14:58:11",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:26"
+  },
+  "hyperframes-media": {
+   "count": 4,
+   "first_used": "2026-10-17T14:58:24",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:26"
+  },
+  "animejs": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:24",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:19"
+  },
+  "css-animations": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:24",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:19"
+  },
+  "gsap": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:26",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:26"
+  },
+  "waapi": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:26",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:40"
+  },
+  "three": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:26",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:40"
+  },
+  "lottie": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:28",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:10"
+  },
+  "typegpu": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:28",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:40"
+  },
+  "tailwind": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:28",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:40"
+  },
+  "hyperframes-registry": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:30",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:32"
+  },
+  "remotion-to-hyperframes": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:30",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:10"
+  },
+  "website-to-hyperframes": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:30",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:46"
+  },
+  "contribute-catalog": {
+   "count": 2,
+   "first_used": "2026-10-17T14:58:43",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:19"
+  },
+  "self-learning": {
+   "count": 2,
+   "first_used": "2026-10-19T12:20:37",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:31"
+  },
+  "hana-threejs": {
+   "count": 1,
+   "first_used": "2026-10-20T05:44:16",
+   "chains": [],
+   "last_used": "2026-10-20T05:44:16"
+  },
+  "dependency-audit": {
+   "count": 3,
+   "first_used": "2026-10-21T06:04:09",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:34"
+  },
+  "agent-fission": {
+   "count": 3,
+   "first_used": "2026-10-22T03:06:24",
+   "chains": [],
+   "last_used": "2026-11-12T16:21:37"
+  },
+  "hana-window-visual-check": {
+   "count": 2,
+   "first_used": "2026-10-22T03:15:33",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:03"
+  },
+  "ops-alert-report": {
+   "count": 4,
+   "first_used": "2026-10-22T04:22:53",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:30"
+  },
+  "windows-diagnostics": {
+   "count": 1,
+   "first_used": "2026-10-22T15:00:13",
+   "chains": [],
+   "last_used": "2026-10-22T15:00:13"
+  },
+  "win-disk-cleaner": {
+   "count": 2,
+   "first_used": "2026-10-22T15:00:13",
+   "chains": [],
+   "last_used": "2026-11-16T05:41:50"
+  },
+  "opus-design-standards": {
+   "count": 5,
+   "first_used": "2026-10-29T05:46:01",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:20"
+  },
+  "dsh-superagent-github": {
+   "count": 2,
+   "first_used": "2026-11-11T12:30:44",
+   "chains": [],
+   "last_used": "2026-11-12T17:08:07"
+  },
+  "windows-system-maintenance": {
+   "count": 1,
+   "first_used": "2026-11-12T02:40:56",
+   "chains": [],
+   "last_used": "2026-11-12T02:40:56"
+  },
+  "modern-web-guidance": {
+   "count": 1,
+   "first_used": "2026-11-12T08:37:31",
+   "chains": [],
+   "last_used": "2026-11-12T08:37:31"
+  },
+  "chrome-extensions": {
+   "count": 1,
+   "first_used": "2026-11-12T08:37:31",
+   "chains": [],
+   "last_used": "2026-11-12T08:37:31"
+  },
+  "autocad-dwg-redraw": {
+   "count": 2,
+   "first_used": "2026-11-12T14:57:41",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:26"
+  },
+  "bambu-labs": {
+   "count": 2,
+   "first_used": "2026-11-12T14:57:46",
+   "chains": [],
+   "last_used": "2026-11-12T15:18:31"
+  },
+  "coding-harness": {
+   "count": 4,
+   "first_used": "2026-11-12T14:58:09",
+   "chains": [],
+   "last_used": "2026-12-05T07:50:25"
+  },
+  "dfam-check": {
+   "count": 2,
+   "first_used": "2026-11-12T15:02:20",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:40"
+  },
+  "dfm": {
+   "count": 2,
+   "first_used": "2026-11-12T15:02:20",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:40"
+  },
+  "dingtalk-ai-table": {
+   "count": 2,
+   "first_used": "2026-11-12T15:02:28",
+   "chains": [],
+   "last_used": "2026-11-12T15:20:51"
+  },
+  "dxf": {
+   "count": 2,
+   "first_used": "2026-11-12T15:04:06",
+   "chains": [],
+   "last_used": "2026-11-12T15:21:51"
+  },
+  "gcode": {
+   "count": 2,
+   "first_used": "2026-11-12T15:04:36",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:02"
+  },
+  "deepseek-adapter": {
+   "count": 2,
+   "first_used": "2026-11-12T15:04:47",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:03"
+  },
+  "grill-with-docs": {
+   "count": 2,
+   "first_used": "2026-11-12T15:04:54",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:12"
+  },
+  "engineering-drawing": {
+   "count": 2,
+   "first_used": "2026-11-12T15:05:02",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:18"
+  },
+  "fresh-reader": {
+   "count": 2,
+   "first_used": "2026-11-12T15:06:18",
+   "chains": [],
+   "last_used": "2026-11-12T15:22:10"
+  },
+  "llm-serving-internals": {
+   "count": 2,
+   "first_used": "2026-11-12T15:09:45",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:10"
+  },
+  "offensive-basic-exploitation": {
+   "count": 36,
+   "first_used": "2026-11-12T15:10:10",
+   "chains": [],
+   "last_used": "2026-11-12T15:27:19"
+  },
+  "offensive-active-directory": {
+   "count": 3,
+   "first_used": "2026-11-12T15:10:25",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "offensive-advanced-redteam": {
+   "count": 3,
+   "first_used": "2026-11-12T15:10:30",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "offensive-bluetooth-ble": {
+   "count": 3,
+   "first_used": "2026-11-12T15:10:32",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "offensive-ai-security": {
+   "count": 8,
+   "first_used": "2026-11-12T15:10:35",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "offensive-bluetooth-classic": {
+   "count": 3,
+   "first_used": "2026-11-12T15:10:39",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "megasearch": {
+   "count": 2,
+   "first_used": "2026-11-12T15:10:40",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:05"
+  },
+  "metacognition": {
+   "count": 2,
+   "first_used": "2026-11-12T15:11:05",
+   "chains": [],
+   "last_used": "2026-11-12T15:25:14"
+  },
+  "offensive-crash-analysis": {
+   "count": 27,
+   "first_used": "2026-11-12T15:11:23",
+   "chains": [],
+   "last_used": "2026-11-12T15:26:52"
+  },
+  "offensive-keylogger-arch": {
+   "count": 3,
+   "first_used": "2026-11-12T15:12:38",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-deauth-disassoc": {
+   "count": 3,
+   "first_used": "2026-11-12T15:12:40",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:41"
+  },
+  "offensive-krack-fragattacks": {
+   "count": 3,
+   "first_used": "2026-11-12T15:12:45",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-lorawan-sub-ghz": {
+   "count": 3,
+   "first_used": "2026-11-12T15:12:52",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-mitigations": {
+   "count": 7,
+   "first_used": "2026-11-12T15:12:59",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-edr-evasion": {
+   "count": 10,
+   "first_used": "2026-11-12T15:13:07",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "offensive-mobile": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:11",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-shellcode": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:29",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-windows-boundaries": {
+   "count": 37,
+   "first_used": "2026-11-12T15:13:36",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:28"
+  },
+  "offensive-evil-twin": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:37",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "offensive-windows-mitigations": {
+   "count": 40,
+   "first_used": "2026-11-12T15:13:38",
+   "chains": [],
+   "last_used": "2026-11-12T15:29:06"
+  },
+  "offensive-initial-access": {
+   "count": 8,
+   "first_used": "2026-11-12T15:13:44",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-exploit-dev-course": {
+   "count": 4,
+   "first_used": "2026-11-12T15:13:47",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "offensive-toctou": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:47",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:52"
+  },
+  "offensive-wpa-enterprise": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:49",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-iot": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:56",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:48"
+  },
+  "offensive-wpa2-psk": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:57",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-wpa3-sae": {
+   "count": 3,
+   "first_used": "2026-11-12T15:13:57",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-wps": {
+   "count": 3,
+   "first_used": "2026-11-12T15:14:03",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-exploit-development": {
+   "count": 7,
+   "first_used": "2026-11-12T15:14:03",
+   "chains": [],
+   "last_used": "2026-12-06T15:47:04"
+  },
+  "offensive-z-wave": {
+   "count": 3,
+   "first_used": "2026-11-12T15:14:08",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-zigbee-thread-matter": {
+   "count": 3,
+   "first_used": "2026-11-12T15:14:14",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "ppt-design-systems": {
+   "count": 2,
+   "first_used": "2026-11-12T15:14:57",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:21"
+  },
+  "proactive-agent-authority": {
+   "count": 2,
+   "first_used": "2026-11-12T15:15:00",
+   "chains": [],
+   "last_used": "2026-11-12T15:28:17"
+  },
+  "offensive-wifi-recon": {
+   "count": 3,
+   "first_used": "2026-11-12T15:15:26",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "offensive-wifi": {
+   "count": 3,
+   "first_used": "2026-11-12T15:15:29",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:55"
+  },
+  "seo-technical": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:21",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:41"
+  },
+  "seo-unlighthouse": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:24",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:30"
+  },
+  "seo": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:24",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:47"
+  },
+  "self-training": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:28",
+   "chains": [],
+   "last_used": "2026-12-03T13:11:45"
+  },
+  "sendcutsend": {
+   "count": 1,
+   "first_used": "2026-11-12T15:32:28",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:28"
+  },
+  "seo-google": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:33",
+   "chains": [],
+   "last_used": "2026-11-12T17:01:45"
+  },
+  "seo-ahrefs": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:33",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:43"
+  },
+  "seo-audit-orchestrator": {
+   "count": 1,
+   "first_used": "2026-11-12T15:32:36",
+   "chains": [],
+   "last_used": "2026-11-12T15:32:36"
+  },
+  "seo-backlinks": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:41",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:37"
+  },
+  "seo-bing": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:41",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:02"
+  },
+  "seo-cluster": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:41",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:42"
+  },
+  "seo-competitor-pages": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:45",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:53"
+  },
+  "seo-content-brief": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:45",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:53"
+  },
+  "seo-content": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:45",
+   "chains": [],
+   "last_used": "2026-11-12T17:01:05"
+  },
+  "seo-dataforseo": {
+   "count": 3,
+   "first_used": "2026-11-12T15:32:45",
+   "chains": [],
+   "last_used": "2026-11-12T17:01:13"
+  },
+  "seo-hreflang": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:51",
+   "chains": [],
+   "last_used": "2026-11-12T17:02:09"
+  },
+  "seo-drift": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:51",
+   "chains": [],
+   "last_used": "2026-11-12T17:01:05"
+  },
+  "seo-ecommerce": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:51",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:53"
+  },
+  "seo-image-gen": {
+   "count": 4,
+   "first_used": "2026-11-12T15:32:55",
+   "chains": [],
+   "last_used": "2026-12-06T15:51:29"
+  },
+  "seo-firecrawl": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:56",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:16"
+  },
+  "seo-flow": {
+   "count": 2,
+   "first_used": "2026-11-12T15:32:56",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:53"
+  },
+  "seo-images": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:07",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:51"
+  },
+  "seo-local": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:07",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:51"
+  },
+  "seo-maps": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:11",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:55"
+  },
+  "seo-page": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:11",
+   "chains": [],
+   "last_used": "2026-11-12T16:59:55"
+  },
+  "seo-plan": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:16",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:00"
+  },
+  "seo-profound": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:30",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:24"
+  },
+  "seo-programmatic": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:30",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:14"
+  },
+  "seo-schema": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:35",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:19"
+  },
+  "seo-seranking": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:39",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:24"
+  },
+  "seo-sitemap": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:39",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:25"
+  },
+  "sdf": {
+   "count": 1,
+   "first_used": "2026-11-12T15:33:42",
+   "chains": [],
+   "last_used": "2026-11-12T15:33:42"
+  },
+  "seo-sxo": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:46",
+   "chains": [],
+   "last_used": "2026-11-12T17:00:25"
+  },
+  "seo-geo": {
+   "count": 2,
+   "first_used": "2026-11-12T15:33:51",
+   "chains": [],
+   "last_used": "2026-11-12T17:01:39"
+  },
+  "srdf": {
+   "count": 1,
+   "first_used": "2026-11-12T15:34:22",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:22"
+  },
+  "step-parts": {
+   "count": 1,
+   "first_used": "2026-11-12T15:34:23",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:23"
+  },
+  "design-system": {
+   "count": 1,
+   "first_used": "2026-11-12T15:34:44",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:44"
+  },
+  "design": {
+   "count": 1,
+   "first_used": "2026-11-12T15:34:57",
+   "chains": [],
+   "last_used": "2026-11-12T15:34:57"
+  },
+  "slides": {
+   "count": 1,
+   "first_used": "2026-11-12T15:35:50",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:50"
+  },
+  "banner-design": {
+   "count": 1,
+   "first_used": "2026-11-12T15:35:57",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:57"
+  },
+  "brand": {
+   "count": 1,
+   "first_used": "2026-11-12T15:35:57",
+   "chains": [],
+   "last_used": "2026-11-12T15:35:57"
+  },
+  "ui-styling": {
+   "count": 1,
+   "first_used": "2026-11-12T15:36:05",
+   "chains": [],
+   "last_used": "2026-11-12T15:36:05"
+  },
+  "urdf": {
+   "count": 1,
+   "first_used": "2026-11-12T15:36:05",
+   "chains": [],
+   "last_used": "2026-11-12T15:36:05"
+  },
+  "brain-gym": {
+   "count": 1,
+   "first_used": "2026-11-12T16:21:26",
+   "chains": [],
+   "last_used": "2026-11-12T16:21:26"
+  },
+  "dsh-bridge": {
+   "count": 1,
+   "first_used": "2026-11-12T16:21:36",
+   "chains": [],
+   "last_used": "2026-11-12T16:21:36"
+  },
+  "agent-fission-skill-router": {
+   "count": 1,
+   "first_used": "2026-11-12T16:21:37",
+   "chains": [],
+   "last_used": "2026-11-12T16:21:37"
+  },
+  "biaoqingbao": {
+   "count": 1,
+   "first_used": "2026-11-12T16:21:57",
+   "chains": [],
+   "last_used": "2026-11-12T16:21:57"
+  },
+  "double-track-memory": {
+   "count": 1,
+   "first_used": "2026-11-12T16:22:04",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:04"
+  },
+  "gitcoauthor": {
+   "count": 1,
+   "first_used": "2026-11-12T16:22:04",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:04"
+  },
+  "voice-reply": {
+   "count": 1,
+   "first_used": "2026-11-12T16:22:34",
+   "chains": [],
+   "last_used": "2026-11-12T16:22:34"
+  },
+  "zhihu-search": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:00",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:00"
+  },
+  "lightrag": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:02",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:02"
+  },
+  "bilibili-video-intake": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:07",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:07"
+  },
+  "openbiliclaw-adapter": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:07",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:07"
+  },
+  "openbiliclaw-setup": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:07",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:07"
+  },
+  "rss-manager": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:11",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:11"
+  },
+  "twinkstar-browser-router": {
+   "count": 1,
+   "first_used": "2026-11-12T16:23:50",
+   "chains": [],
+   "last_used": "2026-11-12T16:23:50"
+  },
+  "c3d-glsl-craft": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:16",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:16"
+  },
+  "c3d-opengl-pipeline": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:16",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:16"
+  },
+  "c3d-part-contact": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:22",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:22"
+  },
+  "c3d-repeats-and-mirrors": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:22",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:22"
+  },
+  "c3d-scene-atmosphere": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:28",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:28"
+  },
+  "c3d-scene-composition": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:28",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:28"
+  },
+  "c3d-scene-lighting": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:34",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:34"
+  },
+  "c3d-scene-materials": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:34",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:34"
+  },
+  "c3d-scene-motion": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:41",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:41"
+  },
+  "c3d-scene-night": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:41",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:41"
+  },
+  "c3d-scene-water": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:48",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:48"
+  },
+  "c3d-threejs-forms": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:48",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:48"
+  },
+  "c3d-threejs-shader-traps": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:55",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:55"
+  },
+  "c3d-urdf-joints": {
+   "count": 1,
+   "first_used": "2026-11-12T16:31:55",
+   "chains": [],
+   "last_used": "2026-11-12T16:31:55"
+  },
+  "c3d-bbox-contract": {
+   "count": 1,
+   "first_used": "2026-11-12T16:33:58",
+   "chains": [],
+   "last_used": "2026-11-12T16:33:58"
+  },
+  "c3d-blender-forms": {
+   "count": 1,
+   "first_used": "2026-11-12T16:34:11",
+   "chains": [],
+   "last_used": "2026-11-12T16:34:11"
+  },
+  "c3d-bpy-scene-lighting": {
+   "count": 1,
+   "first_used": "2026-11-12T16:34:24",
+   "chains": [],
+   "last_used": "2026-11-12T16:34:24"
+  },
+  "c3d-bpy-scene-materials": {
+   "count": 1,
+   "first_used": "2026-11-12T16:34:37",
+   "chains": [],
+   "last_used": "2026-11-12T16:34:37"
+  },
+  "c3d-bpy-scene-placement": {
+   "count": 1,
+   "first_used": "2026-11-12T16:34:46",
+   "chains": [],
+   "last_used": "2026-11-12T16:34:46"
+  },
+  "c3d-cadquery-forms": {
+   "count": 1,
+   "first_used": "2026-11-12T16:34:58",
+   "chains": [],
+   "last_used": "2026-11-12T16:34:58"
+  },
+  "code-agent": {
+   "count": 1,
+   "first_used": "2026-11-12T16:52:37",
+   "chains": [],
+   "last_used": "2026-11-12T16:52:37"
+  },
+  "html-anything": {
+   "count": 1,
+   "first_used": "2026-11-12T16:54:52",
+   "chains": [],
+   "last_used": "2026-11-12T16:54:52"
+  },
+  "jiegehua-hana-guide": {
+   "count": 1,
+   "first_used": "2026-11-12T16:55:01",
+   "chains": [],
+   "last_used": "2026-11-12T16:55:01"
+  },
+  "vision-skills": {
+   "count": 1,
+   "first_used": "2026-11-12T17:06:16",
+   "chains": [],
+   "last_used": "2026-11-12T17:06:16"
+  },
+  "dsh-superagent-feishu": {
+   "count": 1,
+   "first_used": "2026-11-12T17:08:06",
+   "chains": [],
+   "last_used": "2026-11-12T17:08:06"
+  },
+  "finesse-ui": {
+   "count": 1,
+   "first_used": "2026-12-07T13:57:52",
+   "chains": [],
+   "last_used": "2026-12-07T13:57:52"
+  }
+ },
+ "chains": {
+  "测试": {
+   "runs": 1,
+   "last_run": "2026-08-22T13:48:44",
+   "skills": [
+    "skill-orchestrator"
+   ]
+  },
+  "智能性提升": {
+   "runs": 1,
+   "last_run": "2026-08-22T13:49:31",
+   "skills": [
+    "skill-orchestrator"
+   ]
+  },
+  "链路21视觉理解": {
+   "runs": 1,
+   "last_run": "2026-08-22T13:54:12",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-ONEOS-PPT重构": {
+   "runs": 1,
+   "last_run": "2026-08-22T14:05:06",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-ONEOS重构v2": {
+   "runs": 1,
+   "last_run": "2026-08-22T21:16:54",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-ONEOS艺术版v3": {
+   "runs": 1,
+   "last_run": "2026-08-22T21:21:12",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "视觉能力增强": {
+   "runs": 1,
+   "last_run": "2026-08-22T21:25:02",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-四工具全量优化": {
+   "runs": 1,
+   "last_run": "2026-08-22T21:34:14",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-看图理解增强v3": {
+   "runs": 1,
+   "last_run": "2026-08-22T21:39:46",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-OCR混合+编排+基准": {
+   "runs": 1,
+   "last_run": "2026-08-22T21:54:34",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "链路21-稳定性+真实基准+diff管道": {
+   "runs": 1,
+   "last_run": "2026-08-22T22:09:43",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "交付检查习惯": {
+   "runs": 1,
+   "last_run": "2026-08-22T22:46:51",
+   "skills": [
+    "vision_check"
+   ]
+  },
+  "设计美学深度学习": {
+   "runs": 1,
+   "last_run": "2026-08-22T22:54:38",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "ESS美学版重做": {
+   "runs": 1,
+   "last_run": "2026-08-22T23:02:26",
+   "skills": [
+    "ds-vision"
+   ]
+  },
+  "技能管理-v9.1进化": {
+   "runs": 3,
+   "last_run": "2026-09-10T22:05:59",
+   "skills": [
+    "skill-orchestrator",
+    "seedance",
+    "agent-evolver"
+   ]
+  },
+  "技能管理-v9.2技能清退": {
+   "runs": 2,
+   "last_run": "2026-09-10T22:14:44",
+   "skills": [
+    "agent-memory",
+    "skill-orchestrator"
+   ]
+  },
+  "技能库-v9.2硬化": {
+   "runs": 1,
+   "last_run": "2026-09-10T22:33:08",
+   "skills": [
+    "skill-orchestrator"
+   ]
+  },
+  "技能库体检P0-20260914": {
+   "runs": 1,
+   "last_run": "2026-09-14T21:38:29",
+   "skills": [
+    "skill-orchestrator"
+   ]
+  },
+  "链路18 技能管理": {
+   "runs": 1,
+   "last_run": "2026-09-14T21:40:07",
+   "skills": [
+    "skill-orchestrator",
+    "agent-memory",
+    "find-skills",
+    "scrapling-official"
+   ]
+  },
+  "链路12 记忆与学习": {
+   "runs": 1,
+   "last_run": "2026-09-27T14:04:05",
+   "skills": [
+    "skill-orchestrator",
+    "rigor-guard"
+   ]
+  },
+  "自我审查与修复-20260927": {
+   "runs": 1,
+   "last_run": "2026-09-27T21:25:47",
+   "skills": [
+    "skill-orchestrator",
+    "agent-memory",
+    "agent-safety"
+   ]
+  }
+ },
+ "totals": {
+  "total_skill_loads": 2624,
+  "total_chain_runs": 24,
+  "unique_skills_used": 565
+ }
+}

@@ -1,0 +1,22 @@
+[
+  {"query":"我想研究社区能源项目为什么有的能长期运行、有的很快失败，但还不清楚从治理、参与、融资还是维护切入。先帮我梳理方向，不要马上给论文清单。","should_trigger":true},
+  {"query":"请深入调研海上风电退役后的生态影响，区分观测、模型和生命周期评估，保留冲突和证据不足。","should_trigger":true},
+  {"query":"我想知道远程办公降低组织创新这个说法有没有证据，请区分相关性、因果效应和中介机制。","should_trigger":true},
+  {"query":"比较联邦学习、集中训练和分散式个人化训练的实际取舍，不要只排最高准确率。","should_trigger":true},
+  {"query":"当前打开的几篇论文对主导退化机制说法相反，请先确认文件和论文身份，再核验全文证据。","should_trigger":true},
+  {"query":"我上传了关键论文 PDF，请核对它是否支持睡眠规律性改善情绪的生物机制，不要根据摘要补细节。","should_trigger":true},
+  {"query":"关于森林恢复是否增加流域供水量，我找到的研究结论相反，请追踪数据、尺度、测量和模型假设。","should_trigger":true},
+  {"query":"我准备研究开放获取是否提高科研成果的社会影响，请先勘察并提出几个可检验的研究问题。","should_trigger":true},
+  {"query":"读取 research_state.md，继续地方灾害预警系统调研，恢复未决冲突和全文 Gate。","should_trigger":true},
+  {"query":"你记得我们上次读过某篇论文，请重新定位来源后再核验其中的机制结论。","should_trigger":true},
+  {"query":"请把这篇量子纠错英文论文逐段翻译成中文，保留公式和参考文献，不要评价。","should_trigger":false},
+  {"query":"联合国粮农组织对全球小麦产量的最新估计是多少？直接查官网告诉我数字。","should_trigger":false},
+  {"query":"把下面 35 篇论文整理成 APA 第七版参考文献。","should_trigger":false},
+  {"query":"读取 20 万行实验 CSV，用 Python 检查缺失值、绘图并计算均值标准差。","should_trigger":false},
+  {"query":"根据题目直接写一篇 5000 字课程论文，不需要检索或核验文献。","should_trigger":false},
+  {"query":"paper-search-mcp 在 HanaAgent 连接器里启动失败，command not found 怎么修？","should_trigger":false},
+  {"query":"把参考文献从 Chicago author-date 转成 BibTeX。","should_trigger":false},
+  {"query":"帮我查某大学官网经济学系主任和办公室电话。","should_trigger":false},
+  {"query":"提取当前 PDF 的表 2 转成 Excel，不解释研究结论。","should_trigger":false},
+  {"query":"润色我写好的文献综述，术语统一且不增删观点或来源。","should_trigger":false}
+]

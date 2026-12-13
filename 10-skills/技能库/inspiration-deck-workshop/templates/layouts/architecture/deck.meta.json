@@ -1,0 +1,9 @@
+{
+  "id": "layout-architecture",
+  "name": "架构图",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "architecture",
+  "hasSpeakerNotes": true
+}

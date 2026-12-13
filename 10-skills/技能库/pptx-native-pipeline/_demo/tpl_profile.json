@@ -1,0 +1,70 @@
+{
+  "clrScheme": {
+    "dk2": "1F497D",
+    "lt2": "EEECE1",
+    "accent1": "4F81BD",
+    "accent2": "C0504D",
+    "accent3": "9BBB59",
+    "accent4": "8064A2",
+    "accent5": "4BACC6",
+    "accent6": "F79646",
+    "hlink": "0000FF",
+    "folHlink": "800080"
+  },
+  "fonts": [
+    "Calibri",
+    "Calibri"
+  ],
+  "masters": 1,
+  "layouts": 12,
+  "slides": [
+    {
+      "idx": 1,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "595959",
+        "404040",
+        "1F1F1F",
+        "5F5F5F",
+        "E39696"
+      ]
+    },
+    {
+      "idx": 2,
+      "bg": {
+        "type": "none"
+      },
+      "pics": 0,
+      "components": {
+        "table": 0,
+        "chart": 0,
+        "group": 0
+      },
+      "wordart": 0,
+      "colors": [
+        "404040",
+        "595959",
+        "8E1C1C",
+        "1F1F1F",
+        "9E1B1B"
+      ]
+    }
+  ],
+  "reuse": {
+    "images": [],
+    "wordart": [],
+    "tables": 0,
+    "charts": 0,
+    "groups": 0
+  },
+  "_note": "colors=dark1-6/accent1-6; slides每页bg/组件/主色 用于理解整份主题并复用"
+}

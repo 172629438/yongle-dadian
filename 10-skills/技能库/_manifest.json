@@ -1,0 +1,5271 @@
+{
+ "generated_by": "tools/bulk_skills.py",
+ "rule": "同名同哈希留一份；同名不同哈希留主份 + _variants",
+ "priority": [
+  [
+   "hana-home",
+   1
+  ],
+  [
+   "dsh-home",
+   2
+  ],
+  [
+   "archive",
+   3
+  ]
+ ],
+ "summary": {
+  "skill_names": 523,
+  "mains": 523,
+  "variants": 76,
+  "duplicate_same_content": 57,
+  "total_files": 16645,
+  "total_mb": 253.0,
+  "by_source": {
+   "hana-home": 438,
+   "archive": 85
+  }
+ },
+ "entries": [
+  {
+   "name": "abstract-thinking",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3594,
+   "skill_md_sha256": "a290372b2238a71d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "academic-deep-research",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 17535,
+   "skill_md_sha256": "03ae1d67b35820b3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "academic-suite",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3855,
+   "skill_md_sha256": "6b38ddc0febcc046",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "academic-writing",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12838,
+   "skill_md_sha256": "6b03e79a43c3af76",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "academic-writing-refiner",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 12274,
+   "skill_md_sha256": "aa93e4fb37357526",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "active-directory-recon-authenticated-linux",
+   "source": "archive",
+   "files": 2,
+   "bytes": 23550,
+   "skill_md_sha256": "9656ef90aa513c41",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "adaptive-reasoning",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2848,
+   "skill_md_sha256": "cf03cb71265413cc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "advanced-evaluation",
+   "source": "hana-home",
+   "files": 6,
+   "bytes": 62821,
+   "skill_md_sha256": "ad835fe71e02bf6f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aesthetic-core",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 41685,
+   "skill_md_sha256": "72eabbf450f1e144",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aethel-redesign",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 24113,
+   "skill_md_sha256": "6b7aaf990166bc3b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-browser",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2323,
+   "skill_md_sha256": "0e30d4769660f288",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-evolver",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 9423,
+   "skill_md_sha256": "206dd7b303fc8636",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-memory",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 25757,
+   "skill_md_sha256": "ff258c525bb195e6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-safety",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10689,
+   "skill_md_sha256": "3adf77890f70e47c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-video-production",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 15727,
+   "skill_md_sha256": "2d2ea9371b1193f7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ai-image-prompts-skill",
+   "source": "hana-home",
+   "files": 18,
+   "bytes": 11124027,
+   "skill_md_sha256": "7fb8c2ea6a88c27d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ai-output-qa",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5674,
+   "skill_md_sha256": "90c6f825c3526407",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "algorithmic-art",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 60077,
+   "skill_md_sha256": "de0efa4923ab389a",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "analogical-reasoning",
+   "source": "archive",
+   "files": 1,
+   "bytes": 4230,
+   "skill_md_sha256": "c8a8b8bc952e18a0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "analogy",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 21701,
+   "skill_md_sha256": "ec44469608f8a704",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "android-native-dev",
+   "source": "archive",
+   "files": 10,
+   "bytes": 100656,
+   "skill_md_sha256": "5564aa215ac032f5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "android-reverse-engineering",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2479,
+   "skill_md_sha256": "e884501353376435",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "antigravity-artifacts",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3574,
+   "skill_md_sha256": "fc2fa3bc17bb5c2f",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "api-and-interface-design",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9833,
+   "skill_md_sha256": "844c84fadaeb908d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "apple-design",
+   "source": "hana-home",
+   "files": 130,
+   "bytes": 1263495,
+   "skill_md_sha256": "8ed4f9d15cc43f04",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "apple-design-system",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 84558,
+   "skill_md_sha256": "f6fbbdfe2e556959",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "apple-minimal",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3951,
+   "skill_md_sha256": "af6e814560789747",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "archify",
+   "source": "hana-home",
+   "files": 217,
+   "bytes": 8336472,
+   "skill_md_sha256": "75401ee153d8c53b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "article-writing",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2645,
+   "skill_md_sha256": "99efaa5fc7d1bae3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "auto-research-preloader",
+   "source": "archive",
+   "files": 1,
+   "bytes": 8039,
+   "skill_md_sha256": "8ec4bcfd1d46ea7c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "autocad-dwg-redraw",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 37821,
+   "skill_md_sha256": "b3930b9aa394ed40",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "autoresearch",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7294,
+   "skill_md_sha256": "8ca61c8d347d2134",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ba-student-creator",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9495,
+   "skill_md_sha256": "bbba0a5e964a4420",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "bambu-labs",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 3633,
+   "skill_md_sha256": "941508b765f83300",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "banner-design",
+   "source": "archive",
+   "files": 2,
+   "bytes": 13139,
+   "skill_md_sha256": "b55b30c763e2aa9a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "bdi-mental-states",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 67540,
+   "skill_md_sha256": "6b252ae4d5900296",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "beagle-python-code-review",
+   "source": "hana-home",
+   "files": 6,
+   "bytes": 21266,
+   "skill_md_sha256": "ab3fc563aea04b76",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "bilibili-learner",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 14764,
+   "skill_md_sha256": "f205be268236df78",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brainstorming",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10550,
+   "skill_md_sha256": "0b9e433d7cb9a813",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brand",
+   "source": "archive",
+   "files": 17,
+   "bytes": 87515,
+   "skill_md_sha256": "1312fe0046f4b52f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brand-docx",
+   "source": "hana-home",
+   "files": 11,
+   "bytes": 53857,
+   "skill_md_sha256": "d4c792dcb294cbb2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brand-pptx",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 33718,
+   "skill_md_sha256": "841297fe7e9e9286",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brand-suite",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 20125,
+   "skill_md_sha256": "fd43a9daa4c1ec36",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brand-xlsx",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 33728,
+   "skill_md_sha256": "f8c83b95e36db0dc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "browser-act",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2498,
+   "skill_md_sha256": "fc05685c9f91156f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "browser-automation",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4155,
+   "skill_md_sha256": "d6cf47a1f0ba9a7c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "browser-testing-with-devtools",
+   "source": "archive",
+   "files": 1,
+   "bytes": 12890,
+   "skill_md_sha256": "f0c10c5b2bfb297c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cad",
+   "source": "hana-home",
+   "files": 25,
+   "bytes": 325978,
+   "skill_md_sha256": "94a1a2885ec72bf4",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "canvas-design",
+   "source": "hana-home",
+   "files": 29,
+   "bytes": 143128,
+   "skill_md_sha256": "f7a55b1291588b35",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "character-creator",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 25756,
+   "skill_md_sha256": "7a5f3ae5b9624aee",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "chemeng-literature-search",
+   "source": "hana-home",
+   "files": 13,
+   "bytes": 179556,
+   "skill_md_sha256": "91e79c16df78085f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "chrome-extensions",
+   "source": "hana-home",
+   "files": 24,
+   "bytes": 125361,
+   "skill_md_sha256": "8745ecea5ced4fe1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cicd-pipeline",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2239,
+   "skill_md_sha256": "001d6267b2699b21",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cli-anything",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3072,
+   "skill_md_sha256": "5fbe414779667f7e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cli-hub-meta-skill",
+   "source": "archive",
+   "files": 1,
+   "bytes": 4590,
+   "skill_md_sha256": "14bdbd968686044c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cnki-vip-reader",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 46874,
+   "skill_md_sha256": "603d8892a7779c66",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-audit",
+   "source": "archive",
+   "files": 2,
+   "bytes": 2753,
+   "skill_md_sha256": "5ebb537788d47161",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-engineering",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7574,
+   "skill_md_sha256": "732207b314209223",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-qc",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2732,
+   "skill_md_sha256": "2ea5445cce90717e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-review-and-quality",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 19218,
+   "skill_md_sha256": "24950d064df118fb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-review-zh",
+   "source": "archive",
+   "files": 1,
+   "bytes": 6734,
+   "skill_md_sha256": "32a3f4d9e7ae04fd",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-simplification",
+   "source": "archive",
+   "files": 1,
+   "bytes": 13717,
+   "skill_md_sha256": "e8ce5d3c035e768c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "codebase-design",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 12866,
+   "skill_md_sha256": "40f511d0925c639f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "codebase-navigator",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9287,
+   "skill_md_sha256": "a4023dafd65e156c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "coding-harness",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6464,
+   "skill_md_sha256": "d4accddc9cc3528e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "color-expert",
+   "source": "hana-home",
+   "files": 182,
+   "bytes": 2382159,
+   "skill_md_sha256": "7b89eca361f8b5e7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "company-research-method",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3851,
+   "skill_md_sha256": "791339edb462a550",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "concept-fan",
+   "source": "archive",
+   "files": 2,
+   "bytes": 13119,
+   "skill_md_sha256": "7a7bd0a578ee6c1a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "config-generator",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4405,
+   "skill_md_sha256": "73568472a524b640",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "context-compression",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 60397,
+   "skill_md_sha256": "1f94f80d99d7cfdc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "context-degradation",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 52793,
+   "skill_md_sha256": "3731fbb385dd0e42",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "context-engineering",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11378,
+   "skill_md_sha256": "6d61740d370be821",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "context-fundamentals",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 44069,
+   "skill_md_sha256": "08448328ec752ac9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "context-optimization",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 45786,
+   "skill_md_sha256": "333ac6c2ddf29628",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "core-discipline",
+   "source": "hana-home",
+   "files": 14,
+   "bytes": 101884,
+   "skill_md_sha256": "1e6461963aa6a236",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "creative-thinking-for-research",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 22259,
+   "skill_md_sha256": "b497095c10de7242",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "creative-voice",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 25380,
+   "skill_md_sha256": "126f3c33908f214f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cross-platform-publisher",
+   "source": "archive",
+   "files": 4,
+   "bytes": 5426,
+   "skill_md_sha256": "551edec22c1e32fb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "csharp-developer",
+   "source": "hana-home",
+   "files": 6,
+   "bytes": 61055,
+   "skill_md_sha256": "0fce50b80e633b6c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ctf-ai-ml",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 73620,
+   "skill_md_sha256": "b0a67112d09dce8e",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-crypto",
+   "source": "hana-home",
+   "files": 20,
+   "bytes": 610488,
+   "skill_md_sha256": "ecde6cc49cf6e12c",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-forensics",
+   "source": "hana-home",
+   "files": 15,
+   "bytes": 357354,
+   "skill_md_sha256": "895516bbbc7c69be",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-malware",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 47853,
+   "skill_md_sha256": "f72fb99c503bbcd8",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-misc",
+   "source": "hana-home",
+   "files": 14,
+   "bytes": 273762,
+   "skill_md_sha256": "d043fc074d0a3d18",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-osint",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 67938,
+   "skill_md_sha256": "2e7024e3c5d38c6e",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-pwn",
+   "source": "hana-home",
+   "files": 71,
+   "bytes": 1170615,
+   "skill_md_sha256": "16ab41ba1d94cccd",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-reverse",
+   "source": "hana-home",
+   "files": 23,
+   "bytes": 533879,
+   "skill_md_sha256": "346597e2aeacfae4",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-similar-search",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 14239,
+   "skill_md_sha256": "a8b0edbdeac384ba",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-solve-challenge",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 19236,
+   "skill_md_sha256": "4b79e9f5a2817fc6",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-web",
+   "source": "hana-home",
+   "files": 25,
+   "bytes": 589191,
+   "skill_md_sha256": "5a754c6aafc0534e",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "ctf-writeup",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4986,
+   "skill_md_sha256": "c030853dc2f7fdb4",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "daily-report",
+   "source": "archive",
+   "files": 1,
+   "bytes": 4174,
+   "skill_md_sha256": "7c569583da7001b7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dark-saas",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4116,
+   "skill_md_sha256": "666127822c7b8d52",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "data-analysis",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4590,
+   "skill_md_sha256": "8415fe488815e648",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "data-format",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3579,
+   "skill_md_sha256": "af988b77dbdc4e0f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "data-visualization",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 1452,
+   "skill_md_sha256": "e46342f54eedcff7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "database-design",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2537,
+   "skill_md_sha256": "b6be6205d3cf5142",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "datav-dashboard",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 21929,
+   "skill_md_sha256": "d84fe2bafbc471f7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "deck-apprentice",
+   "source": "hana-home",
+   "files": 52,
+   "bytes": 15782777,
+   "skill_md_sha256": "f109e13cd02bf4b0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "deck-suite",
+   "source": "hana-home",
+   "files": 34,
+   "bytes": 215606,
+   "skill_md_sha256": "1bb1fbd81e003629",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "deep-research",
+   "source": "archive",
+   "files": 2,
+   "bytes": 7610,
+   "skill_md_sha256": "5492e9414f8bfc48",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "deep-research-pro",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12662,
+   "skill_md_sha256": "e36306a3bfe965d9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "deepseek-adapter",
+   "source": "archive",
+   "files": 1,
+   "bytes": 5143,
+   "skill_md_sha256": "50a690bf7ad0c96f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "deepseek-reasoning-boost",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 17403,
+   "skill_md_sha256": "ecd6f6ce6555f4bc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "defense-preparation",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6482,
+   "skill_md_sha256": "d021221ea77f6b52",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dependency-audit",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4969,
+   "skill_md_sha256": "0e7f253d5e5b9079",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "design",
+   "source": "archive",
+   "files": 35,
+   "bytes": 241569,
+   "skill_md_sha256": "87a5278f1fdb2e2e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "design-system",
+   "source": "archive",
+   "files": 26,
+   "bytes": 176698,
+   "skill_md_sha256": "eb484103939b1ba2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "design-taste-frontend",
+   "source": "hana-home",
+   "files": 1480,
+   "bytes": 9582507,
+   "skill_md_sha256": "83647e51cbab9220",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dev-environment",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3544,
+   "skill_md_sha256": "40c2d7428457c61c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dfam-check",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 25517,
+   "skill_md_sha256": "937cc091d122b17a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dfm",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 74522,
+   "skill_md_sha256": "a64fc8d56a2789ac",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "diagnosing-bugs",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 10003,
+   "skill_md_sha256": "94e95002e174e298",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "diagnosing-bugs-zh",
+   "source": "archive",
+   "files": 1,
+   "bytes": 9042,
+   "skill_md_sha256": "20fd449be11b74f7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dingtalk-ai-table",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3592,
+   "skill_md_sha256": "af2da3ba4f1d929d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dispatching-parallel-agents",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6167,
+   "skill_md_sha256": "52d8ec573cb0b6e1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "do-review",
+   "source": "archive",
+   "files": 2,
+   "bytes": 32889,
+   "skill_md_sha256": "d2ea4b7d6227bbd3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "docker-deploy",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2294,
+   "skill_md_sha256": "4c36dae64ca29598",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "docling-parser",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3346,
+   "skill_md_sha256": "fb0efc2f9e597333",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "documentation-and-adrs",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9024,
+   "skill_md_sha256": "927a09c2c8810888",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "domain-modeling",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 8980,
+   "skill_md_sha256": "b0280bab60edda14",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "doubt-driven-development",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 17602,
+   "skill_md_sha256": "0b76ce3ed148dcb5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ds-vision",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 14014,
+   "skill_md_sha256": "0fa3bb01b37a33b0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dsh-buddy",
+   "source": "archive",
+   "files": 4,
+   "bytes": 12563,
+   "skill_md_sha256": "a03c2410a1d9f6f0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dsh-ppt",
+   "source": "archive",
+   "files": 7,
+   "bytes": 102088,
+   "skill_md_sha256": "7ce0b771982a3073",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dws",
+   "source": "hana-home",
+   "files": 108,
+   "bytes": 1465108,
+   "skill_md_sha256": "efd893ec01b29fe9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dxf",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 24397,
+   "skill_md_sha256": "95f4a3fbe38fc36b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "edu-game-design",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 8345,
+   "skill_md_sha256": "e1fca66bf54185f9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "energy-procurement",
+   "source": "hana-home",
+   "files": 14,
+   "bytes": 851024,
+   "skill_md_sha256": "a07bb8fad4144cf0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "energy-project-assessment",
+   "source": "archive",
+   "files": 1,
+   "bytes": 4726,
+   "skill_md_sha256": "d6fdf8ae3e4dd014",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "engineering-drawing",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 15534,
+   "skill_md_sha256": "1f4f6dd7ba07a8bb",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "ess-calculator",
+   "source": "hana-home",
+   "files": 6,
+   "bytes": 48169,
+   "skill_md_sha256": "8c99b85857a0a263",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ess-report",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 14681,
+   "skill_md_sha256": "9b76acc64fc9c738",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ess-solution-suite",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12867,
+   "skill_md_sha256": "4da00b7b26a62db0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "evaluation",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 49689,
+   "skill_md_sha256": "2c1532645ab9c0d8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "executing-plans",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 18405,
+   "skill_md_sha256": "b00e8822dd3f3840",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "fea",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 45456,
+   "skill_md_sha256": "860c3d4541c85643",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "filesystem-context",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 50445,
+   "skill_md_sha256": "af45ba25ec704748",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "financial-analysis",
+   "source": "archive",
+   "files": 3,
+   "bytes": 29947,
+   "skill_md_sha256": "f44f1833a80c95be",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "financial-statement-analyzer",
+   "source": "hana-home",
+   "files": 17,
+   "bytes": 97411,
+   "skill_md_sha256": "fe99d420c84712eb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "find-skills",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10164,
+   "skill_md_sha256": "4059cee2bfad44cb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "finesse-ui",
+   "source": "hana-home",
+   "files": 73,
+   "bytes": 1341259,
+   "skill_md_sha256": "e2c0ad42876920dc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "finishing-a-development-branch",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7864,
+   "skill_md_sha256": "49a62004901af733",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flutter-dev",
+   "source": "archive",
+   "files": 13,
+   "bytes": 118436,
+   "skill_md_sha256": "3d8944ab97787c3c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "fresh-reader",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3896,
+   "skill_md_sha256": "0a78617e64b7c53a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "frontend-design",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17031,
+   "skill_md_sha256": "15484ddacd439b8d",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "frontend-dev",
+   "source": "hana-home",
+   "files": 44,
+   "bytes": 269898,
+   "skill_md_sha256": "fc65a4059e6a3d58",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "frontend-suite",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6320,
+   "skill_md_sha256": "72dbc4fd41c63b83",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "fswe",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 35871,
+   "skill_md_sha256": "62c4234644fb2b2f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gcode",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 10931,
+   "skill_md_sha256": "c48d2e3fe7c2249b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "git-workflow",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2502,
+   "skill_md_sha256": "6354542f96466eed",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-repo-workflow",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 8255,
+   "skill_md_sha256": "d352f870ea95d6a6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "glassmorphism",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3902,
+   "skill_md_sha256": "b22cfe28022037cc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "graphify",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2752,
+   "skill_md_sha256": "5c74327dd1de33b2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "grill-me",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10544,
+   "skill_md_sha256": "e0147dd327fd2e96",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "grill-with-docs",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2660,
+   "skill_md_sha256": "665630c47489d3bb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "grilling-zh",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2136,
+   "skill_md_sha256": "fe6f49dcff87d94e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gsap-advanced",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7608,
+   "skill_md_sha256": "8f3a59c343eedf20",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gsap-core",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7310,
+   "skill_md_sha256": "6225e584e06200b1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gsap-performance",
+   "source": "archive",
+   "files": 1,
+   "bytes": 4987,
+   "skill_md_sha256": "9ff4d541d9fd2514",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gsap-scrolltrigger",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2405,
+   "skill_md_sha256": "13759b3a5e68657e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "guizang-ppt-skill",
+   "source": "hana-home",
+   "files": 24,
+   "bytes": 712690,
+   "skill_md_sha256": "645b51ddf963ce45",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "hana-app-creator",
+   "source": "hana-home",
+   "files": 14,
+   "bytes": 531791,
+   "skill_md_sha256": "14f6b02bde376888",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "hana-plugin-creator",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 76969,
+   "skill_md_sha256": "c188938bdf066479",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hana-research",
+   "source": "hana-home",
+   "files": 24,
+   "bytes": 145347,
+   "skill_md_sha256": "6eea84392484bca1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "hanako-skill-forge",
+   "source": "hana-home",
+   "files": 31,
+   "bytes": 61840,
+   "skill_md_sha256": "8edba93480ea41c7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "handoff",
+   "source": "archive",
+   "files": 1,
+   "bytes": 1007,
+   "skill_md_sha256": "00cc6d7208bafbef",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "harmony-dev",
+   "source": "archive",
+   "files": 1,
+   "bytes": 43912,
+   "skill_md_sha256": "738c251063c40f1d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "harmony-next",
+   "source": "hana-home",
+   "files": 4275,
+   "bytes": 65842975,
+   "skill_md_sha256": "6aba973e4cffe309",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "harmonyos-development",
+   "source": "hana-home",
+   "files": 35,
+   "bytes": 202673,
+   "skill_md_sha256": "6f9e2c79e9ac9b5d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "harmonyos-next-dev",
+   "source": "hana-home",
+   "files": 40,
+   "bytes": 168079,
+   "skill_md_sha256": "f2b861cbb5c6955b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "harmonyos-practices",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11146,
+   "skill_md_sha256": "d6bb7a8ef06f7372",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "harness-engineering",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11660,
+   "skill_md_sha256": "303bc686133ccb56",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "hosted-agents",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 58662,
+   "skill_md_sha256": "d0818c6b3dbe29e3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "hs-ad-acl-abuse",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17579,
+   "skill_md_sha256": "b75b00337544b4b6",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-ad-kerberos",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 18698,
+   "skill_md_sha256": "1668641ca6f828b5",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-adcs",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17832,
+   "skill_md_sha256": "cb55f4010bbdcc4a",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-android-pentest",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 27873,
+   "skill_md_sha256": "ec6fc2048ad6bd4f",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-anti-debugging",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 23948,
+   "skill_md_sha256": "1772b6b500ff8784",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-attack-surface",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 16758,
+   "skill_md_sha256": "6d5a6b25565aa315",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-binary-protection-bypass",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 20407,
+   "skill_md_sha256": "4b91715b62ed4d67",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-code-obfuscation",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 14268,
+   "skill_md_sha256": "cf4f2aab44223a04",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-ghost-bits",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 56602,
+   "skill_md_sha256": "c76a1c4660a61998",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-hash-attack",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 15045,
+   "skill_md_sha256": "833e7c538e1835d7",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-ios-pentest",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 28303,
+   "skill_md_sha256": "3e6909e2d53b1e0f",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-linux-lateral",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11684,
+   "skill_md_sha256": "284093e6a460d003",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-memory-forensics",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17222,
+   "skill_md_sha256": "8a3feb2fb0c709fd",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-network-protocol-attacks",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 16782,
+   "skill_md_sha256": "4d56e0a6a07902a1",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-ntlm-relay",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17115,
+   "skill_md_sha256": "50e6d5cbe82680ea",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-recon-for-sec",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 1761,
+   "skill_md_sha256": "65d4bc85d6827d84",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-recon-methodology",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12636,
+   "skill_md_sha256": "338970274f213955",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-reverse-shell",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 15825,
+   "skill_md_sha256": "e8452fbb627ad49e",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-source-disclosure",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5519,
+   "skill_md_sha256": "60e26b94a9bcfa1f",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-ssl-pinning-bypass",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 19457,
+   "skill_md_sha256": "bac8336ede186503",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-steganography",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 18408,
+   "skill_md_sha256": "da6bf48a8014aa8c",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-subdomain-takeover",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11210,
+   "skill_md_sha256": "591f76fae59ca4f6",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-symbolic-execution",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 24477,
+   "skill_md_sha256": "8bbb8d199d76a0a4",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-traffic-analysis",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12247,
+   "skill_md_sha256": "37e43e4b39569be3",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-tunneling-pivoting",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9767,
+   "skill_md_sha256": "8f90a37c31a99566",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-unauth-services",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 19270,
+   "skill_md_sha256": "06e27d398ee0debb",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-vm-bytecode-reverse",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 15471,
+   "skill_md_sha256": "f71149b0cc7fd864",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "hs-windows-lateral",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 19612,
+   "skill_md_sha256": "2d39a43ec540b282",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "huaban-image-crawler",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 41379,
+   "skill_md_sha256": "b3e1e27940cbaf7a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "huashu-design",
+   "source": "hana-home",
+   "files": 78,
+   "bytes": 953753,
+   "skill_md_sha256": "a4a5f06ca4d77cbb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "huashu-nuwa",
+   "source": "archive",
+   "files": 7,
+   "bytes": 41467,
+   "skill_md_sha256": "be558e373509a737",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "humanize-chinese",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3462,
+   "skill_md_sha256": "68729aa4b0a1852d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "humanizer-academic",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 16448,
+   "skill_md_sha256": "43cdcb643b930462",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "improve-codebase-architecture",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 12319,
+   "skill_md_sha256": "e2b614c30df117fc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "incremental-implementation",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9234,
+   "skill_md_sha256": "ae3457791cfaa890",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "industry-research-method",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 7429,
+   "skill_md_sha256": "6537574e4542f1f8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "inspiration-deck-workshop",
+   "source": "archive",
+   "files": 198,
+   "bytes": 527322,
+   "skill_md_sha256": "2cb1be6fc3001cc8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "intent-router",
+   "source": "archive",
+   "files": 5,
+   "bytes": 51195,
+   "skill_md_sha256": "4e0ec87bc37d8cbe",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "inversion",
+   "source": "archive",
+   "files": 2,
+   "bytes": 15704,
+   "skill_md_sha256": "fd8677280669cfdf",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ios-application-dev",
+   "source": "archive",
+   "files": 10,
+   "bytes": 107998,
+   "skill_md_sha256": "03c33d4b8805ea2a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "journal-figures",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4187,
+   "skill_md_sha256": "e5910078c19efb9a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "kali-pentest",
+   "source": "hana-home",
+   "files": 309,
+   "bytes": 1365658,
+   "skill_md_sha256": "c50a365cd1431073",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "knowledge-distiller",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3966,
+   "skill_md_sha256": "ec4f308be9124884",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "landify",
+   "source": "archive",
+   "files": 3,
+   "bytes": 21210,
+   "skill_md_sha256": "905fae5a561ce5e8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "last30days",
+   "source": "hana-home",
+   "files": 202,
+   "bytes": 5494575,
+   "skill_md_sha256": "243f4429d45e53d4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "last30days-cn",
+   "source": "hana-home",
+   "files": 43,
+   "bytes": 476339,
+   "skill_md_sha256": "5984e529b83522c2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "latent-briefing",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 16058,
+   "skill_md_sha256": "362405161a7fd81d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "lateral",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6021,
+   "skill_md_sha256": "2f287f371843aa32",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "legacy-game-site-scraping",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 31813,
+   "skill_md_sha256": "781500a26443ebbb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "literature",
+   "source": "archive",
+   "files": 1,
+   "bytes": 7370,
+   "skill_md_sha256": "d8b62a7117a366ad",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "literature-review-v2",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 8585,
+   "skill_md_sha256": "2ce72cf4931aaa68",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "llm-security",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 29948,
+   "skill_md_sha256": "5d9a7951bd62195b",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "llm-serving-internals",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 31576,
+   "skill_md_sha256": "7ed86f867ad6735c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "log-analyzer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3986,
+   "skill_md_sha256": "63eb6beb4712ee4f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "logicprobe",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 256580,
+   "skill_md_sha256": "0d6173e70d04136b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "logicprobe-datamodel",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 47787,
+   "skill_md_sha256": "7c94e31e8bb85241",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "long-horizon-prompting",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 64919,
+   "skill_md_sha256": "9880aef707a4a40b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "longi-cni-storage",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 100400,
+   "skill_md_sha256": "147a9d473eca84ab",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "longi-visual-system",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 14881,
+   "skill_md_sha256": "6031c4ea16fc2388",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "lora-fullstack",
+   "source": "archive",
+   "files": 1,
+   "bytes": 16187,
+   "skill_md_sha256": "65dc1a1aef5c2079",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "lu-xun-perspective",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 160701,
+   "skill_md_sha256": "9edf08721a14687a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "markitdown",
+   "source": "archive",
+   "files": 4,
+   "bytes": 5181,
+   "skill_md_sha256": "8021f8522636e860",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "math-modeling",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4872,
+   "skill_md_sha256": "68a15467396dbea3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mckinsey-research",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5450,
+   "skill_md_sha256": "95ef48f91c7dfba1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-builder",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 158144,
+   "skill_md_sha256": "ffb00f2cbe1f2dde",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "megasearch",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2538,
+   "skill_md_sha256": "96fef40995162cfe",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "memory-systems",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 57376,
+   "skill_md_sha256": "5e30a76f021425db",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mermaid-diagrams",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2734,
+   "skill_md_sha256": "5a96b0f406d40df3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "metacognition",
+   "source": "archive",
+   "files": 1,
+   "bytes": 9124,
+   "skill_md_sha256": "332c21adf7e24cc4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minimax-docx",
+   "source": "hana-home",
+   "files": 64,
+   "bytes": 1436444,
+   "skill_md_sha256": "d5d96a8721a8d247",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minimax-multimodal-toolkit",
+   "source": "archive",
+   "files": 1,
+   "bytes": 11159,
+   "skill_md_sha256": "89093ef60d091e36",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minimax-music-gen",
+   "source": "archive",
+   "files": 2,
+   "bytes": 19916,
+   "skill_md_sha256": "3536781d1f841454",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minimax-music-playlist",
+   "source": "archive",
+   "files": 2,
+   "bytes": 3200945,
+   "skill_md_sha256": "07291b106e1834c2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minimax-pdf",
+   "source": "hana-home",
+   "files": 12,
+   "bytes": 197475,
+   "skill_md_sha256": "70cb6895d9f13025",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minimax-xlsx",
+   "source": "hana-home",
+   "files": 18,
+   "bytes": 253133,
+   "skill_md_sha256": "40d1f5132b078163",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mmx-cli",
+   "source": "archive",
+   "files": 1,
+   "bytes": 11235,
+   "skill_md_sha256": "10a397be2d7c4727",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "modern-web-guidance",
+   "source": "hana-home",
+   "files": 210,
+   "bytes": 2017904,
+   "skill_md_sha256": "e983de1c494fc6ca",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "multi-agent-patterns",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 53553,
+   "skill_md_sha256": "9157a324e0a48adc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "multi-engine-search",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4448,
+   "skill_md_sha256": "4b54ccc92ef612b5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ncmdump",
+   "source": "archive",
+   "files": 3,
+   "bytes": 10037,
+   "skill_md_sha256": "424d2a32e30a16e1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "neon-method",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7042,
+   "skill_md_sha256": "624fd1e7bdbe7729",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "netload-prep",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 37541,
+   "skill_md_sha256": "b93481c60304e9e5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "news-briefing",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 10751,
+   "skill_md_sha256": "f124cb8502604b10",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "nuwa",
+   "source": "hana-home",
+   "files": 13,
+   "bytes": 83848,
+   "skill_md_sha256": "d599f42144c6c261",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "observability-and-instrumentation",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11107,
+   "skill_md_sha256": "e453abf2a41f75af",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-active-directory",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 13839,
+   "skill_md_sha256": "10ad6e999f086e54",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-advanced-redteam",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 13187,
+   "skill_md_sha256": "5b190d9f5642d952",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-ai-security",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 40663,
+   "skill_md_sha256": "1e5466ab42a54e0e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-basic-exploitation",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 355768,
+   "skill_md_sha256": "4e72df48b2bd12b7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-bluetooth-ble",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6578,
+   "skill_md_sha256": "7cfe583f3cd6ded5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-bluetooth-classic",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5340,
+   "skill_md_sha256": "be3cd8fec82e417f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-bug-identification",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 56371,
+   "skill_md_sha256": "72a873ddae9d3988",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-business-logic",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 13252,
+   "skill_md_sha256": "f62cfd89c54b1211",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-cloud",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12123,
+   "skill_md_sha256": "e1cb4098ecde5503",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-crash-analysis",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 410764,
+   "skill_md_sha256": "e8db9539fe8e76e6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-deauth-disassoc",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4571,
+   "skill_md_sha256": "4587aaa5f26bceab",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-deserialization",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9548,
+   "skill_md_sha256": "88a6206543491fdd",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-edr-evasion",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 85602,
+   "skill_md_sha256": "1599dd7975704574",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-evil-twin",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7964,
+   "skill_md_sha256": "bc97b79ab7ef56a4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-exploit-dev-course",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 20797,
+   "skill_md_sha256": "15755413293ea3a9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-exploit-development",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 35055,
+   "skill_md_sha256": "50b9be634b6c51cd",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-fast-checking",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 24589,
+   "skill_md_sha256": "c82e780d1a4c46f1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-file-upload",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 31756,
+   "skill_md_sha256": "e72722b06ca7ec8f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-fuzzing",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12341,
+   "skill_md_sha256": "cf022f79ba256a50",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-fuzzing-course",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 81919,
+   "skill_md_sha256": "97fd0fd2b069b3d9",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "offensive-graphql",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 14686,
+   "skill_md_sha256": "62c1ec09c8aec2c3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-idor",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 26444,
+   "skill_md_sha256": "b9d75cf859d50f7d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-initial-access",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 67004,
+   "skill_md_sha256": "f6bedec3d0ca4cb5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-iot",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 13652,
+   "skill_md_sha256": "bab87222f0af7ff3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-jwt",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10896,
+   "skill_md_sha256": "e0a4ef5ab4b5c840",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-keylogger-arch",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 11991,
+   "skill_md_sha256": "5455351ca51971fc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-krack-fragattacks",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4388,
+   "skill_md_sha256": "89ad077fedad6b16",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-lorawan-sub-ghz",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6672,
+   "skill_md_sha256": "51a8fe39358aec93",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-mitigations",
+   "source": "hana-home",
+   "files": 15,
+   "bytes": 60708,
+   "skill_md_sha256": "c366110ec666de41",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-mobile",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 13791,
+   "skill_md_sha256": "85e25ed71c29e5d9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-oauth",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 15644,
+   "skill_md_sha256": "60f530497b9fe93c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-open-redirect",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 17024,
+   "skill_md_sha256": "4ae18666d4eb9317",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-osint",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 22616,
+   "skill_md_sha256": "66cf204218a83bd3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-osint-methodology",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 23495,
+   "skill_md_sha256": "d9ac48f12bc01f1a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-parameter-pollution",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 17576,
+   "skill_md_sha256": "4f7b5433bf3562b6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-race-condition",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 30472,
+   "skill_md_sha256": "d1eb5bb9f078cfe8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-rce",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 27915,
+   "skill_md_sha256": "db15c2d0cb0be7e8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-reporting",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 14318,
+   "skill_md_sha256": "045368e986455d8b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-request-smuggling",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 22871,
+   "skill_md_sha256": "6f7914059b5dc61f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-shellcode",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 19190,
+   "skill_md_sha256": "756908eb1efb3e9d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-sqli",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9892,
+   "skill_md_sha256": "2c364199a72a6f96",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-ssrf",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 26972,
+   "skill_md_sha256": "7a9446a829d3cea5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-ssti",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 21547,
+   "skill_md_sha256": "fb9240dae3e70897",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-toctou",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12552,
+   "skill_md_sha256": "3173b531bcb437e6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-vuln-classes",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 97981,
+   "skill_md_sha256": "6195d67605314666",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-waf-bypass",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 38836,
+   "skill_md_sha256": "ea98911679693aab",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-wifi",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10892,
+   "skill_md_sha256": "2bc283446027704d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-wifi-recon",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6762,
+   "skill_md_sha256": "f69710eaa88f2816",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-windows-boundaries",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 569145,
+   "skill_md_sha256": "ccc4ed400f92572b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-windows-mitigations",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 532052,
+   "skill_md_sha256": "08e16d5ac6eb0d9d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-wpa-enterprise",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7518,
+   "skill_md_sha256": "dd30b14565970461",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-wpa2-psk",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6161,
+   "skill_md_sha256": "a1d440eb8b526040",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-wpa3-sae",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6306,
+   "skill_md_sha256": "60375945b3796455",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-wps",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5799,
+   "skill_md_sha256": "375a1e5260cb44b7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-xss",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 25941,
+   "skill_md_sha256": "ae68cb5ccec8fcd6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-xxe",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 29729,
+   "skill_md_sha256": "a6fd8bfeb734bfa4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-z-wave",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5293,
+   "skill_md_sha256": "d207d730aa634edf",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "offensive-zigbee-thread-matter",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5733,
+   "skill_md_sha256": "5936e65bf0d1b869",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "office-documents",
+   "source": "hana-home",
+   "files": 24,
+   "bytes": 116365,
+   "skill_md_sha256": "d74b5786176ef764",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "office-format-analyzer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 27178,
+   "skill_md_sha256": "65f4c5dee7bd0e94",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "office-suite",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 14512,
+   "skill_md_sha256": "88c0d0cd25fae4dc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ops-alert-report",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 40652,
+   "skill_md_sha256": "b6ae1ec366071c8a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "optimus-flow",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7672,
+   "skill_md_sha256": "61c4003dd0cb9b0d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "opus-design-standards",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6739,
+   "skill_md_sha256": "162a1e23cb24f61d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "oss-intake-suite",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6489,
+   "skill_md_sha256": "ab255092d3adbc12",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "package-management",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3725,
+   "skill_md_sha256": "cd4dfee12c558b6e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "paper-quality-loop",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 11237,
+   "skill_md_sha256": "2bda2ae5bd0171c0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pcb",
+   "source": "hana-home",
+   "files": 12,
+   "bytes": 104446,
+   "skill_md_sha256": "54b15fbf9e5ea4ed",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "perf-optimizer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5292,
+   "skill_md_sha256": "8089025b08c318e4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ponytail",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6181,
+   "skill_md_sha256": "36aa123dfad0a41e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ponytail-audit",
+   "source": "archive",
+   "files": 1,
+   "bytes": 1849,
+   "skill_md_sha256": "630478ce308ab83e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ponytail-debt",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 1563,
+   "skill_md_sha256": "c6f2a725c12d1f24",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ponytail-review",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2800,
+   "skill_md_sha256": "2841d63b61c8e55f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ppt-agent-akxan",
+   "source": "archive",
+   "files": 120,
+   "bytes": 775196,
+   "skill_md_sha256": "a3850e85b85b0f07",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ppt-agent-sunbigfly",
+   "source": "hana-home",
+   "files": 120,
+   "bytes": 798188,
+   "skill_md_sha256": "eba8bf1e6e7c8798",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ppt-design-skill",
+   "source": "archive",
+   "files": 55,
+   "bytes": 153450,
+   "skill_md_sha256": "599addf109602f77",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ppt-design-systems",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3069,
+   "skill_md_sha256": "5ccd1bf5575f2ad4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ppt-master",
+   "source": "hana-home",
+   "files": 998,
+   "bytes": 14434436,
+   "skill_md_sha256": "99ac48de87a73609",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ppt-template-fidelity",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3183,
+   "skill_md_sha256": "dc13f20e326386a8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pptx-native-pipeline",
+   "source": "hana-home",
+   "files": 34,
+   "bytes": 122744,
+   "skill_md_sha256": "331d838d1025fad1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pptx-pro",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12702,
+   "skill_md_sha256": "a85ad73fe095e12c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "presentation-builder",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2012,
+   "skill_md_sha256": "6550a8c22f7255d6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "print3d",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 15850,
+   "skill_md_sha256": "40c6f84ac92a1c95",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "proactive-agent-authority",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 53955,
+   "skill_md_sha256": "abc82ef790f6d715",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "project-development",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 76588,
+   "skill_md_sha256": "20e125187e36ff7d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "project-init",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3485,
+   "skill_md_sha256": "28e0d2a890ca40a8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "prompt-injection-review",
+   "source": "archive",
+   "files": 2,
+   "bytes": 13299,
+   "skill_md_sha256": "d75e55535a59f1d0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "prompt-optimizer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6809,
+   "skill_md_sha256": "f21e163edd7f0301",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "prototype",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 15730,
+   "skill_md_sha256": "5a45236e059d1fe6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "provocation",
+   "source": "archive",
+   "files": 3,
+   "bytes": 22222,
+   "skill_md_sha256": "d28c869661e0a794",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "python-code-surgeon",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 63216,
+   "skill_md_sha256": "fc9e124a1b8a54c3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "python-dataviz",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 11983,
+   "skill_md_sha256": "ae7ff6eef6bc0247",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "python-dev",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3113,
+   "skill_md_sha256": "de0236acefb38c4f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "quiet-musing",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5010,
+   "skill_md_sha256": "73c5dc9060fbc66f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rag-workspace",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9013,
+   "skill_md_sha256": "cbaf52de541937c3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "random-stimulus",
+   "source": "archive",
+   "files": 3,
+   "bytes": 29463,
+   "skill_md_sha256": "a196991bf68bda36",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react-native-dev",
+   "source": "archive",
+   "files": 12,
+   "bytes": 85824,
+   "skill_md_sha256": "b8442f99f84080f9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "receiving-code-review",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6295,
+   "skill_md_sha256": "306c42a12ae183e4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "recipe-creator",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 34054,
+   "skill_md_sha256": "2a88afbc63369aef",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "refactor-safely",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9921,
+   "skill_md_sha256": "23c02bbcc661a761",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "regex-builder",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 1704,
+   "skill_md_sha256": "a8d962564ef35aaa",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "render",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 26731,
+   "skill_md_sha256": "a6f6fb88bf1afd19",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "repo-analysis",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3691,
+   "skill_md_sha256": "96ad12d2dd47c550",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "requesting-code-review",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 9496,
+   "skill_md_sha256": "62a071d373b33fc6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "research-suite",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7020,
+   "skill_md_sha256": "b36dd334cafdb824",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "resume-optimizer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4059,
+   "skill_md_sha256": "f8854209aa03c326",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rev-dex-dumper",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2560,
+   "skill_md_sha256": "e2189f55ce9f1bce",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rev-frida",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10764,
+   "skill_md_sha256": "473adb0063dd0210",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rev-idapython",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 19916,
+   "skill_md_sha256": "c1bfb4c5116772b9",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rev-struct",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6235,
+   "skill_md_sha256": "583fad35c5266585",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rev-symbol",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7151,
+   "skill_md_sha256": "324258c73327e1a2",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rev-u3d-dump",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5686,
+   "skill_md_sha256": "39129f1bab7fb506",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rev-unicorn-debug",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4559,
+   "skill_md_sha256": "91883aab8c90e3e5",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "reverse-engineering",
+   "source": "hana-home",
+   "files": 31,
+   "bytes": 310966,
+   "skill_md_sha256": "4e0c3514f5874b31",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "rigor-guard",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7681,
+   "skill_md_sha256": "b6fa45c46baa6840",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rmtpt-export",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17116,
+   "skill_md_sha256": "12b88c2c00891c11",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rmtpt-publish",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 38844,
+   "skill_md_sha256": "fe6bb520aece28d6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "robot-simulation",
+   "source": "hana-home",
+   "files": 21,
+   "bytes": 221683,
+   "skill_md_sha256": "a3cf7f2e5a61e18e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "saas-scaffolder",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6372,
+   "skill_md_sha256": "318102848701adf2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sc-datav",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3652,
+   "skill_md_sha256": "0cee94d9c29469c6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "scamper",
+   "source": "archive",
+   "files": 3,
+   "bytes": 22925,
+   "skill_md_sha256": "b464de52ec45db90",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "scrapling-official",
+   "source": "hana-home",
+   "files": 26,
+   "bytes": 286361,
+   "skill_md_sha256": "510b4f91e7bf13f4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sdf",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 47843,
+   "skill_md_sha256": "0621b3bec182dd07",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "secret-scan",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 14116,
+   "skill_md_sha256": "fa699d926b367202",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "security-audit",
+   "source": "archive",
+   "files": 1,
+   "bytes": 2660,
+   "skill_md_sha256": "286802254bac394b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "security-fuzzing",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 960938,
+   "skill_md_sha256": "d66c931e4b8884ee",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "security-llm-testing",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 43250,
+   "skill_md_sha256": "f880d4df4844164c",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "security-passwords",
+   "source": "hana-home",
+   "files": 11,
+   "bytes": 1251704,
+   "skill_md_sha256": "fb177ffd2bb6e853",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "security-patterns",
+   "source": "hana-home",
+   "files": 12,
+   "bytes": 59245,
+   "skill_md_sha256": "890fb7db8e9d03d4",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "security-payloads",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 7655,
+   "skill_md_sha256": "420539f7de082299",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "security-usernames",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 95700,
+   "skill_md_sha256": "c38b6daa19b7ffc5",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "security-webshells",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 31602,
+   "skill_md_sha256": "c75969c3820d1fc9",
+   "also_at": [
+    {
+     "source": "dsh-home",
+     "same_hash": true
+    }
+   ],
+   "variants": [
+    "dsh-home"
+   ]
+  },
+  {
+   "name": "seedance",
+   "source": "hana-home",
+   "files": 82,
+   "bytes": 1110404,
+   "skill_md_sha256": "f86c2a7dda9acfc3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "self-improvement-loops",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 35814,
+   "skill_md_sha256": "6d56397789adfe91",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "self-training",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 16058,
+   "skill_md_sha256": "2f778ce483afbced",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sendcutsend",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 20623,
+   "skill_md_sha256": "b3766c10d24385ab",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "seo",
+   "source": "hana-home",
+   "files": 15,
+   "bytes": 108748,
+   "skill_md_sha256": "962fe6fc9dc9e87f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-ahrefs",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2417,
+   "skill_md_sha256": "1283674cbd08b5f4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-audit",
+   "source": "hana-home",
+   "files": 312,
+   "bytes": 1918191,
+   "skill_md_sha256": "c186139752bb61d6",
+   "also_at": [
+    {
+     "source": "hana-home",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "hana-home"
+   ]
+  },
+  {
+   "name": "seo-backlinks",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 13239,
+   "skill_md_sha256": "ff12d80c233e4d56",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-bing",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2196,
+   "skill_md_sha256": "b2e530053d67e542",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-cluster",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 50609,
+   "skill_md_sha256": "f32b174f243eb085",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-competitor-pages",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 7954,
+   "skill_md_sha256": "7031544c39b6b310",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-content",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 10846,
+   "skill_md_sha256": "339e3ad316c7c2dc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-content-brief",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 24259,
+   "skill_md_sha256": "cf83d4fe6571f25e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-dataforseo",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 23677,
+   "skill_md_sha256": "684e92e552c83fc0",
+   "also_at": [
+    {
+     "source": "hana-home",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "hana-home"
+   ]
+  },
+  {
+   "name": "seo-drift",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 12953,
+   "skill_md_sha256": "24fc9deb687b9c45",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-ecommerce",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 25536,
+   "skill_md_sha256": "5417cf62e5dd7b42",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-firecrawl",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 8359,
+   "skill_md_sha256": "0f17c7668aa04079",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-flow",
+   "source": "hana-home",
+   "files": 45,
+   "bytes": 113550,
+   "skill_md_sha256": "a6eb3faf8fae735e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-geo",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 24839,
+   "skill_md_sha256": "6b04297c3b3f720e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-google",
+   "source": "hana-home",
+   "files": 16,
+   "bytes": 62370,
+   "skill_md_sha256": "bb25a04fa5c6337a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-hreflang",
+   "source": "hana-home",
+   "files": 6,
+   "bytes": 29233,
+   "skill_md_sha256": "adde6c386181b705",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-image-gen",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 8881,
+   "skill_md_sha256": "8ba713da06b9780f",
+   "also_at": [
+    {
+     "source": "hana-home",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "hana-home"
+   ]
+  },
+  {
+   "name": "seo-images",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 16954,
+   "skill_md_sha256": "69f4bc57f542d2c5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-local",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 17460,
+   "skill_md_sha256": "e618802852a27f60",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-maps",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 11953,
+   "skill_md_sha256": "3763c7cd2bd0bb14",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-page",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 4195,
+   "skill_md_sha256": "7f9e39893b2de7c7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-plan",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 33744,
+   "skill_md_sha256": "cbdaf94874e7e04e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-profound",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 1806,
+   "skill_md_sha256": "f6788370723ae8f7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-programmatic",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 9245,
+   "skill_md_sha256": "305811f680b2cbcb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-schema",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 11882,
+   "skill_md_sha256": "bcf668bd7fa20605",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-seranking",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2284,
+   "skill_md_sha256": "be05a8b847d6ef15",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-sitemap",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 6376,
+   "skill_md_sha256": "bfd42c024658412b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-sxo",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 37009,
+   "skill_md_sha256": "fc0492a85d11dae6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-technical",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 22802,
+   "skill_md_sha256": "141afee895d91b33",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "seo-unlighthouse",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 1830,
+   "skill_md_sha256": "032e9b1e52ca2a92",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "session-resume",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7214,
+   "skill_md_sha256": "2c3680ee22eb376a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "shader-dev",
+   "source": "hana-home",
+   "files": 75,
+   "bytes": 1468386,
+   "skill_md_sha256": "e968cb84049d23b4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "shell-scripting",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2580,
+   "skill_md_sha256": "f4e96ba7fb71db0a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "shipping-and-launch",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10195,
+   "skill_md_sha256": "8c12316da8c3597c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "six-hats",
+   "source": "archive",
+   "files": 3,
+   "bytes": 19659,
+   "skill_md_sha256": "ba73b5303885234f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "skill-advisor",
+   "source": "archive",
+   "files": 1,
+   "bytes": 3186,
+   "skill_md_sha256": "3d5d510f21ccf3e3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "skill-creator",
+   "source": "hana-home",
+   "files": 18,
+   "bytes": 238588,
+   "skill_md_sha256": "6c97598fc3f4b4cf",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "skill-improver",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2705,
+   "skill_md_sha256": "4370571e15b8ad88",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "skill-orchestrator",
+   "source": "hana-home",
+   "files": 10,
+   "bytes": 195109,
+   "skill_md_sha256": "a0303d2101cfbb05",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "slides",
+   "source": "archive",
+   "files": 6,
+   "bytes": 19333,
+   "skill_md_sha256": "e071a7ad7a72f103",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "source-driven-development",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 8435,
+   "skill_md_sha256": "98f743de378d0caa",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "spec-do",
+   "source": "archive",
+   "files": 2,
+   "bytes": 45171,
+   "skill_md_sha256": "67762b9698239919",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "spec-driven-development",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 8648,
+   "skill_md_sha256": "41bc1da7212c387d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sql-review",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9033,
+   "skill_md_sha256": "cf957794a987cbf2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "srdf",
+   "source": "hana-home",
+   "files": 8,
+   "bytes": 30488,
+   "skill_md_sha256": "0cc89c4e5ee07409",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "step-parts",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 18119,
+   "skill_md_sha256": "ce4b11c8f12ae554",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "subagent-driven-development",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 8848,
+   "skill_md_sha256": "9f6ac3c075e1ffb7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "superpowers",
+   "source": "hana-home",
+   "files": 74,
+   "bytes": 427572,
+   "skill_md_sha256": "16b2376df980d733",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "supply-chain-review",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 12202,
+   "skill_md_sha256": "4420daae60839eff",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "task-clarifier",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2285,
+   "skill_md_sha256": "5d672ef91f005fad",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "task-forest",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2197,
+   "skill_md_sha256": "4291921b3032d107",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tech-doc-writer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2386,
+   "skill_md_sha256": "5adbf66664cc40ed",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tech-spec-review",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 98223,
+   "skill_md_sha256": "03ca5158cb60ee23",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "technical-blog-writing",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3914,
+   "skill_md_sha256": "c3e55de131bd6722",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "template-replicator",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 16863,
+   "skill_md_sha256": "f85a912579954f5f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "test-driven-development",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4506,
+   "skill_md_sha256": "3278bdb8af86944f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "test-generator",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 9623,
+   "skill_md_sha256": "c97ac6f437680e4a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thesis-docx",
+   "source": "hana-home",
+   "files": 16,
+   "bytes": 67900,
+   "skill_md_sha256": "1d2663a28a801b16",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thesis-research-workflow",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4699,
+   "skill_md_sha256": "7f1aa4532a6c1f2b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-bounded-rationality",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2883,
+   "skill_md_sha256": "0b16a468f90aa0d7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-circle-of-competence",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3003,
+   "skill_md_sha256": "2632b679131d21f9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-cynefin",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2715,
+   "skill_md_sha256": "023ce6adf876e7d4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-effectuation",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3985,
+   "skill_md_sha256": "e649f13a2bd0100a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-first-principles",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3466,
+   "skill_md_sha256": "c02c0304fd216587",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-five-whys-plus",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3629,
+   "skill_md_sha256": "bf9a94b337ceca9d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-jobs-to-be-done",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3848,
+   "skill_md_sha256": "94285587465c0f90",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-kepner-tregoe",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3733,
+   "skill_md_sha256": "d092db655e890e1b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-lindy-effect",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2660,
+   "skill_md_sha256": "b76c77686237b565",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-map-territory",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3396,
+   "skill_md_sha256": "da79a740cda5ac24",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-margin-of-safety",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3469,
+   "skill_md_sha256": "3370ffa6d04074f3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-model-combination",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3664,
+   "skill_md_sha256": "884a12599020fa79",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-model-router",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6261,
+   "skill_md_sha256": "75246e112c85ff92",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-ooda",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3246,
+   "skill_md_sha256": "240166c124f5fd63",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-opportunity-cost",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3938,
+   "skill_md_sha256": "44ae6dc437c9f53c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-partner",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 76468,
+   "skill_md_sha256": "8e76f89c6ca3f865",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-pre-mortem",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3788,
+   "skill_md_sha256": "3414cacfa9f7fae7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-probabilistic",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4578,
+   "skill_md_sha256": "c4853f1680cb6224",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-red-team",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4234,
+   "skill_md_sha256": "84563b7e45b96e48",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-reversibility",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3248,
+   "skill_md_sha256": "ac23a0c69ebb91f5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-scientific-method",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4409,
+   "skill_md_sha256": "2480caef1018e10e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-second-order",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3054,
+   "skill_md_sha256": "8352a1313a5e99de",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-socratic",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3510,
+   "skill_md_sha256": "3a3c8feb5fcf128e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-steel-manning",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3478,
+   "skill_md_sha256": "a8b6a3775c03bb05",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-systems",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4521,
+   "skill_md_sha256": "3ac313441372f22f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-theory-of-constraints",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3530,
+   "skill_md_sha256": "a4509652698f9d08",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-thought-experiment",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3808,
+   "skill_md_sha256": "4c55fbfbc1ec6d8d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-toolkit",
+   "source": "hana-home",
+   "files": 13,
+   "bytes": 82862,
+   "skill_md_sha256": "6f1eabb4062b3a8a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-triz",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3904,
+   "skill_md_sha256": "6049fb5930e3546a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "thinking-via-negativa",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2996,
+   "skill_md_sha256": "8acb9dd7022698ba",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "to-tickets",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6151,
+   "skill_md_sha256": "980a03606414e2ab",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tool-design",
+   "source": "hana-home",
+   "files": 4,
+   "bytes": 57672,
+   "skill_md_sha256": "96134fe008b8b761",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tool-failure-analyzer",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 6947,
+   "skill_md_sha256": "7939c736bb1f3746",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "trailmark",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 2078,
+   "skill_md_sha256": "e87416b3204f2b50",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "translation",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 10759,
+   "skill_md_sha256": "6d8606991df33762",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "translator",
+   "source": "archive",
+   "files": 1,
+   "bytes": 1807,
+   "skill_md_sha256": "47891482b547863d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "triage",
+   "source": "hana-home",
+   "files": 3,
+   "bytes": 20677,
+   "skill_md_sha256": "7bdbabedc226625e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ui-styling",
+   "source": "archive",
+   "files": 43,
+   "bytes": 285444,
+   "skill_md_sha256": "12b07e5b883c72f0",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ui-ux-pro-max",
+   "source": "hana-home",
+   "files": 125,
+   "bytes": 5354687,
+   "skill_md_sha256": "cd76b9862a60bd6f",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "ui-ux-pro-max-v2.5.0-20261112",
+   "source": "archive",
+   "files": 56,
+   "bytes": 1786354,
+   "skill_md_sha256": "0d49490a1086ea32",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ultramath",
+   "source": "archive",
+   "files": 72,
+   "bytes": 461892,
+   "skill_md_sha256": "507178f68bd5c4f4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "unified-reverse",
+   "source": "hana-home",
+   "files": 7,
+   "bytes": 31069,
+   "skill_md_sha256": "6f2f161a19416a86",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "urdf",
+   "source": "hana-home",
+   "files": 9,
+   "bytes": 48047,
+   "skill_md_sha256": "6c6ea53d631db04b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "user-guide",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 26195,
+   "skill_md_sha256": "6b63e616c3a8766d",
+   "also_at": [
+    {
+     "source": "archive",
+     "same_hash": false
+    }
+   ],
+   "variants": [
+    "archive"
+   ]
+  },
+  {
+   "name": "using-git-worktrees",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6897,
+   "skill_md_sha256": "5b62912a7eba685b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "verification-before-completion",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 4154,
+   "skill_md_sha256": "8e8cd60b6f00c5ca",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "video-summarizer",
+   "source": "archive",
+   "files": 4,
+   "bytes": 22853,
+   "skill_md_sha256": "aa01a2490bef2c11",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "vision-assist",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 11295,
+   "skill_md_sha256": "9428ac17704050ac",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "voice-transfer",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5697,
+   "skill_md_sha256": "e8fa12548940da24",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "wait-what",
+   "source": "archive",
+   "files": 1,
+   "bytes": 443,
+   "skill_md_sha256": "04654429e7f0a74d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "wayfinder",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 12062,
+   "skill_md_sha256": "4568d93571cd9a62",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "web-design-guidelines",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 6904,
+   "skill_md_sha256": "7ceb164f922b1371",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "web3d-delivery",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 7586,
+   "skill_md_sha256": "2d751a85039226a3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "win-disk-cleaner",
+   "source": "hana-home",
+   "files": 6,
+   "bytes": 26151,
+   "skill_md_sha256": "8fbc6e34ea059f12",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "windows-diagnostics",
+   "source": "hana-home",
+   "files": 5,
+   "bytes": 52835,
+   "skill_md_sha256": "9a316905a6ead2fb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "windows-system-maintenance",
+   "source": "hana-home",
+   "files": 11,
+   "bytes": 51823,
+   "skill_md_sha256": "395c78c2840d2939",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "winui-app",
+   "source": "hana-home",
+   "files": 15,
+   "bytes": 56698,
+   "skill_md_sha256": "bbdcd4a600b93d4c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "work-convert",
+   "source": "archive",
+   "files": 4,
+   "bytes": 7732,
+   "skill_md_sha256": "2ad3430f66556988",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "work-export",
+   "source": "archive",
+   "files": 4,
+   "bytes": 8609,
+   "skill_md_sha256": "f843f1781cb85e88",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "work-log",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 3822,
+   "skill_md_sha256": "79e04be0bb39b208",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "work-sc-document-sop-builder",
+   "source": "archive",
+   "files": 8,
+   "bytes": 15243,
+   "skill_md_sha256": "2fa59cf658c1fa08",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "work-sc-docx-comment-reply",
+   "source": "archive",
+   "files": 9,
+   "bytes": 27710,
+   "skill_md_sha256": "704546bb3534d0aa",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "workbuddy-ppt",
+   "source": "archive",
+   "files": 2,
+   "bytes": 17849,
+   "skill_md_sha256": "dcf84c829707fecf",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "world-model",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 5645,
+   "skill_md_sha256": "0e9a586271891567",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "worst-idea",
+   "source": "archive",
+   "files": 2,
+   "bytes": 17837,
+   "skill_md_sha256": "0c40882f7aed9be1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "writing-for-agents-zh",
+   "source": "archive",
+   "files": 1,
+   "bytes": 12063,
+   "skill_md_sha256": "91fa3c98cecee70c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "writing-guard",
+   "source": "hana-home",
+   "files": 2,
+   "bytes": 12938,
+   "skill_md_sha256": "322efe6c901579b4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "writing-plans",
+   "source": "hana-home",
+   "files": 1,
+   "bytes": 10351,
+   "skill_md_sha256": "8ba4d3701f667ada",
+   "also_at": [],
+   "variants": []
+  }
+ ]
+}

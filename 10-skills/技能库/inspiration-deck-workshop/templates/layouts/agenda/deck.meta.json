@@ -1,0 +1,9 @@
+{
+  "id": "layout-agenda",
+  "name": "议程页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "agenda",
+  "hasSpeakerNotes": true
+}

@@ -1,0 +1,37 @@
+.tech-map {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.tech-node {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  padding: 20px;
+}
+
+.tech-line {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--grad);
+  box-shadow: 0 0 22px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.tech-map .premium-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.tech-map strong {
+  color: var(--accent);
+  font-size: 14px;
+}
+
+@media (max-width: 860px) {
+  .tech-map,
+  .premium-grid-12 {
+    grid-template-columns: 1fr;
+  }
+}

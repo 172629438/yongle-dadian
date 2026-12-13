@@ -1,0 +1,9 @@
+{
+  "id": "layout-cinematic-cover",
+  "name": "电影级封面",
+  "ratio": "16:9",
+  "theme": "neon-orbit",
+  "layout": "cinematic-cover",
+  "slides": 1,
+  "hasSpeakerNotes": false
+}

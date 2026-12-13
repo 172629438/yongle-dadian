@@ -25,7 +25,9 @@ import sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP = {".git", "__pycache__", "node_modules"}
+SKIP = {".git", "__pycache__", "node_modules", "技能库", "_variants"}
+# 与 tools/selfcheck.py 的 walk() 保持一致：技能库是外部收录内容，
+# 算进「本库有多少文件」会让这个数字失去意义（13045 篇 md 里 99% 不是本库写的）。
 
 
 def read(p):

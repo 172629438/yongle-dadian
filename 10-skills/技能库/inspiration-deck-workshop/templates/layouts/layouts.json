@@ -1,0 +1,177 @@
+[
+  {
+    "id": "cover",
+    "name": "封面页",
+    "group": "foundation",
+    "purpose": "建立主题、演讲语境和第一印象",
+    "recommendedFor": ["开场", "标题页", "主题介绍"]
+  },
+  {
+    "id": "agenda",
+    "name": "议程页",
+    "group": "foundation",
+    "purpose": "说明演示路径、章节安排和时间分配",
+    "recommendedFor": ["会议", "课程", "项目汇报"]
+  },
+  {
+    "id": "section",
+    "name": "章节页",
+    "group": "foundation",
+    "purpose": "在长演示中切换章节并重建注意力",
+    "recommendedFor": ["课程", "报告", "技术分享"]
+  },
+  {
+    "id": "bullets",
+    "name": "要点页",
+    "group": "content",
+    "purpose": "承载三到五个核心观点或行动重点",
+    "recommendedFor": ["观点总结", "策略说明", "方法列表"]
+  },
+  {
+    "id": "two-column",
+    "name": "双栏页",
+    "group": "content",
+    "purpose": "并排呈现概念、证据、图片或前后状态",
+    "recommendedFor": ["说明", "案例", "前后对照"]
+  },
+  {
+    "id": "three-cards",
+    "name": "三卡片",
+    "group": "content",
+    "purpose": "展示三个模块、能力、选项或阶段",
+    "recommendedFor": ["产品能力", "课程模块", "方案选项"]
+  },
+  {
+    "id": "big-number",
+    "name": "大数字",
+    "group": "data",
+    "purpose": "突出一个关键数字及其业务含义",
+    "recommendedFor": ["增长", "结果", "里程碑"]
+  },
+  {
+    "id": "kpi-grid",
+    "name": "指标矩阵",
+    "group": "data",
+    "purpose": "集中展示多项核心指标和状态变化",
+    "recommendedFor": ["周报", "经营分析", "项目复盘"]
+  },
+  {
+    "id": "table",
+    "name": "表格页",
+    "group": "data",
+    "purpose": "展示结构化明细、排期或对齐信息",
+    "recommendedFor": ["计划", "清单", "对照表"]
+  },
+  {
+    "id": "chart",
+    "name": "图表页",
+    "group": "data",
+    "purpose": "用轻量图形表达趋势、构成或比较",
+    "recommendedFor": ["数据分析", "趋势说明", "市场概览"]
+  },
+  {
+    "id": "timeline",
+    "name": "时间线",
+    "group": "structure",
+    "purpose": "展示阶段、里程碑和演进过程",
+    "recommendedFor": ["路线图", "项目计划", "历史回顾"]
+  },
+  {
+    "id": "process",
+    "name": "流程页",
+    "group": "structure",
+    "purpose": "展示从输入到输出的步骤和责任链路",
+    "recommendedFor": ["工作流", "方法论", "系统流程"]
+  },
+  {
+    "id": "architecture",
+    "name": "架构图",
+    "group": "structure",
+    "purpose": "展示系统模块、层级关系和信息流向",
+    "recommendedFor": ["技术方案", "Agent 工作流", "平台设计"]
+  },
+  {
+    "id": "comparison",
+    "name": "对比页",
+    "group": "decision",
+    "purpose": "比较两个或多个方案的差异、取舍和结论",
+    "recommendedFor": ["选型", "提案", "复盘"]
+  },
+  {
+    "id": "closing",
+    "name": "结束页",
+    "group": "foundation",
+    "purpose": "收束结论、行动项和后续沟通入口",
+    "recommendedFor": ["结尾", "行动号召", "答疑"]
+  },
+  {
+    "id": "cinematic-cover",
+    "name": "电影级封面",
+    "group": "premium",
+    "purpose": "用强标题、舞台背景和视觉锚点建立第一眼冲击",
+    "recommendedFor": ["开场", "发布会", "愿景演讲"]
+  },
+  {
+    "id": "split-hero",
+    "name": "分屏叙事",
+    "group": "premium",
+    "purpose": "把复杂想法拆成叙事和视觉两条线并排呈现",
+    "recommendedFor": ["方案说明", "产品故事", "课程导入"]
+  },
+  {
+    "id": "data-command",
+    "name": "数据指挥舱",
+    "group": "premium-data",
+    "purpose": "集中展示经营信号、趋势判断和行动建议",
+    "recommendedFor": ["经营复盘", "指标汇报", "市场诊断"]
+  },
+  {
+    "id": "metric-story",
+    "name": "指标故事",
+    "group": "premium-data",
+    "purpose": "把多个指标组织成变化、原因和结论",
+    "recommendedFor": ["数据解读", "增长分析", "阶段复盘"]
+  },
+  {
+    "id": "product-stage",
+    "name": "产品舞台",
+    "group": "premium-launch",
+    "purpose": "让产品能力、特性和发布主张成为画面中心",
+    "recommendedFor": ["产品发布", "功能介绍", "路线图"]
+  },
+  {
+    "id": "contrast-cards",
+    "name": "强对比卡片",
+    "group": "premium-decision",
+    "purpose": "清晰比较旧新状态、风险机会或多个方案",
+    "recommendedFor": ["方案取舍", "转型说明", "竞品对比"]
+  },
+  {
+    "id": "timeline-ribbon",
+    "name": "绶带时间线",
+    "group": "premium-structure",
+    "purpose": "用连续路径表达阶段、里程碑和下一步",
+    "recommendedFor": ["项目路线", "产品计划", "课程进度"]
+  },
+  {
+    "id": "quote-impact",
+    "name": "观点定调",
+    "group": "premium-editorial",
+    "purpose": "用一句强观点和证据建立章节情绪",
+    "recommendedFor": ["观点页", "章节开场", "品牌叙事"]
+  },
+  {
+    "id": "image-editorial",
+    "name": "杂志图文",
+    "group": "premium-editorial",
+    "purpose": "用大图感面板和错位文字组织知识内容",
+    "recommendedFor": ["案例故事", "课程内容", "创作者展示"]
+  },
+  {
+    "id": "closing-statement",
+    "name": "强收尾页",
+    "group": "premium",
+    "purpose": "用结论、证据和行动项完成最终收束",
+    "recommendedFor": ["结尾", "行动号召", "决策确认"]
+  }
+]

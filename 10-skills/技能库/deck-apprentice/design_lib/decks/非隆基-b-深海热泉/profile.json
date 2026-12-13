@@ -1,0 +1,5857 @@
+{
+  "version": 1,
+  "generated_at": "2026-09-15T14:01:35",
+  "material": {
+    "layer": "material/ooxml",
+    "meta": {
+      "source": "D:\\DS work\\自主设计_20260915\\B_深海热泉_非隆基.pptx",
+      "file_name": "B_深海热泉_非隆基.pptx",
+      "slide_count": 5,
+      "slide_size_emu": {
+        "cx": 12191695,
+        "cy": 6858000
+      },
+      "slide_size_in": {
+        "w": 13.333,
+        "h": 7.5
+      },
+      "slide_size_pt": {
+        "w": 959.98,
+        "h": 540.0
+      },
+      "aspect": 1.7777
+    },
+    "theme": {
+      "color_scheme": {
+        "dk1": "#000000",
+        "lt1": "#FFFFFF",
+        "dk2": "#1F497D",
+        "lt2": "#EEECE1",
+        "accent1": "#4F81BD",
+        "accent2": "#C0504D",
+        "accent3": "#9BBB59",
+        "accent4": "#8064A2",
+        "accent5": "#4BACC6",
+        "accent6": "#F79646",
+        "hlink": "#0000FF",
+        "folHlink": "#800080"
+      },
+      "font_scheme": {
+        "major": {
+          "latin": "Calibri"
+        },
+        "minor": {
+          "latin": "Calibri"
+        }
+      }
+    },
+    "masters": [
+      {
+        "index": 0,
+        "name": "",
+        "layouts": [
+          {
+            "index": null,
+            "name": "Title Slide",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "CENTER_TITLE (3)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.75,
+                  "y": 2.3299,
+                  "w": 8.5,
+                  "h": 1.6076
+                }
+              },
+              {
+                "idx": 1,
+                "type": "SUBTITLE (4)",
+                "name": "Subtitle 2",
+                "pos_in": {
+                  "x": 1.5,
+                  "y": 4.25,
+                  "w": 7.0,
+                  "h": 1.9167
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 4",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 5",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Title and Content",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.3003,
+                  "w": 9.0,
+                  "h": 1.25
+                }
+              },
+              {
+                "idx": 1,
+                "type": "OBJECT (7)",
+                "name": "Content Placeholder 2",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 1.75,
+                  "w": 9.0,
+                  "h": 4.9497
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 4",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 5",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Section Header",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.7899,
+                  "y": 4.8194,
+                  "w": 8.5,
+                  "h": 1.4896
+                }
+              },
+              {
+                "idx": 1,
+                "type": "BODY (2)",
+                "name": "Text Placeholder 2",
+                "pos_in": {
+                  "x": 0.7899,
+                  "y": 3.1788,
+                  "w": 8.5,
+                  "h": 1.6406
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 4",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 5",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Two Content",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.3003,
+                  "w": 9.0,
+                  "h": 1.25
+                }
+              },
+              {
+                "idx": 1,
+                "type": "OBJECT (7)",
+                "name": "Content Placeholder 2",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 1.75,
+                  "w": 4.4167,
+                  "h": 4.9497
+                }
+              },
+              {
+                "idx": 2,
+                "type": "OBJECT (7)",
+                "name": "Content Placeholder 3",
+                "pos_in": {
+                  "x": 5.0833,
+                  "y": 1.75,
+                  "w": 4.4167,
+                  "h": 4.9497
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 4",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 5",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 6",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Comparison",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.3003,
+                  "w": 9.0,
+                  "h": 1.25
+                }
+              },
+              {
+                "idx": 1,
+                "type": "BODY (2)",
+                "name": "Text Placeholder 2",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 1.6788,
+                  "w": 4.4184,
+                  "h": 0.6997
+                }
+              },
+              {
+                "idx": 2,
+                "type": "OBJECT (7)",
+                "name": "Content Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 2.3785,
+                  "w": 4.4184,
+                  "h": 4.3212
+                }
+              },
+              {
+                "idx": 3,
+                "type": "BODY (2)",
+                "name": "Text Placeholder 4",
+                "pos_in": {
+                  "x": 5.0799,
+                  "y": 1.6788,
+                  "w": 4.4201,
+                  "h": 0.6997
+                }
+              },
+              {
+                "idx": 4,
+                "type": "OBJECT (7)",
+                "name": "Content Placeholder 5",
+                "pos_in": {
+                  "x": 5.0799,
+                  "y": 2.3785,
+                  "w": 4.4201,
+                  "h": 4.3212
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 6",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 7",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 8",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Title Only",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.3003,
+                  "w": 9.0,
+                  "h": 1.25
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 2",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 3",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 4",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Blank",
+            "placeholders": [
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 2",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 3",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Content with Caption",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.2986,
+                  "w": 3.2899,
+                  "h": 1.2708
+                }
+              },
+              {
+                "idx": 1,
+                "type": "OBJECT (7)",
+                "name": "Content Placeholder 2",
+                "pos_in": {
+                  "x": 3.9097,
+                  "y": 0.2986,
+                  "w": 5.5903,
+                  "h": 6.401
+                }
+              },
+              {
+                "idx": 2,
+                "type": "BODY (2)",
+                "name": "Text Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 1.5694,
+                  "w": 3.2899,
+                  "h": 5.1302
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 4",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 5",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 6",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Picture with Caption",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 1.9601,
+                  "y": 5.25,
+                  "w": 6.0,
+                  "h": 0.6198
+                }
+              },
+              {
+                "idx": 1,
+                "type": "PICTURE (18)",
+                "name": "Picture Placeholder 2",
+                "pos_in": {
+                  "x": 1.9601,
+                  "y": 0.6701,
+                  "w": 6.0,
+                  "h": 4.5
+                }
+              },
+              {
+                "idx": 2,
+                "type": "BODY (2)",
+                "name": "Text Placeholder 3",
+                "pos_in": {
+                  "x": 1.9601,
+                  "y": 5.8698,
+                  "w": 6.0,
+                  "h": 0.8802
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 4",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 5",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 6",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Title and Vertical Text",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Title 1",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.3003,
+                  "w": 9.0,
+                  "h": 1.25
+                }
+              },
+              {
+                "idx": 1,
+                "type": "BODY (2)",
+                "name": "Vertical Text Placeholder 2",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 1.75,
+                  "w": 9.0,
+                  "h": 4.9497
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 4",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 5",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          },
+          {
+            "index": null,
+            "name": "Vertical Title and Text",
+            "placeholders": [
+              {
+                "idx": 0,
+                "type": "TITLE (1)",
+                "name": "Vertical Title 1",
+                "pos_in": {
+                  "x": 7.25,
+                  "y": 0.3003,
+                  "w": 2.25,
+                  "h": 6.3993
+                }
+              },
+              {
+                "idx": 1,
+                "type": "BODY (2)",
+                "name": "Vertical Text Placeholder 2",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 0.3003,
+                  "w": 6.5833,
+                  "h": 6.3993
+                }
+              },
+              {
+                "idx": 10,
+                "type": "DATE (16)",
+                "name": "Date Placeholder 3",
+                "pos_in": {
+                  "x": 0.5,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 11,
+                "type": "FOOTER (15)",
+                "name": "Footer Placeholder 4",
+                "pos_in": {
+                  "x": 3.4167,
+                  "y": 6.9514,
+                  "w": 3.1667,
+                  "h": 0.3993
+                }
+              },
+              {
+                "idx": 12,
+                "type": "SLIDE_NUMBER (13)",
+                "name": "Slide Number Placeholder 5",
+                "pos_in": {
+                  "x": 7.1667,
+                  "y": 6.9514,
+                  "w": 2.3333,
+                  "h": 0.3993
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "slides": [
+      {
+        "index": 1,
+        "layout": "Blank",
+        "background": null,
+        "shape_count": 7,
+        "shapes": [
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 1",
+            "pos_in": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 13.333,
+              "h": 7.5
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 959.98,
+              "h": 540.0
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#04050A"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 2",
+            "pos_in": {
+              "x": -1.2,
+              "y": 2.1,
+              "w": 15.733,
+              "h": 7.1
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 151.2,
+              "w": 1132.78,
+              "h": 511.2
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#1E6B72"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#1E6B72"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#1E6B72"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#1E6B72"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 3",
+            "pos_in": {
+              "x": -1.2,
+              "y": 3.2,
+              "w": 15.733,
+              "h": 6.0
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 230.4,
+              "w": 1132.78,
+              "h": 432.0
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FF6B35"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 4",
+            "pos_in": {
+              "x": -1.2,
+              "y": 5.05,
+              "w": 15.733,
+              "h": 4.15
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 363.6,
+              "w": 1132.78,
+              "h": 298.8
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FFC95C"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 5",
+            "pos_in": {
+              "x": 1.05,
+              "y": 1.3,
+              "w": 11.0,
+              "h": 1.15
+            },
+            "pos_pt": {
+              "x": 75.6,
+              "y": 93.6,
+              "w": 792.0,
+              "h": 82.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "深海热泉",
+                    "size_pt": 62.0,
+                    "bold": true,
+                    "spacing_pt": 16.0,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "深海热泉"
+              }
+            ],
+            "text": "深海热泉"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 6",
+            "pos_in": {
+              "x": 1.12,
+              "y": 2.62,
+              "w": 9.4,
+              "h": 0.4
+            },
+            "pos_pt": {
+              "x": 80.64,
+              "y": 188.64,
+              "w": 676.8,
+              "h": 28.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "一个不需要太阳的生态系统",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "spacing_pt": 2.6,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "一个不需要太阳的生态系统"
+              }
+            ],
+            "text": "一个不需要太阳的生态系统"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 7",
+            "pos_in": {
+              "x": 1.12,
+              "y": 3.28,
+              "w": 1.35,
+              "h": 0.014
+            },
+            "pos_pt": {
+              "x": 80.64,
+              "y": 236.16,
+              "w": 97.2,
+              "h": 1.01
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#C2410C"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "layout": "Blank",
+        "background": null,
+        "shape_count": 18,
+        "shapes": [
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 1",
+            "pos_in": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 13.333,
+              "h": 7.5
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 959.98,
+              "h": 540.0
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#04050A"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 2",
+            "pos_in": {
+              "x": -1.2,
+              "y": 4.3,
+              "w": 15.733,
+              "h": 4.9
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 309.6,
+              "w": 1132.78,
+              "h": 352.8
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FF6B35"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 3",
+            "pos_in": {
+              "x": -1.2,
+              "y": 5.6,
+              "w": 15.733,
+              "h": 3.6
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 403.2,
+              "w": 1132.78,
+              "h": 259.2
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FFC95C"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 4",
+            "pos_in": {
+              "x": 0.95,
+              "y": 0.86,
+              "w": 11.4,
+              "h": 0.72
+            },
+            "pos_pt": {
+              "x": 68.4,
+              "y": 61.92,
+              "w": 820.8,
+              "h": 51.84
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "这里没有光",
+                    "size_pt": 34.0,
+                    "bold": true,
+                    "spacing_pt": 8.0,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "这里没有光"
+              }
+            ],
+            "text": "这里没有光"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 5",
+            "pos_in": {
+              "x": 1.35,
+              "y": 1.62,
+              "w": 0.26,
+              "h": 5.3
+            },
+            "pos_pt": {
+              "x": 97.2,
+              "y": 116.64,
+              "w": 18.72,
+              "h": 381.6
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#8FB6CE"
+                },
+                {
+                  "pos_pct": 32.0,
+                  "color": "#3C5A6C"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#101A22"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 6",
+            "pos_in": {
+              "x": 1.68,
+              "y": 1.62,
+              "w": 0.32,
+              "h": 0.009
+            },
+            "pos_pt": {
+              "x": 120.96,
+              "y": 116.64,
+              "w": 23.04,
+              "h": 0.65
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#4A6070"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 7",
+            "pos_in": {
+              "x": 2.06,
+              "y": 1.485,
+              "w": 4.3,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 148.32,
+              "y": 106.92,
+              "w": 309.6,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "海面  0 m",
+                    "size_pt": 11.0,
+                    "bold": false,
+                    "spacing_pt": 1.0,
+                    "color": "#6D8494",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "海面  0 m"
+              }
+            ],
+            "text": "海面  0 m"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 8",
+            "pos_in": {
+              "x": 1.68,
+              "y": 3.21,
+              "w": 0.32,
+              "h": 0.009
+            },
+            "pos_pt": {
+              "x": 120.96,
+              "y": 231.12,
+              "w": 23.04,
+              "h": 0.65
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#9CC3DA"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 9",
+            "pos_in": {
+              "x": 2.06,
+              "y": 3.075,
+              "w": 4.3,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 148.32,
+              "y": 221.4,
+              "w": 309.6,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "200 m  最后一缕阳光到此为止",
+                    "size_pt": 11.0,
+                    "bold": false,
+                    "spacing_pt": 1.0,
+                    "color": "#FFC95C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "200 m  最后一缕阳光到此为止"
+              }
+            ],
+            "text": "200 m  最后一缕阳光到此为止"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 10",
+            "pos_in": {
+              "x": 1.68,
+              "y": 6.92,
+              "w": 0.32,
+              "h": 0.009
+            },
+            "pos_pt": {
+              "x": 120.96,
+              "y": 498.24,
+              "w": 23.04,
+              "h": 0.65
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#4A6070"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 11",
+            "pos_in": {
+              "x": 2.06,
+              "y": 6.785,
+              "w": 4.3,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 148.32,
+              "y": 488.52,
+              "w": 309.6,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "2,400 m  热泉",
+                    "size_pt": 11.0,
+                    "bold": false,
+                    "spacing_pt": 1.0,
+                    "color": "#6D8494",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "2,400 m  热泉"
+              }
+            ],
+            "text": "2,400 m  热泉"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 12",
+            "pos_in": {
+              "x": 6.9,
+              "y": 3.36,
+              "w": 5.4,
+              "h": 1.3
+            },
+            "pos_pt": {
+              "x": 496.8,
+              "y": 241.92,
+              "w": 388.8,
+              "h": 93.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "2,400",
+                    "size_pt": 78.0,
+                    "bold": false,
+                    "color": "#FFC95C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "2,400"
+              }
+            ],
+            "text": "2,400"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 13",
+            "pos_in": {
+              "x": 6.96,
+              "y": 4.78,
+              "w": 5.4,
+              "h": 0.34
+            },
+            "pos_pt": {
+              "x": 501.12,
+              "y": 344.16,
+              "w": 388.8,
+              "h": 24.48
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "米  ·  平均深度",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "米  ·  平均深度"
+              }
+            ],
+            "text": "米  ·  平均深度"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 14",
+            "pos_in": {
+              "x": 6.58,
+              "y": 3.1,
+              "w": 0.009,
+              "h": 2.3
+            },
+            "pos_pt": {
+              "x": 473.76,
+              "y": 223.2,
+              "w": 0.65,
+              "h": 165.6
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#262F37"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 15",
+            "pos_in": {
+              "x": 6.9,
+              "y": 5.42,
+              "w": 2.5,
+              "h": 0.62
+            },
+            "pos_pt": {
+              "x": 496.8,
+              "y": 390.24,
+              "w": 180.0,
+              "h": 44.64
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "380",
+                    "size_pt": 32.0,
+                    "bold": false,
+                    "color": "#FF6B35",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "380"
+              }
+            ],
+            "text": "380"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 16",
+            "pos_in": {
+              "x": 6.94,
+              "y": 6.06,
+              "w": 2.5,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 499.68,
+              "y": 436.32,
+              "w": 180.0,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "°C 喷口温度",
+                    "size_pt": 11.0,
+                    "bold": false,
+                    "color": "#3E474F",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "°C 喷口温度"
+              }
+            ],
+            "text": "°C 喷口温度"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 17",
+            "pos_in": {
+              "x": 9.55,
+              "y": 5.42,
+              "w": 2.5,
+              "h": 0.62
+            },
+            "pos_pt": {
+              "x": 687.6,
+              "y": 390.24,
+              "w": 180.0,
+              "h": 44.64
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "250",
+                    "size_pt": 32.0,
+                    "bold": false,
+                    "color": "#FF6B35",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "250"
+              }
+            ],
+            "text": "250"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 18",
+            "pos_in": {
+              "x": 9.59,
+              "y": 6.06,
+              "w": 2.5,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 690.48,
+              "y": 436.32,
+              "w": 180.0,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "atm 静水压力",
+                    "size_pt": 11.0,
+                    "bold": false,
+                    "color": "#3E474F",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "atm 静水压力"
+              }
+            ],
+            "text": "atm 静水压力"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "layout": "Blank",
+        "background": null,
+        "shape_count": 18,
+        "shapes": [
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 1",
+            "pos_in": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 13.333,
+              "h": 7.5
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 959.98,
+              "h": 540.0
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#02030A"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 2",
+            "pos_in": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 6.55,
+              "h": 7.5
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 471.6,
+              "h": 540.0
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#E4F0F6"
+                },
+                {
+                  "pos_pct": 40.0,
+                  "color": "#CBDFE9"
+                },
+                {
+                  "pos_pct": 76.0,
+                  "color": "#AECBDA"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#93B6C9"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 3",
+            "pos_in": {
+              "x": 6.55,
+              "y": 4.4,
+              "w": 7.983,
+              "h": 4.8
+            },
+            "pos_pt": {
+              "x": 471.6,
+              "y": 316.8,
+              "w": 574.78,
+              "h": 345.6
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FF6B35"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 4",
+            "pos_in": {
+              "x": 6.55,
+              "y": 5.7,
+              "w": 7.983,
+              "h": 3.5
+            },
+            "pos_pt": {
+              "x": 471.6,
+              "y": 410.4,
+              "w": 574.78,
+              "h": 252.0
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FFC95C"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 5",
+            "pos_in": {
+              "x": 0.95,
+              "y": 0.86,
+              "w": 5.2,
+              "h": 0.72
+            },
+            "pos_pt": {
+              "x": 68.4,
+              "y": 61.92,
+              "w": 374.4,
+              "h": 51.84
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "生命换了一种活法",
+                    "size_pt": 30.0,
+                    "bold": true,
+                    "spacing_pt": 6.0,
+                    "color": "#061018",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "生命换了一种活法"
+              }
+            ],
+            "text": "生命换了一种活法"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 6",
+            "pos_in": {
+              "x": 0.95,
+              "y": 1.72,
+              "w": 5.2,
+              "h": 0.6
+            },
+            "pos_pt": {
+              "x": 68.4,
+              "y": 123.84,
+              "w": 374.4,
+              "h": 43.2
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "光合作用不是唯一的能量入口",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "spacing_pt": 1.2,
+                    "color": "#233846",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "光合作用不是唯一的能量入口"
+              }
+            ],
+            "text": "光合作用不是唯一的能量入口"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 7",
+            "pos_in": {
+              "x": 1.05,
+              "y": 3.06,
+              "w": 4.6,
+              "h": 0.4
+            },
+            "pos_pt": {
+              "x": 75.6,
+              "y": 220.32,
+              "w": 331.2,
+              "h": 28.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "有光的世界",
+                    "size_pt": 20.0,
+                    "bold": true,
+                    "spacing_pt": 3.0,
+                    "color": "#061018",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "有光的世界"
+              }
+            ],
+            "text": "有光的世界"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 8",
+            "pos_in": {
+              "x": 1.05,
+              "y": 3.6,
+              "w": 4.6,
+              "h": 0.32
+            },
+            "pos_pt": {
+              "x": 75.6,
+              "y": 259.2,
+              "w": 331.2,
+              "h": 23.04
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "光合作用",
+                    "size_pt": 12.0,
+                    "bold": false,
+                    "spacing_pt": 1.8,
+                    "color": "#2E4A59",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "光合作用"
+              }
+            ],
+            "text": "光合作用"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 9",
+            "pos_in": {
+              "x": 1.05,
+              "y": 4.16,
+              "w": 4.6,
+              "h": 0.52
+            },
+            "pos_pt": {
+              "x": 75.6,
+              "y": 299.52,
+              "w": 331.2,
+              "h": 37.44
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "CO₂ + H₂O + 光子",
+                    "size_pt": 19.0,
+                    "bold": true,
+                    "color": "#061018",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "CO₂ + H₂O + 光子"
+              }
+            ],
+            "text": "CO₂ + H₂O + 光子"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 10",
+            "pos_in": {
+              "x": 1.05,
+              "y": 4.78,
+              "w": 4.6,
+              "h": 0.52
+            },
+            "pos_pt": {
+              "x": 75.6,
+              "y": 344.16,
+              "w": 331.2,
+              "h": 37.44
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "↓↓",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "color": "#46697C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "↓↓"
+              }
+            ],
+            "text": "↓↓"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 11",
+            "pos_in": {
+              "x": 1.05,
+              "y": 5.4,
+              "w": 4.6,
+              "h": 0.52
+            },
+            "pos_pt": {
+              "x": 75.6,
+              "y": 388.8,
+              "w": 331.2,
+              "h": 37.44
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "有机物 + O₂",
+                    "size_pt": 19.0,
+                    "bold": true,
+                    "color": "#061018",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "有机物 + O₂"
+              }
+            ],
+            "text": "有机物 + O₂"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 12",
+            "pos_in": {
+              "x": 6.55,
+              "y": 2.9,
+              "w": 0.009,
+              "h": 3.6
+            },
+            "pos_pt": {
+              "x": 471.6,
+              "y": 208.8,
+              "w": 0.65,
+              "h": 259.2
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#2E4049"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 13",
+            "pos_in": {
+              "x": 7.85,
+              "y": 3.06,
+              "w": 4.6,
+              "h": 0.4
+            },
+            "pos_pt": {
+              "x": 565.2,
+              "y": 220.32,
+              "w": 331.2,
+              "h": 28.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "无光的世界",
+                    "size_pt": 20.0,
+                    "bold": true,
+                    "spacing_pt": 3.0,
+                    "color": "#FFC95C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "无光的世界"
+              }
+            ],
+            "text": "无光的世界"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 14",
+            "pos_in": {
+              "x": 7.85,
+              "y": 3.6,
+              "w": 4.6,
+              "h": 0.32
+            },
+            "pos_pt": {
+              "x": 565.2,
+              "y": 259.2,
+              "w": 331.2,
+              "h": 23.04
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "化能合成",
+                    "size_pt": 12.0,
+                    "bold": false,
+                    "spacing_pt": 1.8,
+                    "color": "#3E474F",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "化能合成"
+              }
+            ],
+            "text": "化能合成"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 15",
+            "pos_in": {
+              "x": 7.85,
+              "y": 4.16,
+              "w": 4.6,
+              "h": 0.52
+            },
+            "pos_pt": {
+              "x": 565.2,
+              "y": 299.52,
+              "w": 331.2,
+              "h": 37.44
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "H₂S + O₂",
+                    "size_pt": 19.0,
+                    "bold": true,
+                    "color": "#FFC95C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "H₂S + O₂"
+              }
+            ],
+            "text": "H₂S + O₂"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 16",
+            "pos_in": {
+              "x": 7.85,
+              "y": 4.78,
+              "w": 4.6,
+              "h": 0.52
+            },
+            "pos_pt": {
+              "x": 565.2,
+              "y": 344.16,
+              "w": 331.2,
+              "h": 37.44
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "↓↓",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "color": "#5A4630",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "↓↓"
+              }
+            ],
+            "text": "↓↓"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 17",
+            "pos_in": {
+              "x": 7.85,
+              "y": 5.4,
+              "w": 4.6,
+              "h": 0.52
+            },
+            "pos_pt": {
+              "x": 565.2,
+              "y": 388.8,
+              "w": 331.2,
+              "h": 37.44
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "能量 → 有机物",
+                    "size_pt": 19.0,
+                    "bold": true,
+                    "color": "#FFC95C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "能量 → 有机物"
+              }
+            ],
+            "text": "能量 → 有机物"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 18",
+            "pos_in": {
+              "x": 7.85,
+              "y": 6.34,
+              "w": 4.6,
+              "h": 0.4
+            },
+            "pos_pt": {
+              "x": 565.2,
+              "y": 456.48,
+              "w": 331.2,
+              "h": 28.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "能量来源，从 ",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  },
+                  {
+                    "text": "光子",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  },
+                  {
+                    "text": " 换成 ",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  },
+                  {
+                    "text": "化学键",
+                    "size_pt": 15.0,
+                    "bold": false,
+                    "color": "#FF6B35",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "能量来源，从 光子 换成 化学键"
+              }
+            ],
+            "text": "能量来源，从 光子 换成 化学键"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "layout": "Blank",
+        "background": null,
+        "shape_count": 25,
+        "shapes": [
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 1",
+            "pos_in": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 13.333,
+              "h": 7.5
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 959.98,
+              "h": 540.0
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#04050A"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 2",
+            "pos_in": {
+              "x": -1.2,
+              "y": 4.6,
+              "w": 15.733,
+              "h": 4.6
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 331.2,
+              "w": 1132.78,
+              "h": 331.2
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FF6B35"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 3",
+            "pos_in": {
+              "x": -1.2,
+              "y": 5.85,
+              "w": 15.733,
+              "h": 3.35
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 421.2,
+              "w": 1132.78,
+              "h": 241.2
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FFC95C"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 4",
+            "pos_in": {
+              "x": 0.95,
+              "y": 0.86,
+              "w": 11.4,
+              "h": 0.72
+            },
+            "pos_pt": {
+              "x": 68.4,
+              "y": 61.92,
+              "w": 820.8,
+              "h": 51.84
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "一个能自持四十年的系统",
+                    "size_pt": 34.0,
+                    "bold": true,
+                    "spacing_pt": 8.0,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "一个能自持四十年的系统"
+              }
+            ],
+            "text": "一个能自持四十年的系统"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 5",
+            "pos_in": {
+              "x": 1.0,
+              "y": 1.72,
+              "w": 11.0,
+              "h": 0.4
+            },
+            "pos_pt": {
+              "x": 72.0,
+              "y": 123.84,
+              "w": 792.0,
+              "h": 28.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "没有外部补给，它自己转了一圈",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "spacing_pt": 1.2,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "没有外部补给，它自己转了一圈"
+              }
+            ],
+            "text": "没有外部补给，它自己转了一圈"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Oval 6",
+            "pos_in": {
+              "x": 3.1,
+              "y": 2.9,
+              "w": 3.04,
+              "h": 3.04
+            },
+            "pos_pt": {
+              "x": 223.2,
+              "y": 208.8,
+              "w": 218.88,
+              "h": 218.88
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "line": {
+              "width_pt": 1.25,
+              "color": "#A9743C",
+              "dash": null
+            },
+            "geom": {
+              "prst": "ellipse",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Oval 7",
+            "pos_in": {
+              "x": 4.55,
+              "y": 2.83,
+              "w": 0.14,
+              "h": 0.14
+            },
+            "pos_pt": {
+              "x": 327.6,
+              "y": 203.76,
+              "w": 10.08,
+              "h": 10.08
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#FF6B35"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "ellipse",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 8",
+            "pos_in": {
+              "x": 3.57,
+              "y": 2.48,
+              "w": 2.1,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 257.04,
+              "y": 178.56,
+              "w": 151.2,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "硫化物",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "spacing_pt": 1.2,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "ctr",
+                "text": "硫化物"
+              }
+            ],
+            "text": "硫化物"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Oval 9",
+            "pos_in": {
+              "x": 6.07,
+              "y": 4.35,
+              "w": 0.14,
+              "h": 0.14
+            },
+            "pos_pt": {
+              "x": 437.04,
+              "y": 313.2,
+              "w": 10.08,
+              "h": 10.08
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#FF6B35"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "ellipse",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 10",
+            "pos_in": {
+              "x": 6.37,
+              "y": 4.27,
+              "w": 1.9,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 458.64,
+              "y": 307.44,
+              "w": 136.8,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "化能细菌",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "spacing_pt": 1.2,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "化能细菌"
+              }
+            ],
+            "text": "化能细菌"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Oval 11",
+            "pos_in": {
+              "x": 4.55,
+              "y": 5.87,
+              "w": 0.14,
+              "h": 0.14
+            },
+            "pos_pt": {
+              "x": 327.6,
+              "y": 422.64,
+              "w": 10.08,
+              "h": 10.08
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#FF6B35"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "ellipse",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 12",
+            "pos_in": {
+              "x": 3.57,
+              "y": 6.1,
+              "w": 2.1,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 257.04,
+              "y": 439.2,
+              "w": 151.2,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "管虫 · 盲虾",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "spacing_pt": 1.2,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "ctr",
+                "text": "管虫 · 盲虾"
+              }
+            ],
+            "text": "管虫 · 盲虾"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Oval 13",
+            "pos_in": {
+              "x": 3.03,
+              "y": 4.35,
+              "w": 0.14,
+              "h": 0.14
+            },
+            "pos_pt": {
+              "x": 218.16,
+              "y": 313.2,
+              "w": 10.08,
+              "h": 10.08
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#FF6B35"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "ellipse",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 14",
+            "pos_in": {
+              "x": 1.02,
+              "y": 4.27,
+              "w": 1.9,
+              "h": 0.3
+            },
+            "pos_pt": {
+              "x": 73.44,
+              "y": 307.44,
+              "w": 136.8,
+              "h": 21.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "遗体分解",
+                    "size_pt": 13.0,
+                    "bold": false,
+                    "spacing_pt": 1.2,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "r",
+                "text": "遗体分解"
+              }
+            ],
+            "text": "遗体分解"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 15",
+            "pos_in": {
+              "x": 3.62,
+              "y": 4.22,
+              "w": 2.0,
+              "h": 0.4
+            },
+            "pos_pt": {
+              "x": 260.64,
+              "y": 303.84,
+              "w": 144.0,
+              "h": 28.8
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "闭环",
+                    "size_pt": 16.0,
+                    "bold": true,
+                    "spacing_pt": 4.0,
+                    "color": "#FFC95C",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "ctr",
+                "text": "闭环"
+              }
+            ],
+            "text": "闭环"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 16",
+            "pos_in": {
+              "x": 7.95,
+              "y": 2.9,
+              "w": 0.009,
+              "h": 3.3
+            },
+            "pos_pt": {
+              "x": 572.4,
+              "y": 208.8,
+              "w": 0.65,
+              "h": 237.6
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#2C363F"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 17",
+            "pos_in": {
+              "x": 8.38,
+              "y": 3.08,
+              "w": 0.05,
+              "h": 0.24
+            },
+            "pos_pt": {
+              "x": 603.36,
+              "y": 221.76,
+              "w": 3.6,
+              "h": 17.28
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#C2410C"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 18",
+            "pos_in": {
+              "x": 8.72,
+              "y": 3.02,
+              "w": 4.0,
+              "h": 0.34
+            },
+            "pos_pt": {
+              "x": 627.84,
+              "y": 217.44,
+              "w": 288.0,
+              "h": 24.48
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "能量不进来，物质也不出去",
+                    "size_pt": 15.0,
+                    "bold": true,
+                    "spacing_pt": 0.8,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "能量不进来，物质也不出去"
+              }
+            ],
+            "text": "能量不进来，物质也不出去"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 19",
+            "pos_in": {
+              "x": 8.72,
+              "y": 3.42,
+              "w": 4.0,
+              "h": 0.55
+            },
+            "pos_pt": {
+              "x": 627.84,
+              "y": 246.24,
+              "w": 288.0,
+              "h": 39.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "硫循环在系统内部闭合，唯一的外部输入是地热",
+                    "size_pt": 11.5,
+                    "bold": false,
+                    "spacing_pt": 0.6,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "line_spacing": 1.45,
+                "text": "硫循环在系统内部闭合，唯一的外部输入是地热"
+              }
+            ],
+            "text": "硫循环在系统内部闭合，唯一的外部输入是地热"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 20",
+            "pos_in": {
+              "x": 8.38,
+              "y": 4.2,
+              "w": 0.05,
+              "h": 0.24
+            },
+            "pos_pt": {
+              "x": 603.36,
+              "y": 302.4,
+              "w": 3.6,
+              "h": 17.28
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#C2410C"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 21",
+            "pos_in": {
+              "x": 8.72,
+              "y": 4.14,
+              "w": 4.0,
+              "h": 0.34
+            },
+            "pos_pt": {
+              "x": 627.84,
+              "y": 298.08,
+              "w": 288.0,
+              "h": 24.48
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "规模由喷口决定",
+                    "size_pt": 15.0,
+                    "bold": true,
+                    "spacing_pt": 0.8,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "规模由喷口决定"
+              }
+            ],
+            "text": "规模由喷口决定"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 22",
+            "pos_in": {
+              "x": 8.72,
+              "y": 4.54,
+              "w": 4.0,
+              "h": 0.55
+            },
+            "pos_pt": {
+              "x": 627.84,
+              "y": 326.88,
+              "w": 288.0,
+              "h": 39.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "一个喷口支撑的群落，半径通常不超过几十米",
+                    "size_pt": 11.5,
+                    "bold": false,
+                    "spacing_pt": 0.6,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "line_spacing": 1.45,
+                "text": "一个喷口支撑的群落，半径通常不超过几十米"
+              }
+            ],
+            "text": "一个喷口支撑的群落，半径通常不超过几十米"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 23",
+            "pos_in": {
+              "x": 8.38,
+              "y": 5.32,
+              "w": 0.05,
+              "h": 0.24
+            },
+            "pos_pt": {
+              "x": 603.36,
+              "y": 383.04,
+              "w": 3.6,
+              "h": 17.28
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#C2410C"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 24",
+            "pos_in": {
+              "x": 8.72,
+              "y": 5.26,
+              "w": 4.0,
+              "h": 0.34
+            },
+            "pos_pt": {
+              "x": 627.84,
+              "y": 378.72,
+              "w": 288.0,
+              "h": 24.48
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "喷口熄灭 = 系统必须迁徙",
+                    "size_pt": 15.0,
+                    "bold": true,
+                    "spacing_pt": 0.8,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "text": "喷口熄灭 = 系统必须迁徙"
+              }
+            ],
+            "text": "喷口熄灭 = 系统必须迁徙"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 25",
+            "pos_in": {
+              "x": 8.72,
+              "y": 5.66,
+              "w": 4.0,
+              "h": 0.55
+            },
+            "pos_pt": {
+              "x": 627.84,
+              "y": 407.52,
+              "w": 288.0,
+              "h": 39.6
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "寿命数十年，然后整片生态在黑暗里寻找下一个出口",
+                    "size_pt": 11.5,
+                    "bold": false,
+                    "spacing_pt": 0.6,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "l",
+                "line_spacing": 1.45,
+                "text": "寿命数十年，然后整片生态在黑暗里寻找下一个出口"
+              }
+            ],
+            "text": "寿命数十年，然后整片生态在黑暗里寻找下一个出口"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "layout": "Blank",
+        "background": null,
+        "shape_count": 7,
+        "shapes": [
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 1",
+            "pos_in": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 13.333,
+              "h": 7.5
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 959.98,
+              "h": 540.0
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#04050A"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 2",
+            "pos_in": {
+              "x": -1.2,
+              "y": 3.6,
+              "w": 15.733,
+              "h": 5.6
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 259.2,
+              "w": 1132.78,
+              "h": 403.2
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#1E6B72"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#1E6B72"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#1E6B72"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#1E6B72"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 3",
+            "pos_in": {
+              "x": -1.2,
+              "y": 4.8,
+              "w": 15.733,
+              "h": 4.4
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 345.6,
+              "w": 1132.78,
+              "h": 316.8
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FF6B35"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FF6B35"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 4",
+            "pos_in": {
+              "x": -1.2,
+              "y": 6.0,
+              "w": 15.733,
+              "h": 3.2
+            },
+            "pos_pt": {
+              "x": -86.4,
+              "y": 432.0,
+              "w": 1132.78,
+              "h": 230.4
+            },
+            "fill": {
+              "type": "gradient",
+              "value": [
+                {
+                  "pos_pct": 0.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 52.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 84.0,
+                  "color": "#FFC95C"
+                },
+                {
+                  "pos_pct": 100.0,
+                  "color": "#FFC95C"
+                }
+              ]
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 5",
+            "pos_in": {
+              "x": 0.0,
+              "y": 2.92,
+              "w": 13.333,
+              "h": 0.95
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 210.24,
+              "w": 959.98,
+              "h": 68.4
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "阳光不是唯一的答案。",
+                    "size_pt": 34.0,
+                    "bold": true,
+                    "spacing_pt": 6.0,
+                    "color": "#EAF2F6",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "ctr",
+                "text": "阳光不是唯一的答案。"
+              }
+            ],
+            "text": "阳光不是唯一的答案。"
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "Rectangle 6",
+            "pos_in": {
+              "x": 6.42,
+              "y": 4.06,
+              "w": 0.5,
+              "h": 0.013
+            },
+            "pos_pt": {
+              "x": 462.24,
+              "y": 292.32,
+              "w": 36.0,
+              "h": 0.94
+            },
+            "fill": {
+              "type": "solid",
+              "value": "#C2410C"
+            },
+            "line": {
+              "width_pt": 0.0,
+              "color": null,
+              "dash": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [],
+                "align": "ctr",
+                "text": ""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "kind": "sp",
+            "depth": 0,
+            "name": "TextBox 7",
+            "pos_in": {
+              "x": 0.0,
+              "y": 4.32,
+              "w": 13.333,
+              "h": 0.36
+            },
+            "pos_pt": {
+              "x": 0.0,
+              "y": 311.04,
+              "w": 959.98,
+              "h": 25.92
+            },
+            "fill": {
+              "type": "none",
+              "value": null
+            },
+            "geom": {
+              "prst": "rect",
+              "radius_pt": null
+            },
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "深海热泉生态 · 关于自持的另一种样本",
+                    "size_pt": 11.5,
+                    "bold": false,
+                    "spacing_pt": 2.0,
+                    "color": "#7C8C98",
+                    "font_latin": "Georgia",
+                    "font_ea": "微软雅黑"
+                  }
+                ],
+                "align": "ctr",
+                "text": "深海热泉生态 · 关于自持的另一种样本"
+              }
+            ],
+            "text": "深海热泉生态 · 关于自持的另一种样本"
+          }
+        ]
+      }
+    ],
+    "aggregate": {
+      "theme_color_scheme": {
+        "dk1": "#000000",
+        "lt1": "#FFFFFF",
+        "dk2": "#1F497D",
+        "lt2": "#EEECE1",
+        "accent1": "#4F81BD",
+        "accent2": "#C0504D",
+        "accent3": "#9BBB59",
+        "accent4": "#8064A2",
+        "accent5": "#4BACC6",
+        "accent6": "#F79646",
+        "hlink": "#0000FF",
+        "folHlink": "#800080"
+      },
+      "palette_by_usage": [
+        {
+          "color": "#FF6B35",
+          "n": 27
+        },
+        {
+          "color": "#FFC95C",
+          "n": 26
+        },
+        {
+          "color": "#EAF2F6",
+          "n": 12
+        },
+        {
+          "color": "#7C8C98",
+          "n": 9
+        },
+        {
+          "color": "#1E6B72",
+          "n": 8
+        },
+        {
+          "color": "#C2410C",
+          "n": 5
+        },
+        {
+          "color": "#04050A",
+          "n": 4
+        },
+        {
+          "color": "#061018",
+          "n": 4
+        },
+        {
+          "color": "#3E474F",
+          "n": 3
+        },
+        {
+          "color": "#4A6070",
+          "n": 2
+        },
+        {
+          "color": "#6D8494",
+          "n": 2
+        },
+        {
+          "color": "#8FB6CE",
+          "n": 1
+        },
+        {
+          "color": "#3C5A6C",
+          "n": 1
+        },
+        {
+          "color": "#101A22",
+          "n": 1
+        },
+        {
+          "color": "#9CC3DA",
+          "n": 1
+        },
+        {
+          "color": "#262F37",
+          "n": 1
+        },
+        {
+          "color": "#02030A",
+          "n": 1
+        },
+        {
+          "color": "#E4F0F6",
+          "n": 1
+        },
+        {
+          "color": "#CBDFE9",
+          "n": 1
+        },
+        {
+          "color": "#AECBDA",
+          "n": 1
+        },
+        {
+          "color": "#93B6C9",
+          "n": 1
+        },
+        {
+          "color": "#233846",
+          "n": 1
+        },
+        {
+          "color": "#2E4A59",
+          "n": 1
+        },
+        {
+          "color": "#46697C",
+          "n": 1
+        },
+        {
+          "color": "#2E4049",
+          "n": 1
+        },
+        {
+          "color": "#5A4630",
+          "n": 1
+        },
+        {
+          "color": "#A9743C",
+          "n": 1
+        },
+        {
+          "color": "#2C363F",
+          "n": 1
+        }
+      ],
+      "font_size_ladder_pt": [
+        11.0,
+        11.5,
+        12.0,
+        13.0,
+        15.0,
+        16.0,
+        19.0,
+        20.0,
+        30.0,
+        32.0,
+        34.0,
+        62.0,
+        78.0
+      ],
+      "font_size_counts": {
+        "11.0": 5,
+        "11.5": 4,
+        "12.0": 2,
+        "13.0": 7,
+        "15.0": 10,
+        "16.0": 1,
+        "19.0": 4,
+        "20.0": 2,
+        "30.0": 1,
+        "32.0": 2,
+        "34.0": 3,
+        "62.0": 1,
+        "78.0": 1
+      },
+      "fonts": [
+        {
+          "name": "Georgia",
+          "n": 43
+        },
+        {
+          "name": "微软雅黑",
+          "n": 43
+        }
+      ],
+      "line_widths_pt": {
+        "1.25": 1
+      },
+      "alignments": {
+        "ctr": 40,
+        "l": 34,
+        "r": 1
+      },
+      "corner_radius_adj": {},
+      "color_count": 28
+    }
+  },
+  "render": {
+    "ok": true,
+    "dpi": 150,
+    "pages": [
+      "D:\\DS work\\_deckapp_test\\B\\pages\\slide01.png",
+      "D:\\DS work\\_deckapp_test\\B\\pages\\slide02.png",
+      "D:\\DS work\\_deckapp_test\\B\\pages\\slide03.png",
+      "D:\\DS work\\_deckapp_test\\B\\pages\\slide04.png",
+      "D:\\DS work\\_deckapp_test\\B\\pages\\slide05.png"
+    ],
+    "count": 5
+  },
+  "visual": {
+    "layer": "visual/rendered",
+    "pages": [
+      {
+        "page": "slide01.png",
+        "canvas_px": {
+          "w": 640,
+          "h": 360
+        },
+        "edge_background_estimate": "#03050A",
+        "structure_coverage": 0.0355,
+        "edge_threshold": {
+          "threshold": 0.3984,
+          "raw_ratio": 0.0317
+        },
+        "palette_full": [
+          {
+            "color": "#000000",
+            "share": 0.6887
+          },
+          {
+            "color": "#483018",
+            "share": 0.0806
+          },
+          {
+            "color": "#301818",
+            "share": 0.0667
+          },
+          {
+            "color": "#181800",
+            "share": 0.0666
+          },
+          {
+            "color": "#303018",
+            "share": 0.0333
+          },
+          {
+            "color": "#181818",
+            "share": 0.0318
+          }
+        ],
+        "palette_structure": [
+          {
+            "color": "#000000",
+            "share": 0.402
+          },
+          {
+            "color": "#D8F0F0",
+            "share": 0.1308
+          },
+          {
+            "color": "#F0F0F0",
+            "share": 0.111
+          },
+          {
+            "color": "#D8D8F0",
+            "share": 0.0603
+          },
+          {
+            "color": "#181818",
+            "share": 0.0308
+          },
+          {
+            "color": "#D8D8D8",
+            "share": 0.0241
+          }
+        ],
+        "full_bleed": false,
+        "full_bleed_reason": null,
+        "block_count": 5,
+        "blocks": [
+          {
+            "x": 48,
+            "y": 67,
+            "w": 45,
+            "h": 45,
+            "child_count": 0,
+            "share": 0.2089
+          },
+          {
+            "x": 100,
+            "y": 66,
+            "w": 46,
+            "h": 46,
+            "child_count": 0,
+            "share": 0.2085
+          },
+          {
+            "x": 151,
+            "y": 65,
+            "w": 47,
+            "h": 47,
+            "child_count": 0,
+            "share": 0.2074
+          },
+          {
+            "x": 204,
+            "y": 65,
+            "w": 46,
+            "h": 47,
+            "child_count": 0,
+            "share": 0.1995
+          },
+          {
+            "x": 54,
+            "y": 125,
+            "w": 140,
+            "h": 14,
+            "child_count": 0,
+            "share": 0.1756
+          }
+        ],
+        "structure_bbox": {
+          "x": 48,
+          "y": 65,
+          "w": 202,
+          "h": 74
+        },
+        "margins_pct": {
+          "left": 7.5,
+          "right": 60.94,
+          "top": 18.06,
+          "bottom": 61.39
+        },
+        "margins_in": {
+          "left": 1.0,
+          "right": 8.125,
+          "top": 1.354,
+          "bottom": 4.604
+        },
+        "ink_extent_in": {
+          "w": 4.208,
+          "h": 1.542
+        },
+        "left_baselines_px": [
+          {
+            "pos": 51.0,
+            "hits": 2
+          }
+        ],
+        "top_baselines_px": [
+          {
+            "pos": 65.8,
+            "hits": 4
+          }
+        ],
+        "visual_centroid": {
+          "x_pct": 46.88,
+          "y_pct": 78.88,
+          "dx_from_center_pct": -3.12,
+          "dy_from_center_pct": 28.88
+        }
+      },
+      {
+        "page": "slide02.png",
+        "canvas_px": {
+          "w": 640,
+          "h": 360
+        },
+        "edge_background_estimate": "#030509",
+        "structure_coverage": 0.0467,
+        "edge_threshold": {
+          "threshold": 0.3672,
+          "raw_ratio": 0.0394
+        },
+        "palette_full": [
+          {
+            "color": "#000000",
+            "share": 0.8218
+          },
+          {
+            "color": "#180000",
+            "share": 0.0895
+          },
+          {
+            "color": "#181800",
+            "share": 0.0506
+          },
+          {
+            "color": "#001818",
+            "share": 0.0027
+          },
+          {
+            "color": "#F0C048",
+            "share": 0.0027
+          },
+          {
+            "color": "#181818",
+            "share": 0.0023
+          }
+        ],
+        "palette_structure": [
+          {
+            "color": "#000000",
+            "share": 0.4769
+          },
+          {
+            "color": "#F0C048",
+            "share": 0.057
+          },
+          {
+            "color": "#F0F0F0",
+            "share": 0.0483
+          },
+          {
+            "color": "#F0C060",
+            "share": 0.023
+          },
+          {
+            "color": "#604818",
+            "share": 0.019
+          },
+          {
+            "color": "#181818",
+            "share": 0.019
+          }
+        ],
+        "full_bleed": false,
+        "full_bleed_reason": null,
+        "block_count": 16,
+        "blocks": [
+          {
+            "x": 331,
+            "y": 181,
+            "w": 73,
+            "h": 44,
+            "child_count": 0,
+            "share": 0.1553
+          },
+          {
+            "x": 402,
+            "y": 181,
+            "w": 66,
+            "h": 36,
+            "child_count": 0,
+            "share": 0.1433
+          },
+          {
+            "x": 71,
+            "y": 42,
+            "w": 55,
+            "h": 28,
+            "child_count": 0,
+            "share": 0.1225
+          },
+          {
+            "x": 61,
+            "y": 74,
+            "w": 19,
+            "h": 76,
+            "child_count": 0,
+            "share": 0.0869
+          },
+          {
+            "x": 128,
+            "y": 146,
+            "w": 82,
+            "h": 12,
+            "child_count": 0,
+            "share": 0.0756
+          },
+          {
+            "x": 329,
+            "y": 264,
+            "w": 41,
+            "h": 24,
+            "child_count": 0,
+            "share": 0.0604
+          },
+          {
+            "x": 43,
+            "y": 42,
+            "w": 27,
+            "h": 27,
+            "child_count": 0,
+            "share": 0.059
+          },
+          {
+            "x": 155,
+            "y": 41,
+            "w": 27,
+            "h": 29,
+            "child_count": 0,
+            "share": 0.0585
+          },
+          {
+            "x": 126,
+            "y": 42,
+            "w": 28,
+            "h": 28,
+            "child_count": 0,
+            "share": 0.0584
+          },
+          {
+            "x": 457,
+            "y": 267,
+            "w": 39,
+            "h": 21,
+            "child_count": 0,
+            "share": 0.0559
+          },
+          {
+            "x": 357,
+            "y": 228,
+            "w": 37,
+            "h": 13,
+            "child_count": 0,
+            "share": 0.0356
+          },
+          {
+            "x": 81,
+            "y": 148,
+            "w": 43,
+            "h": 9,
+            "child_count": 0,
+            "share": 0.0259
+          },
+          {
+            "x": 98,
+            "y": 328,
+            "w": 33,
+            "h": 7,
+            "child_count": 0,
+            "share": 0.0165
+          },
+          {
+            "x": 98,
+            "y": 72,
+            "w": 17,
+            "h": 9,
+            "child_count": 0,
+            "share": 0.0125
+          }
+        ],
+        "structure_bbox": {
+          "x": 43,
+          "y": 41,
+          "w": 460,
+          "h": 294
+        },
+        "margins_pct": {
+          "left": 6.72,
+          "right": 21.41,
+          "top": 11.39,
+          "bottom": 6.94
+        },
+        "margins_in": {
+          "left": 0.896,
+          "right": 2.854,
+          "top": 0.854,
+          "bottom": 0.521
+        },
+        "ink_extent_in": {
+          "w": 9.583,
+          "h": 6.125
+        },
+        "left_baselines_px": [
+          {
+            "pos": 130.3,
+            "hits": 3
+          },
+          {
+            "pos": 330.7,
+            "hits": 3
+          },
+          {
+            "pos": 98.0,
+            "hits": 2
+          }
+        ],
+        "top_baselines_px": [
+          {
+            "pos": 41.8,
+            "hits": 4
+          },
+          {
+            "pos": 73.0,
+            "hits": 2
+          },
+          {
+            "pos": 147.0,
+            "hits": 2
+          },
+          {
+            "pos": 181.0,
+            "hits": 2
+          },
+          {
+            "pos": 228.5,
+            "hits": 2
+          },
+          {
+            "pos": 265.5,
+            "hits": 2
+          }
+        ],
+        "grid": {
+          "candidate_columns_body": 2,
+          "candidate_rows_full": 7,
+          "block_widths": [
+            55,
+            66,
+            73,
+            82
+          ],
+          "median_block_width": 69,
+          "equal_width_blocks": 2
+        },
+        "visual_centroid": {
+          "x_pct": 43.79,
+          "y_pct": 76.42,
+          "dx_from_center_pct": -6.21,
+          "dy_from_center_pct": 26.42
+        }
+      },
+      {
+        "page": "slide03.png",
+        "canvas_px": {
+          "w": 640,
+          "h": 360
+        },
+        "edge_background_estimate": "#020209",
+        "structure_coverage": 0.0652,
+        "edge_threshold": {
+          "threshold": 0.3516,
+          "raw_ratio": 0.0543
+        },
+        "palette_full": [
+          {
+            "color": "#000000",
+            "share": 0.4347
+          },
+          {
+            "color": "#C0D8D8",
+            "share": 0.1482
+          },
+          {
+            "color": "#A8C0D8",
+            "share": 0.1118
+          },
+          {
+            "color": "#D8D8F0",
+            "share": 0.0787
+          },
+          {
+            "color": "#90A8C0",
+            "share": 0.0509
+          },
+          {
+            "color": "#180000",
+            "share": 0.039
+          }
+        ],
+        "palette_structure": [
+          {
+            "color": "#000000",
+            "share": 0.2232
+          },
+          {
+            "color": "#C0D8D8",
+            "share": 0.1032
+          },
+          {
+            "color": "#D8D8F0",
+            "share": 0.0719
+          },
+          {
+            "color": "#A8C0D8",
+            "share": 0.0667
+          },
+          {
+            "color": "#D8F0F0",
+            "share": 0.0476
+          },
+          {
+            "color": "#486060",
+            "share": 0.0259
+          }
+        ],
+        "full_bleed": false,
+        "full_bleed_reason": null,
+        "block_count": 20,
+        "blocks": [
+          {
+            "x": 310,
+            "y": 0,
+            "w": 7,
+            "h": 360,
+            "child_count": 0,
+            "share": 0.1447
+          },
+          {
+            "x": 139,
+            "y": 42,
+            "w": 96,
+            "h": 24,
+            "child_count": 0,
+            "share": 0.1131
+          },
+          {
+            "x": 44,
+            "y": 81,
+            "w": 124,
+            "h": 13,
+            "child_count": 0,
+            "share": 0.0833
+          },
+          {
+            "x": 48,
+            "y": 146,
+            "w": 79,
+            "h": 19,
+            "child_count": 0,
+            "share": 0.0829
+          },
+          {
+            "x": 375,
+            "y": 146,
+            "w": 78,
+            "h": 18,
+            "child_count": 0,
+            "share": 0.079
+          },
+          {
+            "x": 67,
+            "y": 41,
+            "w": 49,
+            "h": 25,
+            "child_count": 0,
+            "share": 0.0642
+          },
+          {
+            "x": 425,
+            "y": 303,
+            "w": 90,
+            "h": 15,
+            "child_count": 0,
+            "share": 0.0609
+          },
+          {
+            "x": 48,
+            "y": 259,
+            "w": 42,
+            "h": 17,
+            "child_count": 0,
+            "share": 0.0434
+          },
+          {
+            "x": 420,
+            "y": 259,
+            "w": 42,
+            "h": 17,
+            "child_count": 0,
+            "share": 0.042
+          },
+          {
+            "x": 43,
+            "y": 42,
+            "w": 24,
+            "h": 24,
+            "child_count": 0,
+            "share": 0.0318
+          },
+          {
+            "x": 374,
+            "y": 259,
+            "w": 29,
+            "h": 17,
+            "child_count": 0,
+            "share": 0.0286
+          },
+          {
+            "x": 137,
+            "y": 199,
+            "w": 29,
+            "h": 17,
+            "child_count": 0,
+            "share": 0.028
+          },
+          {
+            "x": 90,
+            "y": 200,
+            "w": 33,
+            "h": 15,
+            "child_count": 0,
+            "share": 0.027
+          },
+          {
+            "x": 376,
+            "y": 304,
+            "w": 43,
+            "h": 13,
+            "child_count": 0,
+            "share": 0.0258
+          }
+        ],
+        "structure_bbox": {
+          "x": 43,
+          "y": 0,
+          "w": 472,
+          "h": 360
+        },
+        "margins_pct": {
+          "left": 6.72,
+          "right": 19.53,
+          "top": 0.0,
+          "bottom": 0.0
+        },
+        "margins_in": {
+          "left": 0.896,
+          "right": 2.604,
+          "top": 0.0,
+          "bottom": 0.0
+        },
+        "ink_extent_in": {
+          "w": 9.833,
+          "h": 7.5
+        },
+        "left_baselines_px": [
+          {
+            "pos": 46.7,
+            "hits": 6
+          },
+          {
+            "pos": 375.0,
+            "hits": 4
+          },
+          {
+            "pos": 420.3,
+            "hits": 3
+          },
+          {
+            "pos": 92.0,
+            "hits": 2
+          },
+          {
+            "pos": 138.0,
+            "hits": 2
+          }
+        ],
+        "top_baselines_px": [
+          {
+            "pos": 200.2,
+            "hits": 5
+          },
+          {
+            "pos": 41.8,
+            "hits": 4
+          },
+          {
+            "pos": 259.2,
+            "hits": 4
+          },
+          {
+            "pos": 146.0,
+            "hits": 2
+          },
+          {
+            "pos": 303.5,
+            "hits": 2
+          }
+        ],
+        "grid": {
+          "candidate_columns_body": 3,
+          "candidate_rows_full": 1,
+          "block_widths": [
+            78,
+            79,
+            90,
+            96,
+            124
+          ],
+          "median_block_width": 90,
+          "equal_width_blocks": 2
+        },
+        "visual_centroid": {
+          "x_pct": 30.94,
+          "y_pct": 54.73,
+          "dx_from_center_pct": -19.06,
+          "dy_from_center_pct": 4.73
+        }
+      },
+      {
+        "page": "slide04.png",
+        "canvas_px": {
+          "w": 640,
+          "h": 360
+        },
+        "edge_background_estimate": "#030509",
+        "structure_coverage": 0.0763,
+        "edge_threshold": {
+          "threshold": 0.3359,
+          "raw_ratio": 0.0634
+        },
+        "palette_full": [
+          {
+            "color": "#000000",
+            "share": 0.8459
+          },
+          {
+            "color": "#180000",
+            "share": 0.0864
+          },
+          {
+            "color": "#181800",
+            "share": 0.0199
+          },
+          {
+            "color": "#F0F0F0",
+            "share": 0.005
+          },
+          {
+            "color": "#181818",
+            "share": 0.004
+          },
+          {
+            "color": "#303030",
+            "share": 0.0037
+          }
+        ],
+        "palette_structure": [
+          {
+            "color": "#000000",
+            "share": 0.4202
+          },
+          {
+            "color": "#F0F0F0",
+            "share": 0.0656
+          },
+          {
+            "color": "#181818",
+            "share": 0.0446
+          },
+          {
+            "color": "#303030",
+            "share": 0.0421
+          },
+          {
+            "color": "#484848",
+            "share": 0.0304
+          },
+          {
+            "color": "#D8F0F0",
+            "share": 0.0244
+          }
+        ],
+        "full_bleed": false,
+        "full_bleed_reason": null,
+        "block_count": 36,
+        "blocks": [
+          {
+            "x": 239,
+            "y": 42,
+            "w": 54,
+            "h": 27,
+            "child_count": 0,
+            "share": 0.0646
+          },
+          {
+            "x": 416,
+            "y": 197,
+            "w": 78,
+            "h": 16,
+            "child_count": 0,
+            "share": 0.0614
+          },
+          {
+            "x": 477,
+            "y": 251,
+            "w": 67,
+            "h": 15,
+            "child_count": 0,
+            "share": 0.0534
+          },
+          {
+            "x": 479,
+            "y": 143,
+            "w": 67,
+            "h": 16,
+            "child_count": 0,
+            "share": 0.0512
+          },
+          {
+            "x": 415,
+            "y": 143,
+            "w": 61,
+            "h": 16,
+            "child_count": 0,
+            "share": 0.0453
+          },
+          {
+            "x": 99,
+            "y": 42,
+            "w": 27,
+            "h": 28,
+            "child_count": 0,
+            "share": 0.0363
+          },
+          {
+            "x": 415,
+            "y": 251,
+            "w": 47,
+            "h": 15,
+            "child_count": 0,
+            "share": 0.0363
+          },
+          {
+            "x": 183,
+            "y": 43,
+            "w": 26,
+            "h": 26,
+            "child_count": 0,
+            "share": 0.0358
+          },
+          {
+            "x": 322,
+            "y": 42,
+            "w": 28,
+            "h": 27,
+            "child_count": 0,
+            "share": 0.0351
+          },
+          {
+            "x": 295,
+            "y": 42,
+            "w": 26,
+            "h": 28,
+            "child_count": 0,
+            "share": 0.0334
+          },
+          {
+            "x": 155,
+            "y": 42,
+            "w": 27,
+            "h": 28,
+            "child_count": 0,
+            "share": 0.0331
+          },
+          {
+            "x": 128,
+            "y": 42,
+            "w": 24,
+            "h": 27,
+            "child_count": 0,
+            "share": 0.0322
+          },
+          {
+            "x": 500,
+            "y": 222,
+            "w": 80,
+            "h": 9,
+            "child_count": 0,
+            "share": 0.0306
+          },
+          {
+            "x": 432,
+            "y": 168,
+            "w": 67,
+            "h": 10,
+            "child_count": 0,
+            "share": 0.0289
+          }
+        ],
+        "structure_bbox": {
+          "x": 43,
+          "y": 42,
+          "w": 561,
+          "h": 262
+        },
+        "margins_pct": {
+          "left": 6.72,
+          "right": 5.62,
+          "top": 11.67,
+          "bottom": 15.56
+        },
+        "margins_in": {
+          "left": 0.896,
+          "right": 0.75,
+          "top": 0.875,
+          "bottom": 1.167
+        },
+        "ink_extent_in": {
+          "w": 11.687,
+          "h": 5.458
+        },
+        "left_baselines_px": [
+          {
+            "pos": 420.3,
+            "hits": 6
+          },
+          {
+            "pos": 152.0,
+            "hits": 3
+          },
+          {
+            "pos": 208.0,
+            "hits": 3
+          },
+          {
+            "pos": 240.3,
+            "hits": 3
+          },
+          {
+            "pos": 45.0,
+            "hits": 2
+          },
+          {
+            "pos": 100.0,
+            "hits": 2
+          }
+        ],
+        "top_baselines_px": [
+          {
+            "pos": 43.0,
+            "hits": 10
+          },
+          {
+            "pos": 141.8,
+            "hits": 4
+          },
+          {
+            "pos": 201.8,
+            "hits": 4
+          },
+          {
+            "pos": 226.8,
+            "hits": 4
+          },
+          {
+            "pos": 276.2,
+            "hits": 4
+          },
+          {
+            "pos": 168.7,
+            "hits": 3
+          }
+        ],
+        "grid": {
+          "candidate_columns_body": 3,
+          "candidate_rows_full": 8,
+          "block_widths": [
+            53,
+            54,
+            54,
+            58,
+            60,
+            61,
+            64,
+            67,
+            67,
+            67,
+            78,
+            80
+          ],
+          "median_block_width": 62,
+          "equal_width_blocks": 10
+        },
+        "visual_centroid": {
+          "x_pct": 50.78,
+          "y_pct": 66.29,
+          "dx_from_center_pct": 0.78,
+          "dy_from_center_pct": 16.29
+        }
+      },
+      {
+        "page": "slide05.png",
+        "canvas_px": {
+          "w": 640,
+          "h": 360
+        },
+        "edge_background_estimate": "#03050A",
+        "structure_coverage": 0.0268,
+        "edge_threshold": {
+          "threshold": 0.4141,
+          "raw_ratio": 0.0232
+        },
+        "palette_full": [
+          {
+            "color": "#000000",
+            "share": 0.8837
+          },
+          {
+            "color": "#181800",
+            "share": 0.061
+          },
+          {
+            "color": "#180000",
+            "share": 0.0223
+          },
+          {
+            "color": "#181818",
+            "share": 0.0179
+          },
+          {
+            "color": "#F0F0F0",
+            "share": 0.0037
+          },
+          {
+            "color": "#D8F0F0",
+            "share": 0.0014
+          }
+        ],
+        "palette_structure": [
+          {
+            "color": "#000000",
+            "share": 0.4123
+          },
+          {
+            "color": "#F0F0F0",
+            "share": 0.1378
+          },
+          {
+            "color": "#D8F0F0",
+            "share": 0.052
+          },
+          {
+            "color": "#181818",
+            "share": 0.0385
+          },
+          {
+            "color": "#303030",
+            "share": 0.0285
+          },
+          {
+            "color": "#484848",
+            "share": 0.0266
+          }
+        ],
+        "full_bleed": false,
+        "full_bleed_reason": null,
+        "block_count": 4,
+        "blocks": [
+          {
+            "x": 186,
+            "y": 141,
+            "w": 252,
+            "h": 27,
+            "child_count": 0,
+            "share": 0.8468
+          },
+          {
+            "x": 309,
+            "y": 207,
+            "w": 54,
+            "h": 10,
+            "child_count": 0,
+            "share": 0.0648
+          },
+          {
+            "x": 241,
+            "y": 207,
+            "w": 53,
+            "h": 10,
+            "child_count": 0,
+            "share": 0.0609
+          },
+          {
+            "x": 370,
+            "y": 208,
+            "w": 18,
+            "h": 8,
+            "child_count": 0,
+            "share": 0.0186
+          }
+        ],
+        "structure_bbox": {
+          "x": 186,
+          "y": 141,
+          "w": 252,
+          "h": 76
+        },
+        "margins_pct": {
+          "left": 29.06,
+          "right": 31.56,
+          "top": 39.17,
+          "bottom": 39.72
+        },
+        "margins_in": {
+          "left": 3.875,
+          "right": 4.208,
+          "top": 2.938,
+          "bottom": 2.979
+        },
+        "ink_extent_in": {
+          "w": 5.25,
+          "h": 1.583
+        },
+        "left_baselines_px": [],
+        "top_baselines_px": [
+          {
+            "pos": 207.3,
+            "hits": 3
+          }
+        ],
+        "grid": {
+          "candidate_columns_body": 2,
+          "candidate_rows_full": 2,
+          "block_widths": [
+            53,
+            54,
+            252
+          ],
+          "median_block_width": 54,
+          "equal_width_blocks": 2
+        },
+        "visual_centroid": {
+          "x_pct": 49.6,
+          "y_pct": 84.03,
+          "dx_from_center_pct": -0.4,
+          "dy_from_center_pct": 34.03
+        }
+      }
+    ],
+    "cross_page_consistency": {
+      "left_margin_pct_mean": 11.34,
+      "left_margin_pct_stdev": 8.86,
+      "left_margin_consistent": false,
+      "right_margin_pct_mean": 27.81,
+      "right_margin_pct_stdev": 18.51,
+      "right_margin_consistent": false,
+      "top_margin_pct_mean": 16.06,
+      "top_margin_pct_stdev": 12.94,
+      "top_margin_consistent": false,
+      "structure_coverage_mean": 0.0501,
+      "full_bleed_pages": []
+    }
+  },
+  "rhetoric": {
+    "layer": "rhetoric/page-types",
+    "pages": [
+      {
+        "index": 1,
+        "layout_used": "Blank",
+        "verdict": {
+          "type": "section（章节过渡页）",
+          "why": "大字号 + 少量文字，起分隔作用",
+          "evidence": {
+            "shape_count": 7,
+            "text_chars": 17,
+            "max_font_pt": 62.0,
+            "pictures": 0,
+            "charts": 0,
+            "tables": 0,
+            "structure_coverage": 0.0355,
+            "block_count": 5,
+            "full_bleed": false
+          }
+        }
+      },
+      {
+        "index": 2,
+        "layout_used": "Blank",
+        "verdict": {
+          "type": "section（章节过渡页）",
+          "why": "大字号 + 少量文字，起分隔作用",
+          "evidence": {
+            "shape_count": 18,
+            "text_chars": 85,
+            "max_font_pt": 78.0,
+            "pictures": 0,
+            "charts": 0,
+            "tables": 0,
+            "structure_coverage": 0.0467,
+            "block_count": 16,
+            "full_bleed": false
+          }
+        }
+      },
+      {
+        "index": 3,
+        "layout_used": "Blank",
+        "verdict": {
+          "type": "content（常规内容页）",
+          "why": "未命中任何特殊形态",
+          "evidence": {
+            "shape_count": 18,
+            "text_chars": 109,
+            "max_font_pt": 30.0,
+            "pictures": 0,
+            "charts": 0,
+            "tables": 0,
+            "structure_coverage": 0.0652,
+            "block_count": 20,
+            "full_bleed": false
+          }
+        }
+      },
+      {
+        "index": 4,
+        "layout_used": "Blank",
+        "verdict": {
+          "type": "card-grid（卡片栅格页）",
+          "why": "检测到 ≥3 个等宽结构块，说明用栅格承载并列信息——优先级高于「文字多」",
+          "evidence": {
+            "shape_count": 25,
+            "text_chars": 153,
+            "max_font_pt": 34.0,
+            "pictures": 0,
+            "charts": 0,
+            "tables": 0,
+            "structure_coverage": 0.0763,
+            "block_count": 36,
+            "full_bleed": false
+          }
+        }
+      },
+      {
+        "index": 5,
+        "layout_used": "Blank",
+        "verdict": {
+          "type": "content（常规内容页）",
+          "why": "未命中任何特殊形态",
+          "evidence": {
+            "shape_count": 7,
+            "text_chars": 30,
+            "max_font_pt": 34.0,
+            "pictures": 0,
+            "charts": 0,
+            "tables": 0,
+            "structure_coverage": 0.0268,
+            "block_count": 4,
+            "full_bleed": false
+          }
+        }
+      }
+    ]
+  },
+  "charter": {
+    "layer": "charter/derived-rules",
+    "canvas": {
+      "w_in": 13.333,
+      "h_in": 7.5,
+      "aspect": 1.7777,
+      "preset": "16:9"
+    },
+    "palette_by_material": [
+      {
+        "color": "#FF6B35",
+        "uses": 27,
+        "share": 0.2269,
+        "role_guess": "primary"
+      },
+      {
+        "color": "#FFC95C",
+        "uses": 26,
+        "share": 0.2185,
+        "role_guess": "primary"
+      },
+      {
+        "color": "#EAF2F6",
+        "uses": 12,
+        "share": 0.1008,
+        "role_guess": "neutral"
+      },
+      {
+        "color": "#7C8C98",
+        "uses": 9,
+        "share": 0.0756,
+        "role_guess": "neutral"
+      },
+      {
+        "color": "#1E6B72",
+        "uses": 8,
+        "share": 0.0672,
+        "role_guess": "accent"
+      },
+      {
+        "color": "#C2410C",
+        "uses": 5,
+        "share": 0.042,
+        "role_guess": "accent"
+      },
+      {
+        "color": "#04050A",
+        "uses": 4,
+        "share": 0.0336,
+        "role_guess": "neutral"
+      },
+      {
+        "color": "#061018",
+        "uses": 4,
+        "share": 0.0336,
+        "role_guess": "neutral"
+      },
+      {
+        "color": "#3E474F",
+        "uses": 3,
+        "share": 0.0252,
+        "role_guess": "secondary"
+      },
+      {
+        "color": "#4A6070",
+        "uses": 2,
+        "share": 0.0168,
+        "role_guess": "secondary"
+      },
+      {
+        "color": "#6D8494",
+        "uses": 2,
+        "share": 0.0168,
+        "role_guess": "secondary"
+      },
+      {
+        "color": "#8FB6CE",
+        "uses": 1,
+        "share": 0.0084,
+        "role_guess": "secondary"
+      },
+      {
+        "color": "#3C5A6C",
+        "uses": 1,
+        "share": 0.0084,
+        "role_guess": "secondary"
+      },
+      {
+        "color": "#101A22",
+        "uses": 1,
+        "share": 0.0084,
+        "role_guess": "secondary"
+      },
+      {
+        "color": "#9CC3DA",
+        "uses": 1,
+        "share": 0.0084,
+        "role_guess": "accent"
+      },
+      {
+        "color": "#262F37",
+        "uses": 1,
+        "share": 0.0084,
+        "role_guess": "secondary"
+      }
+    ],
+    "palette_by_render": [
+      {
+        "color": "#000000",
+        "share": 0.3869
+      },
+      {
+        "color": "#F0F0F0",
+        "share": 0.0725
+      },
+      {
+        "color": "#D8F0F0",
+        "share": 0.051
+      },
+      {
+        "color": "#181818",
+        "share": 0.0266
+      },
+      {
+        "color": "#D8D8F0",
+        "share": 0.0264
+      },
+      {
+        "color": "#C0D8D8",
+        "share": 0.0206
+      },
+      {
+        "color": "#303030",
+        "share": 0.0141
+      },
+      {
+        "color": "#A8C0D8",
+        "share": 0.0133
+      }
+    ],
+    "palette_note": "material=形状/文字里填的色值；render=渲染后实际看到的色占比。两者不一致时以 render 更接近观感。",
+    "gradients": [],
+    "gradient_note": "渐变配方 = 停靠点(色@位置*透明) 顺序 + 方向。比色集合稳得多：色集合会被内容结构污染，配方逐字相同几乎只可能同源。",
+    "type_scale": [
+      {
+        "pt": 11.0,
+        "uses": 5
+      },
+      {
+        "pt": 11.5,
+        "uses": 4
+      },
+      {
+        "pt": 12.0,
+        "uses": 2
+      },
+      {
+        "pt": 13.0,
+        "uses": 7
+      },
+      {
+        "pt": 15.0,
+        "uses": 10
+      },
+      {
+        "pt": 16.0,
+        "uses": 1
+      },
+      {
+        "pt": 19.0,
+        "uses": 4
+      },
+      {
+        "pt": 20.0,
+        "uses": 2
+      },
+      {
+        "pt": 30.0,
+        "uses": 1
+      },
+      {
+        "pt": 32.0,
+        "uses": 2
+      },
+      {
+        "pt": 34.0,
+        "uses": 3
+      },
+      {
+        "pt": 62.0,
+        "uses": 1
+      }
+    ],
+    "type_scale_ratios": [
+      {
+        "from_pt": 11.0,
+        "to_pt": 11.5,
+        "ratio": 1.045
+      },
+      {
+        "from_pt": 11.5,
+        "to_pt": 12.0,
+        "ratio": 1.043
+      },
+      {
+        "from_pt": 12.0,
+        "to_pt": 13.0,
+        "ratio": 1.083
+      },
+      {
+        "from_pt": 13.0,
+        "to_pt": 15.0,
+        "ratio": 1.154
+      },
+      {
+        "from_pt": 15.0,
+        "to_pt": 16.0,
+        "ratio": 1.067
+      },
+      {
+        "from_pt": 16.0,
+        "to_pt": 19.0,
+        "ratio": 1.188
+      },
+      {
+        "from_pt": 19.0,
+        "to_pt": 20.0,
+        "ratio": 1.053
+      },
+      {
+        "from_pt": 20.0,
+        "to_pt": 30.0,
+        "ratio": 1.5
+      },
+      {
+        "from_pt": 30.0,
+        "to_pt": 32.0,
+        "ratio": 1.067
+      },
+      {
+        "from_pt": 32.0,
+        "to_pt": 34.0,
+        "ratio": 1.062
+      },
+      {
+        "from_pt": 34.0,
+        "to_pt": 62.0,
+        "ratio": 1.824
+      }
+    ],
+    "type_scale_ratio_notes": [
+      "1.5x: 20.0→30.0"
+    ],
+    "fonts": [
+      {
+        "name": "Georgia",
+        "n": 43
+      },
+      {
+        "name": "微软雅黑",
+        "n": 43
+      }
+    ],
+    "margins": {
+      "left_pct": 11.34,
+      "right_pct": 27.81,
+      "top_pct": 16.06,
+      "left_consistent": false,
+      "right_consistent": false,
+      "note": "百分比是相对画布；标准差 ≤1.2% 才认为建立了统一边距规则"
+    },
+    "grid": {
+      "column_candidates_per_page": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "column_distribution": {
+        "2": 2,
+        "3": 2
+      },
+      "note": "列数取自正文区（切掉页眉页脚带），避免横跨元素把分栏抹平；看分布而不是众数，因为每页承载的信息结构本就不同"
+    },
+    "reused_components": [
+      {
+        "name": "Rectangle",
+        "w_in": 13.33,
+        "h_in": 7.5,
+        "on_slides": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "sample_text": null,
+        "x_pct": 0.0,
+        "y_pct": 0.0
+      },
+      {
+        "name": "TextBox",
+        "w_in": 11.4,
+        "h_in": 0.72,
+        "on_slides": [
+          2,
+          4
+        ],
+        "sample_text": "这里没有光",
+        "x_pct": 0.0713,
+        "y_pct": 0.1147
+      }
+    ],
+    "page_type_mix": {
+      "section（章节过渡页）": 2,
+      "content（常规内容页）": 2,
+      "card-grid（卡片栅格页）": 1
+    },
+    "raster_pages": {
+      "pages": [],
+      "consecutive_runs": [],
+      "note": "整页压平页（推断）：铺满画布的单图 + 零文字 + 图内在比例≈画布比例。这类页的设计信息全在像素里，OOXML 层拆不到东西；连续成块通常意味着「整段别处的 deck 贴进来」。"
+    },
+    "text_repeat_pages": [],
+    "text_repeat_note": "源文件里仍有相邻整段重复的页（≥４ 字）。修掉 probe 双计数后正常应为空；非空是对方 deck 的真缺陷（重叠文本框/域缓存）。",
+    "discipline_signals": {
+      "distinct_colors_used": 28,
+      "distinct_font_sizes": 13,
+      "distinct_fonts": 2,
+      "alignment_histogram": {
+        "ctr": 40,
+        "l": 34,
+        "r": 1
+      },
+      "editable_page_ratio": 1.0
+    }
+  }
+}

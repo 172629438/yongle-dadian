@@ -1,0 +1,9 @@
+{
+  "id": "layout-process",
+  "name": "流程页",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "process",
+  "hasSpeakerNotes": true
+}

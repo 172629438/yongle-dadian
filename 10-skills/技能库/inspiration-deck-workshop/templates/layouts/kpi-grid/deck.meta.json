@@ -1,0 +1,9 @@
+{
+  "id": "layout-kpi-grid",
+  "name": "指标矩阵",
+  "ratio": "16:9",
+  "theme": "clear-board",
+  "slides": 1,
+  "layout": "kpi-grid",
+  "hasSpeakerNotes": true
+}
