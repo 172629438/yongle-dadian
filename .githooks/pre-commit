@@ -1,0 +1,23 @@
+#!/bin/sh
+# 提交前强制自证四件套。
+# 这是 AUTONOMY.md 第三节「自证义务」的技术实现——没有它，那条只是文档。
+# 启用方式：git config core.hooksPath .githooks
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+python tools/run_all.py
+rc=$?
+
+if [ $rc -ne 0 ]; then
+    echo ""
+    echo "=============================================="
+    echo "四件套未全绿，提交被拦。"
+    echo ""
+    echo "紧急绕过（仅限非脱敏类）：git commit --no-verify"
+    echo "绕过时必须在提交信息里写「绕过原因：...」，否则视为违规。"
+    echo "脱敏类问题无绕过——AUTONOMY.md 红线。"
+    echo "=============================================="
+    exit 1
+fi
+
+exit 0

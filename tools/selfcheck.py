@@ -1,75 +1,102 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""selfcheck.py — 仓库自证：结构完整 / 索引数字可复算 / 无空壳
+"""selfcheck.py — 仓库自证：结构 / 数字 / 台账 / 章程，四项都要能判真假
 
 **本库原创。** 不来自任何来源仓。
 
-配套 90-meta/AUTONOMY.md 第三节的自证义务。与另外三件套分工：
-  sanitize_check  管「有没有敏感信息」
-  link_check      管「引用指向的东西是否存在」
-  deadref_check   管「有没有引用已删文件」
-  selfcheck（本件）管「这个库还是不是它自己」——结构、数字、空壳。
+配套 90-meta/AUTONOMY.md 第三节。设计原则来自 2026-12-13 的复核教训：
+  「只判关键词出现」和「只数行数」是空检查；「自己自动改数据」是抹平证据。
+  本脚本只读——发现数字不符只报告，不改文件。改写是人的动作，必须留痕。
 
 用法：
-  python tools/selfcheck.py           # 体检，输出 PASS/WARN/FAIL
-  python tools/selfcheck.py --fix-index   # 顺手把 INDEX 的数字改成实测值
-
-退出码 0 = 全绿（或只有 WARN），1 = 有 FAIL。
+  python tools/selfcheck.py        # 体检；退出码 0=全绿 1=有 FAIL
 """
-import argparse
 import os
 import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# 必需文件：含检查器自身与台账。删掉检查器 = 自证失效，必须被结构性拦下。
 REQUIRED_FILES = [
     "README.md", "INDEX.md", "QUICKSTART.md", "CONTRIBUTING.md", "LICENSE.md",
-    os.path.join("90-meta", "AUTONOMY.md"),
-    os.path.join("90-meta", "editorial-principles.md"),
-    os.path.join("90-meta", "sanitization.md"),
-    os.path.join("90-meta", "intake-log.md"),
+    "90-meta/AUTONOMY.md",
+    "90-meta/editorial-principles.md",
+    "90-meta/sanitization.md",
+    "90-meta/intake-log.md",
+    "90-meta/validation-record-alias.md",   # 占位，不存在则不查（见下）
+    "90-meta/deleted-files.txt",
+    "tools/README.md",
+    "tools/sanitize_check.py",
+    "tools/link_check.py",
+    "tools/deadref_check.py",
+    "tools/selfcheck.py",
+    "tools/run_all.py",
+    "tools/intake.py",
+    "tools/verify_remote.py",
 ]
+OPTIONAL = {"90-meta/validation-record-alias.md"}
+
 REQUIRED_DIRS = ["01-core", "10-skills", "20-experience", "30-tools",
                  "40-methods", "50-cases", "60-patterns", "70-external",
                  "90-meta", "tools", "_inbox"]
 
+# 章程必须含的段落标题（判结构，不判关键词）
+AUTONOMY_SECTIONS = [
+    "绿区 · 直接做",
+    "黄区 · 做完主动汇报",
+    "红区 · 必须停下来问",
+    "两层矩阵冲突时：取严",
+    "修宪程序",
+    "派不出、不采纳、反复出错",
+    "自证义务",
+    "失败与回滚",
+]
+RED_ZONE_MIN_ROWS = 9   # 红区至少 9 条动作
+
 fails, warns = [], []
 
 
-def F(msg):
-    fails.append(msg)
+def F(m):
+    fails.append(m)
 
 
-def W(msg):
-    warns.append(msg)
-
-
-def walk_md():
-    out = []
-    for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d != ".git"]
-        for f in files:
-            if f.endswith(".md"):
-                out.append(os.path.join(base, f))
-    return out
+def W(m):
+    warns.append(m)
 
 
 def rel(p):
     return os.path.relpath(p, ROOT).replace("\\", "/")
 
 
-def count_files():
-    n = 0
+def walk(skip_git=True):
+    out = []
     for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d != ".git"]
-        n += len(files)
-    return n
+        if skip_git:
+            dirs[:] = [d for d in dirs if d not in (".git", "__pycache__")]
+        for f in files:
+            out.append(os.path.join(base, f))
+    return out
 
 
+def all_files():
+    return walk(True)
+
+
+def all_md():
+    return [p for p in all_files() if p.endswith(".md")]
+
+
+def read(p):
+    return open(p, encoding="utf-8", errors="replace").read()
+
+
+# ---------- 1. 结构 ----------
 def check_structure():
     print("\n=== 结构完整性 ===")
     for f in REQUIRED_FILES:
+        if f in OPTIONAL:
+            continue
         p = os.path.join(ROOT, f)
         if not os.path.isfile(p):
             F("缺必需文件: " + f)
@@ -78,110 +105,158 @@ def check_structure():
     for d in REQUIRED_DIRS:
         if not os.path.isdir(os.path.join(ROOT, d)):
             F("缺顶层目录: " + d)
-    print("  必需文件 %d / 顶层目录 %d 已核" % (len(REQUIRED_FILES), len(REQUIRED_DIRS)))
+    print("  必需文件 %d / 顶层目录 %d" % (len(REQUIRED_FILES) - len(OPTIONAL), len(REQUIRED_DIRS)))
 
 
+# ---------- 2. 空壳 ----------
 def check_empty():
     print("\n=== 空壳文件 ===")
-    empties = [rel(p) for p in walk_md() if os.path.getsize(p) == 0]
-    if empties:
-        for e in empties:
-            F("0 字节 md: " + e)
-    else:
-        print("  无 0 字节 md")
+    bad = []
+    for p in all_files():
+        if os.path.splitext(p)[1] in (".md", ".py") and os.path.getsize(p) == 0:
+            bad.append(rel(p))
+    for b in bad:
+        F("0 字节文件: " + b)
+    if not bad:
+        print("  无 0 字节 md/py")
 
 
+# ---------- 3. 目录 README ----------
 def check_readme_per_dir():
     print("\n=== 目录 README ===")
-    missing = []
-    for d in REQUIRED_DIRS:
-        p = os.path.join(ROOT, d, "README.md")
-        if not os.path.isfile(p):
-            missing.append(d)
-    if missing:
-        for m in missing:
-            W("目录缺 README.md: " + m)
-    else:
-        print("  各目录均有 README")
+    missing = [d for d in REQUIRED_DIRS
+               if not os.path.isfile(os.path.join(ROOT, d, "README.md"))]
+    for m in missing:
+        F("顶层目录缺 README.md: " + m)
+    if not missing:
+        print("  %d 个顶层目录均有 README" % len(REQUIRED_DIRS))
 
 
-def check_index_numbers():
-    print("\n=== INDEX 数字可复算 ===")
-    p = os.path.join(ROOT, "INDEX.md")
-    if not os.path.isfile(p):
-        F("INDEX.md 不存在，无法核数字")
-        return
-    txt = open(p, encoding="utf-8").read()
-    m = re.search(r"(\d+)\s*个文件（\s*(\d+)\s*份\s*md）", txt)
-    if not m:
-        W("INDEX.md 里没找到『N 个文件（M 份 md）』的声明，跳过数字核对")
-        return
-    declared_files, declared_md = int(m.group(1)), int(m.group(2))
-    real_files, real_md = count_files(), len(walk_md())
-    print("  声明: %d 文件 / %d md" % (declared_files, declared_md))
+# ---------- 4. 数字一致性（多处，不只一处） ----------
+def check_numbers():
+    print("\n=== 数字一致性（全库口径）===")
+    real_files, real_md = len(all_files()), len(all_md())
     print("  实测: %d 文件 / %d md" % (real_files, real_md))
-    if declared_files != real_files:
-        F("文件数不符：声明 %d，实测 %d（差 %+d）" % (declared_files, real_files, real_files - declared_files))
-    if declared_md != real_md:
-        F("md 数不符：声明 %d，实测 %d（差 %+d）" % (declared_md, real_md, real_md - declared_md))
+
+    targets = []
+
+    p = os.path.join(ROOT, "INDEX.md")
+    if os.path.isfile(p):
+        txt = read(p)
+        m = re.search(r"(\d+)\s*个文件（\s*(\d+)\s*份\s*md）", txt)
+        if m:
+            targets.append(("INDEX.md 开头声明", int(m.group(1)), int(m.group(2))))
+        else:
+            F("INDEX.md 找不到『N 个文件（M 份 md）』声明——数字无锚点")
+        for mm in re.finditer(r"当前：\s*(\d+)\s*个\s*md", txt):
+            targets.append(("INDEX.md 末尾『当前 N 个 md』", None, int(mm.group(1))))
+
+    p = os.path.join(ROOT, "90-meta", "intake-log.md")
+    if os.path.isfile(p):
+        txt = read(p)
+        # 只认带「当前实测」锤点的那一行；历史批次记录（「最终库内：130 个 md」）
+        # 是当时的事实，不该被现在的数字覆盖。
+        hits = list(re.finditer(r"当前实测[：:]\s*(\d+)\s*个\s*md", txt))
+        if hits:
+            targets.append(("intake-log.md 当前实测", None, int(hits[-1].group(1))))
+        else:
+            F("intake-log.md 没有「当前实测：N 个 md」抛点——台账无当前值")
+
+    bad = 0
+    for name, nf, nm in targets:
+        if nf is not None and nf != real_files:
+            F("%s 文件数 %d ≠ 实测 %d" % (name, nf, real_files))
+            bad += 1
+        if nm is not None and nm != real_md:
+            F("%s md 数 %d ≠ 实测 %d" % (name, nm, real_md))
+            bad += 1
+    if not bad and targets:
+        print("  %d 处数字声明全部与实测一致" % len(targets))
+    print("  注：本脚本只报告，不自动改数字——改数字属黄区，必须人写理由")
 
 
-def check_intake_log():
+# ---------- 5. 台账有效性 ----------
+def check_intake():
     print("\n=== 收录台账 ===")
     p = os.path.join(ROOT, "90-meta", "intake-log.md")
     if not os.path.isfile(p):
         F("intake-log.md 缺失")
         return
-    txt = open(p, encoding="utf-8").read()
-    rows = [l for l in txt.splitlines() if l.strip().startswith("|") and "---" not in l]
-    print("  台账表格行（含表头）: %d" % len(rows))
-    if len(rows) < 2:
-        W("intake-log 里没有有效记录行")
+    txt = read(p)
+    rows = [l for l in txt.splitlines()
+            if l.strip().startswith("|") and "---" not in l and len(l.strip()) > 8]
+    print("  台账有效行: %d" % len(rows))
+    if len(rows) < 5:
+        F("台账只有 %d 行，少于 5 行——台账不可信" % len(rows))
+    # 台账声称的检查器数量必须与 tools/ 实际 py 数一致
+    # 只认「当前实测」那一行；历史批次里的「3 个检查器」是当时事实，不回改。
+    m = re.search(r"当前实测[：:][^\n]*?(\d+)\s*个检查器", txt)
+    if m:
+        declared = int(m.group(1))
+        real = len([f for f in os.listdir(os.path.join(ROOT, "tools"))
+                    if f.endswith(".py") and f != "intake.py"])
+        print("  台账称检查器 %d 个 / tools 实际 %d 个 py" % (declared, real))
+        if declared != real:
+            F("检查器数量不符：台账 %d，实际 %d" % (declared, real))
+    else:
+        F("intake-log 没有「当前实测…N 个检查器」声明")
 
 
+# ---------- 6. 章程结构（判段落，不判关键词） ----------
 def check_autonomy():
-    print("\n=== 自治章程 ===")
+    print("\n=== 自治章程结构 ===")
     p = os.path.join(ROOT, "90-meta", "AUTONOMY.md")
     if not os.path.isfile(p):
-        F("AUTONOMY.md 缺失——自治没有章程，等于没有边界")
+        F("AUTONOMY.md 缺失——自治没有章程")
         return
-    txt = open(p, encoding="utf-8").read()
-    need = ["绿区", "黄区", "红区", "自证", "回滚"]
-    miss = [k for k in need if k not in txt]
-    if miss:
-        F("AUTONOMY.md 缺关键段: " + " / ".join(miss))
+    txt = read(p)
+    miss = [s for s in AUTONOMY_SECTIONS if s not in txt]
+    for s in miss:
+        F("章程缺段: " + s)
+    # 红区条目数
+    red_start = txt.find("红区 · 必须停下来问")
+    red_end = txt.find("两层矩阵冲突时", red_start) if red_start >= 0 else -1
+    if red_start >= 0 and red_end > red_start:
+        block = txt[red_start:red_end]
+        rows = [l for l in block.splitlines()
+                if l.strip().startswith("|") and "---" not in l
+                and "动作" not in l and len(l.strip()) > 10]
+        print("  红区条目: %d（要求 ≥%d）" % (len(rows), RED_ZONE_MIN_ROWS))
+        if len(rows) < RED_ZONE_MIN_ROWS:
+            F("红区只有 %d 条，少于 %d——红区被削过" % (len(rows), RED_ZONE_MIN_ROWS))
     else:
-        print("  三色分区 / 自证 / 回滚 齐备")
+        F("定位不到红区段落，无法计数")
+    if not miss:
+        print("  %d 个必需段落齐备" % len(AUTONOMY_SECTIONS))
 
 
-def fix_index():
-    p = os.path.join(ROOT, "INDEX.md")
+# ---------- 7. 检查器自身在不在区里 ----------
+def check_governance_covers_tools():
+    print("\n=== 检查器受管辖 ===")
+    p = os.path.join(ROOT, "90-meta", "AUTONOMY.md")
     if not os.path.isfile(p):
         return
-    txt = open(p, encoding="utf-8").read()
-    rf, rm = count_files(), len(walk_md())
-    new = re.sub(r"(\d+)(\s*个文件（\s*)(\d+)(\s*份\s*md）)",
-                 lambda m: "%d%s%d%s" % (rf, m.group(2), rm, m.group(4)), txt, count=1)
-    if new != txt:
-        open(p, "w", encoding="utf-8").write(new)
-        print("\n[fixed] INDEX.md 数字已改为 %d 文件 / %d md" % (rf, rm))
+    txt = read(p)
+    red_start = txt.find("红区 · 必须停下来问")
+    red_end = txt.find("两层矩阵冲突时", red_start) if red_start >= 0 else -1
+    if red_start < 0 or red_end <= red_start:
+        F("定位不到红区块，无法判断检查器是否受管辖")
+        return
+    red = txt[red_start:red_end]
+    need = ["检查脚本", "deleted-files.txt", "AUTONOMY.md"]
+    miss = [n for n in need if n not in red]
+    for m in miss:
+        F("红区块里没有「%s」——检查器能改自己" % m)
+    if not miss:
+        print("  检查脚本 / deleted-files.txt / AUTONOMY.md 三项均在红区块内")
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--fix-index", action="store_true")
-    args = ap.parse_args()
-
     print("selfcheck · %s" % ROOT)
-    check_structure()
-    check_empty()
-    check_readme_per_dir()
-    check_index_numbers()
-    check_intake_log()
-    check_autonomy()
-
-    if args.fix_index:
-        fix_index()
+    checks = [check_structure, check_empty, check_readme_per_dir, check_numbers,
+              check_intake, check_autonomy, check_governance_covers_tools]
+    for c in checks:
+        c()
 
     print("\n=== 结果 ===")
     for w in warns:
@@ -189,7 +264,7 @@ def main():
     for f in fails:
         print("  FAIL " + f)
     if not fails:
-        print("  PASS %d 项检查通过，%d 条提示" % (6, len(warns)))
+        print("  PASS %d 项检查通过，%d 条提示" % (len(checks), len(warns)))
         return 0
     print("  %d 项不通过" % len(fails))
     return 1
