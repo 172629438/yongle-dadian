@@ -128,12 +128,12 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 160 | 2026-12-13 |
+| 文件总数 | 161 | 2026-12-13 |
 | md | 138 | 2026-12-13 |
-| py | 11 | 2026-12-13 |
-| tools/ 下检查器 | 8（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / fix_counts） | 2026-12-13 |
+| py | 12 | 2026-12-13 |
+| tools/ 下检查器 | 9（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / fix_counts / check_cutlist） | 2026-12-13 |
 
-当前实测：138 个 md / 160 文件 / 8 个检查器。
+当前实测：138 个 md / 161 文件 / 9 个检查器。
 
 **变更留痕（黄区改台账数字必写）**：2026-12-13 md 130→126、检查器 3→6、文件数 137→145。因 12-11 后陆续新增（含本轮自治机制文件），本轮独立复核指出台账与实测不符。改前值 130 / 3 / 137，实测值 126 / 6 / 145。
 
