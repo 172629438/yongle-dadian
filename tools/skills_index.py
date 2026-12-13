@@ -70,9 +70,9 @@ def main():
     c = Counter(r[2] for r in rows)
 
     lines = [
-        "<!-- 本文件为生成物 · 2026-12-14。由 tools/skills_index.py 从 523 个 SKILL.md 的 frontmatter 生成，不手改。 -->",
+        "<!-- 本文件为生成物 · 2026-12-14。由 tools/skills_index.py 从各技能 SKILL.md 的 frontmatter 生成，不手改。 -->",
         "",
-        "# 技能总表 · 523 个",
+        f"# 技能总表 · {len(rows)} 个",
         "",
         f"> 生成时间：2026-12-14 · 全部 {len(rows)} 个技能 · 一句话取自各 SKILL.md 的 description",
         ">",

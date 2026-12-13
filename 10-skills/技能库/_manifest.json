@@ -17,8 +17,8 @@
  ],
  "summary": {
   "skill_names": 523,
-  "mains": 523,
-  "variants": 76,
+  "mains": 994,
+  "variants": 79,
   "duplicate_same_content": 57,
   "total_files": 16645,
   "total_mb": 253.0,
@@ -74,6 +74,42 @@
    "variants": []
   },
   {
+   "name": "acquire-codebase-knowledge",
+   "source": "awesome-copilot",
+   "files": 11,
+   "bytes": 52068,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "acreadiness-assess",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 15210,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "acreadiness-generate-instructions",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8450,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "acreadiness-policy",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3788,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "active-directory-recon-authenticated-linux",
    "source": "archive",
    "files": 2,
@@ -83,11 +119,74 @@
    "variants": []
   },
   {
+   "name": "activity-log",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3870,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ad-campaign-analyzer",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13907,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "adaptive-reasoning",
    "source": "hana-home",
    "files": 1,
    "bytes": 2848,
    "skill_md_sha256": "cf03cb71265413cc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "add-educational-comments",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6235,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "adobe-after-effects-integrations",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 38375,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "adobe-after-effects-scripting",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 38006,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "adobe-illustrator-integrations",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 40711,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "adobe-illustrator-scripting",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 43655,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -119,6 +218,15 @@
    "variants": []
   },
   {
+   "name": "agent-architecture",
+   "source": "awesome-copilot",
+   "files": 16,
+   "bytes": 168445,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "agent-browser",
    "source": "archive",
    "files": 1,
@@ -137,11 +245,29 @@
    "variants": []
   },
   {
+   "name": "agent-governance",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 18543,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "agent-memory",
    "source": "hana-home",
    "files": 1,
    "bytes": 25757,
    "skill_md_sha256": "ff258c525bb195e6",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-owasp-compliance",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 16561,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -155,11 +281,38 @@
    "variants": []
   },
   {
+   "name": "agent-skill-stack",
+   "source": "awesome-copilot",
+   "files": 11,
+   "bytes": 68142,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agent-supply-chain",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10732,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "agent-video-production",
    "source": "hana-home",
    "files": 1,
    "bytes": 15727,
    "skill_md_sha256": "2d2ea9371b1193f7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "agentic-eval",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5940,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -178,6 +331,24 @@
    "files": 1,
    "bytes": 5674,
    "skill_md_sha256": "90c6f825c3526407",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ai-prompt-engineering-safety-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10167,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ai-ready",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1457,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -241,6 +412,15 @@
    ]
   },
   {
+   "name": "anti-ui-slop",
+   "source": "awesome-copilot",
+   "files": 14,
+   "bytes": 24978,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "antigravity-artifacts",
    "source": "hana-home",
    "files": 1,
@@ -262,6 +442,33 @@
    "files": 1,
    "bytes": 9833,
    "skill_md_sha256": "844c84fadaeb908d",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "api-breaking-change-detector",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6741,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "appinsights-instrumentation",
+   "source": "awesome-copilot",
+   "files": 8,
+   "bytes": 11755,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "apple-appstore-reviewer",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14375,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -293,6 +500,15 @@
    "variants": []
   },
   {
+   "name": "arch-linux-triage",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 930,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "archify",
    "source": "hana-home",
    "files": 217,
@@ -302,11 +518,137 @@
    "variants": []
   },
   {
+   "name": "architecture-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13358,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arduino-azure-iot-edge-integration",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 8418,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-ai-provider-integration",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 16568,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-annotation",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 16941,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-dataset",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 21579,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-evaluator",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 38464,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-experiment",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 24765,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-instrumentation",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 29557,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-link",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 6576,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-prompt-optimization",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 25342,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "arize-trace",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 29634,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "article-writing",
    "source": "hana-home",
    "files": 1,
    "bytes": 2645,
    "skill_md_sha256": "99efaa5fc7d1bae3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aspire",
+   "source": "awesome-copilot",
+   "files": 10,
+   "bytes": 82318,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aspnet-minimal-api-openapi",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1754,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "audit-integrity",
+   "source": "awesome-copilot",
+   "files": 8,
+   "bytes": 18514,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -329,11 +671,202 @@
    "variants": []
   },
   {
+   "name": "automate-this",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12463,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "autoresearch",
    "source": "hana-home",
    "files": 1,
    "bytes": 7294,
    "skill_md_sha256": "8ca61c8d347d2134",
+   "also_at": [],
+   "variants": [
+    "awesome-copilot"
+   ]
+  },
+  {
+   "name": "aws-cdk-python-setup",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2621,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aws-cloudwatch-investigation",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10587,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aws-cost-optimize",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8256,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aws-resource-health-diagnose",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7014,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aws-resource-query",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 22097,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "aws-well-architected-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7622,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "az-cost-optimize",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12974,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-architecture-autopilot",
+   "source": "awesome-copilot",
+   "files": 18,
+   "bytes": 2994470,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-container-registry-cli",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 32532,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-deployment-preflight",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 32227,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-developer-cli",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 31942,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-devops-cli",
+   "source": "awesome-copilot",
+   "files": 9,
+   "bytes": 60027,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-logic-apps-standard-cli",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 79135,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-pricing",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 25409,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-resource-health-diagnose",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11501,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-resource-visualizer",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 11820,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-role-selector",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 2061,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-smart-city-iot-solution-builder",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 6812,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-static-web-apps",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9499,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "azure-well-architected-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10158,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -365,6 +898,24 @@
    "variants": []
   },
   {
+   "name": "batch-files",
+   "source": "awesome-copilot",
+   "files": 10,
+   "bytes": 214841,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "batch-script-progress",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 32403,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "bdi-mental-states",
    "source": "hana-home",
    "files": 5,
@@ -383,11 +934,47 @@
    "variants": []
   },
   {
+   "name": "bench-read",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3234,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "bigquery-pipeline-audit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5003,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "bilibili-learner",
    "source": "hana-home",
    "files": 4,
    "bytes": 14764,
    "skill_md_sha256": "f205be268236df78",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "boost-prompt",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1413,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "brag-sheet",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11976,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -446,6 +1033,60 @@
    "variants": []
   },
   {
+   "name": "breakdown-epic-arch",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2846,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "breakdown-epic-pm",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2297,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "breakdown-feature-implementation",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4837,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "breakdown-feature-prd",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2479,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "breakdown-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15050,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "breakdown-test",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14962,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "browser-act",
    "source": "archive",
    "files": 1,
@@ -469,6 +1110,33 @@
    "files": 1,
    "bytes": 12890,
    "skill_md_sha256": "f0c10c5b2bfb297c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "bug-receipt",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 18281,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "bug-reproduction-brief",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2958,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "build-evidence-map",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 31302,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -498,6 +1166,24 @@
    "variants": []
   },
   {
+   "name": "caption-qa",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8394,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "centos-linux-triage",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 959,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "character-creator",
    "source": "hana-home",
    "files": 4,
@@ -512,6 +1198,15 @@
    "files": 13,
    "bytes": 179556,
    "skill_md_sha256": "91e79c16df78085f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "chrome-devtools",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4145,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -552,6 +1247,24 @@
    "variants": []
   },
   {
+   "name": "cli-mastery",
+   "source": "awesome-copilot",
+   "files": 11,
+   "bytes": 18641,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "cloud-design-patterns",
+   "source": "awesome-copilot",
+   "files": 10,
+   "bytes": 35030,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "cnki-vip-reader",
    "source": "hana-home",
    "files": 7,
@@ -575,6 +1288,15 @@
    "files": 1,
    "bytes": 7574,
    "skill_md_sha256": "732207b314209223",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "code-exemplars-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6710,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -615,6 +1337,15 @@
    "variants": []
   },
   {
+   "name": "code-tour",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 59482,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "codebase-design",
    "source": "hana-home",
    "files": 3,
@@ -624,11 +1355,29 @@
    "variants": []
   },
   {
+   "name": "codebase-memory-mcp",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7107,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "codebase-navigator",
    "source": "hana-home",
    "files": 1,
    "bytes": 9287,
    "skill_md_sha256": "a4023dafd65e156c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "codeql",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 65486,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -651,11 +1400,38 @@
    "variants": []
   },
   {
+   "name": "comment-code-generate-a-tutorial",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1389,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "commit-message-storyteller",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 9370,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "company-research-method",
    "source": "hana-home",
    "files": 1,
    "bytes": 3851,
    "skill_md_sha256": "791339edb462a550",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "competitor-ad-intelligence",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13046,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -674,6 +1450,33 @@
    "files": 1,
    "bytes": 4405,
    "skill_md_sha256": "73568472a524b640",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "containerize-aspnet-framework",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 20825,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "containerize-aspnetcore",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15970,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "content-management-systems",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 8610,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -714,11 +1517,137 @@
    "variants": []
   },
   {
+   "name": "context-map",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1146,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "context-optimization",
    "source": "hana-home",
    "files": 3,
    "bytes": 45786,
    "skill_md_sha256": "333ac6c2ddf29628",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "conventional-branch",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5418,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "conventional-commit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2648,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "convert-excel-to-md",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 23663,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "convert-pdf-to-md",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 21158,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "convert-plaintext-to-md",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11400,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "convert-word-to-md",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 19654,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-cli-quickstart",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 29776,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-instructions-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14783,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-pr-autopilot",
+   "source": "awesome-copilot",
+   "files": 24,
+   "bytes": 143283,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-sdk",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 25732,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-spaces",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8726,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-studio-agent-review",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 565615,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "copilot-usage-metrics",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 5051,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -737,6 +1666,177 @@
    "variants": [
     "dsh-home"
    ]
+  },
+  {
+   "name": "cosmosdb-datamodeling",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 47868,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-agentsmd",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7859,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-architectural-decision-record",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3061,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-github-action-workflow-specification",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7660,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-github-issue-feature-from-specification",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 912,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-github-issues-feature-from-implementation-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 945,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-github-issues-for-unmet-specification-requirements",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1275,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-implementation-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8366,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-llms",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7323,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-quarkus-project",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 11439,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-readme",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1331,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-specification",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5510,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-spring-boot-java-project",
+   "source": "awesome-copilot",
+   "files": 13,
+   "bytes": 32723,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-spring-boot-kotlin-project",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4180,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-technical-spike",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6578,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "create-tldr-page",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6331,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "creating-oracle-to-postgres-master-migration-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3457,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "creating-oracle-to-postgres-migration-bug-report",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 4724,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "creating-oracle-to-postgres-migration-integration-tests",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4318,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
   },
   {
    "name": "creative-thinking-for-research",
@@ -766,11 +1866,65 @@
    "variants": []
   },
   {
+   "name": "csharp-async",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1862,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "csharp-developer",
    "source": "hana-home",
    "files": 6,
    "bytes": 61055,
    "skill_md_sha256": "0fce50b80e633b6c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "csharp-docs",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4082,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "csharp-mstest",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13856,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "csharp-nunit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2843,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "csharp-tunit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5145,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "csharp-xunit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2707,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -967,6 +2121,42 @@
    ]
   },
   {
+   "name": "cypress-flake-fixer",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 49474,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "d365-solution-blueprint",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 35004,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "daily-focus-board",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 114683,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "daily-prep",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8626,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "daily-report",
    "source": "archive",
    "files": 1,
@@ -990,6 +2180,15 @@
    "files": 1,
    "bytes": 4590,
    "skill_md_sha256": "8415fe488815e648",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "data-breach-blast-radius",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 85873,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1021,11 +2220,65 @@
    "variants": []
   },
   {
+   "name": "datanalysis-credit-risk",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 86604,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "datav-dashboard",
    "source": "hana-home",
    "files": 1,
    "bytes": 21929,
    "skill_md_sha256": "d84fe2bafbc471f7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dataverse-python-advanced-patterns",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1177,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dataverse-python-production-code",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3670,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dataverse-python-quickstart",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 652,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dataverse-python-usecase-builder",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6753,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "debian-linux-triage",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 961,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1044,6 +2297,15 @@
    "files": 34,
    "bytes": 215606,
    "skill_md_sha256": "1bb1fbd81e003629",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "declarative-agents",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4710,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1093,6 +2355,15 @@
    "variants": []
   },
   {
+   "name": "dependabot",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 36143,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "dependency-audit",
    "source": "hana-home",
    "files": 1,
@@ -1129,11 +2400,38 @@
    "variants": []
   },
   {
+   "name": "desk-journal",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2583,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "desk-open",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3547,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "dev-environment",
    "source": "hana-home",
    "files": 1,
    "bytes": 3544,
    "skill_md_sha256": "40c2d7428457c61c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "devops-rollout-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3994,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1152,6 +2450,24 @@
    "files": 7,
    "bytes": 74522,
    "skill_md_sha256": "a64fc8d56a2789ac",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "diagnose",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4442,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "diagnose-ci-gate",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 15573,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1201,6 +2517,15 @@
    "variants": []
   },
   {
+   "name": "doc-and-modernize",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 71980,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "docker-deploy",
    "source": "hana-home",
    "files": 1,
@@ -1219,11 +2544,29 @@
    "variants": []
   },
   {
+   "name": "docs-sync-audit",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 37451,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "documentation-and-adrs",
    "source": "hana-home",
    "files": 1,
    "bytes": 9024,
    "skill_md_sha256": "927a09c2c8810888",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "documentation-writer",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2748,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1237,11 +2580,83 @@
    "variants": []
   },
   {
+   "name": "dotnet-best-practices",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3230,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dotnet-design-pattern-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3284,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dotnet-mcp-builder",
+   "source": "awesome-copilot",
+   "files": 14,
+   "bytes": 94638,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dotnet-timezone",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 12840,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "dotnet-upgrade",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7074,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "doublecheck",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 18617,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "doubt-driven-development",
    "source": "hana-home",
    "files": 1,
    "bytes": 17602,
    "skill_md_sha256": "0b76ce3ed148dcb5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "draw-io-diagram-generator",
+   "source": "awesome-copilot",
+   "files": 13,
+   "bytes": 136174,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "drawio",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 15424,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1291,11 +2706,65 @@
    "variants": []
   },
   {
+   "name": "editorconfig",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4169,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "edu-game-design",
    "source": "hana-home",
    "files": 1,
    "bytes": 8345,
    "skill_md_sha256": "e1fca66bf54185f9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ef-core",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2677,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "efcore-d2-db-diagram",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 12489,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "em-dash",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9668,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "email-drafter",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4603,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "embedding-anisotropy-check",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 17468,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1334,6 +2803,15 @@
    ]
   },
   {
+   "name": "entra-agent-user",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9306,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "ess-calculator",
    "source": "hana-home",
    "files": 6,
@@ -1361,11 +2839,38 @@
    "variants": []
   },
   {
+   "name": "eval-driven-dev",
+   "source": "awesome-copilot",
+   "files": 19,
+   "bytes": 169241,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "evaluation",
    "source": "hana-home",
    "files": 3,
    "bytes": 49689,
    "skill_md_sha256": "2c1532645ab9c0d8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "exam-ready",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3954,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "excalidraw-diagram-generator",
+   "source": "awesome-copilot",
+   "files": 16,
+   "bytes": 144659,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1379,6 +2884,24 @@
    "variants": []
   },
   {
+   "name": "eyeball",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 35041,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "fabric-lakehouse",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 11400,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "fea",
    "source": "hana-home",
    "files": 5,
@@ -1388,11 +2911,29 @@
    "variants": []
   },
   {
+   "name": "fedora-linux-triage",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 920,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "filesystem-context",
    "source": "hana-home",
    "files": 3,
    "bytes": 50445,
    "skill_md_sha256": "af45ba25ec704748",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "finalize-agent-prompt",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 897,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1442,6 +2983,114 @@
    "variants": []
   },
   {
+   "name": "finnish-humanizer",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 24521,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "first-ask",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1576,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-apps-canvas-edit",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 29666,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-apps-canvas-mcp",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12798,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-apps-canvas-read",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14253,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-apps-canvas-ship",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 23424,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-automate-build",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 88678,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-automate-debug",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 38879,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-automate-governance",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15895,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-automate-mcp",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 68895,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "flowstudio-power-automate-monitoring",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14698,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "fluentui-blazor",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 25702,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "flutter-dev",
    "source": "archive",
    "files": 13,
@@ -1451,11 +3100,92 @@
    "variants": []
   },
   {
+   "name": "folder-structure-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13880,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "foundry-agent-sync",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8422,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "foundry-agentic-loop",
+   "source": "awesome-copilot",
+   "files": 55,
+   "bytes": 361041,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "foundry-hosted-agent-copilotkit",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 45020,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "freecad-scripts",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 68459,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "fresh-reader",
    "source": "hana-home",
    "files": 1,
    "bytes": 3896,
    "skill_md_sha256": "0a78617e64b7c53a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "from-the-other-side-anitta",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3995,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "from-the-other-side-quinn",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2778,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "from-the-other-side-vega",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3592,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "from-the-other-side-wiggins",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3921,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1503,11 +3233,101 @@
    "variants": []
   },
   {
+   "name": "game-engine",
+   "source": "awesome-copilot",
+   "files": 15,
+   "bytes": 359961,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "gcode",
    "source": "hana-home",
    "files": 3,
    "bytes": 10931,
    "skill_md_sha256": "c48d2e3fe7c2249b",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gdpr-compliant",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 30320,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gem-devops-guidelines",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4687,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gen-specs-as-issues",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5870,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "generate-custom-instructions-from-codebase",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8670,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "generate-image",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3849,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "geofeed-tuner",
+   "source": "awesome-copilot",
+   "files": 8,
+   "bytes": 527902,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gh-attach",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2115,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "git-commit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8575,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "git-flow-branch-creator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10417,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1521,6 +3341,69 @@
    "variants": []
   },
   {
+   "name": "github-actions-efficiency",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 11107,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-actions-hardening",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 23885,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-actions-runtime-upgrade-conventions",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2887,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-codespaces-efficiency",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 7277,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-copilot-starter",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15773,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-issues",
+   "source": "awesome-copilot",
+   "files": 11,
+   "bytes": 54153,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "github-release",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 20211,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "github-repo-workflow",
    "source": "hana-home",
    "files": 1,
@@ -1530,11 +3413,38 @@
    "variants": []
   },
   {
+   "name": "gitmoji",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 11953,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "glassmorphism",
    "source": "hana-home",
    "files": 1,
    "bytes": 3902,
    "skill_md_sha256": "b22cfe28022037cc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "globestudio",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 69790,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "go-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7115,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1593,6 +3503,15 @@
    "variants": []
   },
   {
+   "name": "gsap-framer-scroll-animation",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 42753,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "gsap-performance",
    "source": "archive",
    "files": 1,
@@ -1607,6 +3526,105 @@
    "files": 1,
    "bytes": 2405,
    "skill_md_sha256": "13759b3a5e68657e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-0-to-1-launch",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12885,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-ai-gtm",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 21378,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-board-and-investor-communication",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 18769,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-developer-ecosystem",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9307,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-enterprise-account-planning",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15783,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-enterprise-onboarding",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14423,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-operating-cadence",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 16147,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-partnership-architecture",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15975,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-positioning-strategy",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14272,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-product-led-growth",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12688,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "gtm-technical-product-pricing",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13108,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -1737,7 +3755,9 @@
    "bytes": 11660,
    "skill_md_sha256": "303bc686133ccb56",
    "also_at": [],
-   "variants": []
+   "variants": [
+    "awesome-copilot"
+   ]
   },
   {
    "name": "hosted-agents",
@@ -2242,11 +4262,56 @@
    "variants": []
   },
   {
+   "name": "image-annotations",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 23906,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "image-manipulation-image-magick",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6963,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "impediment-prioritization",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 15025,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "import-infrastructure-as-code",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 18742,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "improve-codebase-architecture",
    "source": "hana-home",
    "files": 2,
    "bytes": 12319,
    "skill_md_sha256": "e2b614c30df117fc",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "incident-postmortem",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 17519,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2269,11 +4334,38 @@
    "variants": []
   },
   {
+   "name": "ingress-nginx-security-backport",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 27853,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "inspiration-deck-workshop",
    "source": "archive",
    "files": 198,
    "bytes": 527322,
    "skill_md_sha256": "2cb1be6fc3001cc8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "integrate-context-matic",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6311,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "intent-drift",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 18188,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2305,6 +4397,159 @@
    "variants": []
   },
   {
+   "name": "issue-fields-migration",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 33249,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-add-graalvm-native-image-support",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 31986,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-debugging",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 10188,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-development",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 27667,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-diagnostics",
+   "source": "awesome-copilot",
+   "files": 9,
+   "bytes": 26016,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-docs",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2087,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-helidon",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 18124,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-hibernate-jpa",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 43404,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-junit",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 20859,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 21098,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-refactoring-extract-method",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4891,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-refactoring-remove-parameter",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4594,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-springboot",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 37632,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-testcontainers",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 18218,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "java-upgrade",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 53251,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "javascript-typescript-jest",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2235,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "javax-to-jakarta-migration",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4875,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "journal-figures",
    "source": "hana-home",
    "files": 1,
@@ -2332,11 +4577,38 @@
    "variants": []
   },
   {
+   "name": "kotlin-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10848,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "kotlin-springboot",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4406,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "landify",
    "source": "archive",
    "files": 3,
    "bytes": 21210,
    "skill_md_sha256": "905fae5a561ce5e8",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "landing-page-conversion-audit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7379,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2359,6 +4631,15 @@
    "variants": []
   },
   {
+   "name": "latchshot-page-capture",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 23776,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "latent-briefing",
    "source": "hana-home",
    "files": 2,
@@ -2377,11 +4658,47 @@
    "variants": []
   },
   {
+   "name": "lean-comments",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 21330,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "legacy-circuit-mockups",
+   "source": "awesome-copilot",
+   "files": 21,
+   "bytes": 149149,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "legacy-game-site-scraping",
    "source": "hana-home",
    "files": 4,
    "bytes": 31813,
    "skill_md_sha256": "781500a26443ebbb",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "lightweight-charts-react-components",
+   "source": "awesome-copilot",
+   "files": 11,
+   "bytes": 101133,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "linkedin-post-formatter",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 8672,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2434,6 +4751,15 @@
    "files": 1,
    "bytes": 3986,
    "skill_md_sha256": "63eb6beb4712ee4f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "logicapps-custom-code-net10-migration",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 98046,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2492,6 +4818,15 @@
    "variants": []
   },
   {
+   "name": "lsp-setup",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 18586,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "lu-xun-perspective",
    "source": "hana-home",
    "files": 10,
@@ -2501,11 +4836,65 @@
    "variants": []
   },
   {
+   "name": "macos-golden-gate-design",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 39244,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "make-blog-post",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 37203,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "make-repo-contribution",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 8097,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "markdown-to-html",
+   "source": "awesome-copilot",
+   "files": 16,
+   "bytes": 115700,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "markdown-to-word-mermaid",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 64741,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "markitdown",
    "source": "archive",
    "files": 4,
    "bytes": 5181,
    "skill_md_sha256": "8021f8522636e860",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "markstream-install",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 8419,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2544,6 +4933,96 @@
    ]
   },
   {
+   "name": "mcp-cli",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2539,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-copilot-studio-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4258,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-create-adaptive-cards",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12541,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-create-declarative-agent",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8144,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-deploy-manage-agents",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9883,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-implementation-security-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 20873,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-release-qa",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7186,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mcp-security-audit",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14694,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "md-to-docx",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 17666,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "meeting-minutes",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7894,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "megasearch",
    "source": "archive",
    "files": 1,
@@ -2553,11 +5032,29 @@
    "variants": []
   },
   {
+   "name": "memory-merger",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3889,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "memory-systems",
    "source": "hana-home",
    "files": 3,
    "bytes": 57376,
    "skill_md_sha256": "5e30a76f021425db",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mentoring-juniors",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14060,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2576,6 +5073,87 @@
    "files": 1,
    "bytes": 9124,
    "skill_md_sha256": "332c21adf7e24cc4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "microsoft-agent-framework",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 5922,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "microsoft-code-reference",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4203,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "microsoft-docs",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5710,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "microsoft-skill-creator",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 16421,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "microsoft-store-publisher",
+   "source": "awesome-copilot",
+   "files": 13,
+   "bytes": 94470,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "migrating-oracle-to-postgres-data-access-code",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8089,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "migrating-oracle-to-postgres-stored-procedures",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3151,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "minecraft-plugin-development",
+   "source": "awesome-copilot",
+   "files": 9,
+   "bytes": 52130,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mini-context-graph",
+   "source": "awesome-copilot",
+   "files": 15,
+   "bytes": 75618,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2634,6 +5212,15 @@
    "variants": []
   },
   {
+   "name": "mkdocs-translations",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4301,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "mmx-cli",
    "source": "archive",
    "files": 1,
@@ -2652,6 +5239,24 @@
    "variants": []
   },
   {
+   "name": "msgraph-sdk",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 31058,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "msstore-cli",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 16293,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "multi-agent-patterns",
    "source": "hana-home",
    "files": 3,
@@ -2666,6 +5271,69 @@
    "files": 1,
    "bytes": 4448,
    "skill_md_sha256": "4b54ccc92ef612b5",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "multi-stage-dockerfile",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2314,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mvvm-toolkit",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 51619,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mvvm-toolkit-di",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 17553,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "mvvm-toolkit-messenger",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 15900,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "namecheap",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 42287,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "nano-banana-pro-openrouter",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 9767,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "napkin",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 106783,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -2711,6 +5379,42 @@
    "variants": [
     "archive"
    ]
+  },
+  {
+   "name": "next-intl-add-language",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 750,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "noob-mode",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 45243,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "npm-trusted-publishing",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5220,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "nuget-manager",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3418,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
   },
   {
    "name": "nuwa",
@@ -3294,11 +5998,65 @@
    "variants": []
   },
   {
+   "name": "on-device-delegate",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 24209,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "onboard-context-matic",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13517,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "oo-component-documentation",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 12247,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "openapi-to-application-code",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4744,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "openapi-to-application-java-spring-boot",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11167,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "ops-alert-report",
    "source": "hana-home",
    "files": 4,
    "bytes": 40652,
    "skill_md_sha256": "b6ae1ec366071c8a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "optimize-simplicite-logs",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 12518,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3357,11 +6115,173 @@
    "variants": []
   },
   {
+   "name": "pdftk-server",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 29189,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "penpot-uiux-design",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 50615,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "perf-optimizer",
    "source": "hana-home",
    "files": 1,
    "bytes": 5292,
    "skill_md_sha256": "8089025b08c318e4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "performance-review-writer",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8850,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pester-migration",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 33946,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pester-should-migration",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 17488,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "phoenix-cli",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 51823,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "phoenix-evals",
+   "source": "awesome-copilot",
+   "files": 35,
+   "bytes": 92636,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "phoenix-tracing",
+   "source": "awesome-copilot",
+   "files": 32,
+   "bytes": 87212,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "php-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10897,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pinecone-rag",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9669,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "planning-oracle-to-postgres-migration-integration-testing",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2685,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "plantuml-ascii",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6096,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "playwright-automation-fill-in-form",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 650,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "playwright-explore-website",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 681,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "playwright-generate-test",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 877,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "poka-yoke",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 79506,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "polytype-middleware",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12519,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ponder",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 139830,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3398,6 +6318,105 @@
    "files": 1,
    "bytes": 2800,
    "skill_md_sha256": "2841d63b61c8e55f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "postgresql-code-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7439,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "postgresql-optimization",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11758,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-apps-code-app-scaffold",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7190,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-bi-dax-optimization",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5558,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-bi-model-design-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11348,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-bi-performance-troubleshooting",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10504,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-bi-report-design-consultation",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 11727,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-platform-alm-review",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 394070,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-platform-architect",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14436,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "power-platform-mcp-connector-suite",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6383,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "powerbi-modeling",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 28508,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3474,6 +6493,60 @@
    "variants": []
   },
   {
+   "name": "pr-address-feedback",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10671,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pr-artifact-explorer",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6973,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pr-dashboard",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 27861,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pr-screenshots",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4924,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "prd",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4307,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "premium-frontend-ui",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7188,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "presentation-builder",
    "source": "archive",
    "files": 1,
@@ -3519,6 +6592,15 @@
    "variants": []
   },
   {
+   "name": "project-workflow-analysis-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10879,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "prompt-injection-review",
    "source": "archive",
    "files": 2,
@@ -3533,6 +6615,17 @@
    "files": 1,
    "bytes": 6809,
    "skill_md_sha256": "f21e163edd7f0301",
+   "also_at": [],
+   "variants": [
+    "awesome-copilot"
+   ]
+  },
+  {
+   "name": "protobuf-grpc-api-review",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 19149,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3551,6 +6644,33 @@
    "files": 3,
    "bytes": 22222,
    "skill_md_sha256": "d28c869661e0a794",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "publish-to-pages",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 26106,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "pytest-coverage",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1126,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "python-azure-iot-edge-modules",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 7839,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3582,6 +6702,141 @@
    "variants": []
   },
   {
+   "name": "python-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 8849,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "python-pypi-package-builder",
+   "source": "awesome-copilot",
+   "files": 11,
+   "bytes": 148514,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-clients-sdk",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3015,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-deployment-options",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3097,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-model-migration",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5514,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-monitoring",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 8024,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-performance-optimization",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 16294,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-scaling",
+   "source": "awesome-copilot",
+   "files": 9,
+   "bytes": 25988,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-search-quality",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 12015,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "qdrant-version-upgrade",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1937,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "quality-playbook",
+   "source": "awesome-copilot",
+   "files": 31,
+   "bytes": 788171,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "quarkus-application-development",
+   "source": "awesome-copilot",
+   "files": 7,
+   "bytes": 30212,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "quarkus-dev-services-and-testing",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5086,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "quarkus-native-and-container",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9374,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "quasi-coder",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15641,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "quiet-musing",
    "source": "hana-home",
    "files": 1,
@@ -3609,11 +6864,128 @@
    "variants": []
   },
   {
+   "name": "react-audit-grep-patterns",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 20324,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react-container-presentation-component",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 10736,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "react-native-dev",
    "source": "archive",
    "files": 12,
    "bytes": 85824,
    "skill_md_sha256": "b8442f99f84080f9",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react18-batching-patterns",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 10929,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react18-dep-compatibility",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 10441,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react18-enzyme-to-rtl",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 17488,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react18-legacy-context",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 16753,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react18-lifecycle-patterns",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 17303,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react18-string-refs",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 8926,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react19-concurrent-patterns",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 25379,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react19-source-patterns",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 13148,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "react19-test-patterns",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3167,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "readme-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2914,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rebase-current-branch",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3714,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3636,6 +7008,33 @@
    "variants": []
   },
   {
+   "name": "refactor",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 16843,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "refactor-method-complexity-reduce",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4430,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "refactor-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2289,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "refactor-safely",
    "source": "hana-home",
    "files": 1,
@@ -3650,6 +7049,24 @@
    "files": 1,
    "bytes": 1704,
    "skill_md_sha256": "a8d962564ef35aaa",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "remember",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6530,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "remember-interactive-programming",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 882,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3672,6 +7089,24 @@
    "variants": []
   },
   {
+   "name": "repo-standardizer",
+   "source": "awesome-copilot",
+   "files": 22,
+   "bytes": 43763,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "repo-story-time",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6676,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "requesting-code-review",
    "source": "hana-home",
    "files": 2,
@@ -3690,11 +7125,29 @@
    "variants": []
   },
   {
+   "name": "resemble-detect",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 37956,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "resume-optimizer",
    "source": "hana-home",
    "files": 1,
    "bytes": 4059,
    "skill_md_sha256": "f8854209aa03c326",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "resx-source-generator-migration",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8881,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3827,6 +7280,33 @@
    ]
   },
   {
+   "name": "review-and-refactor",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 770,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "reviewing-oracle-to-postgres-migration",
+   "source": "awesome-copilot",
+   "files": 16,
+   "bytes": 62686,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rhino3d-scripts",
+   "source": "awesome-copilot",
+   "files": 5,
+   "bytes": 27661,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "rigor-guard",
    "source": "hana-home",
    "files": 1,
@@ -3863,11 +7343,101 @@
    "variants": []
   },
   {
+   "name": "roslyn-analyzers",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 52814,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "roundup",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10361,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "roundup-setup",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 19538,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ruby-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14824,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ruff-recursive-fix",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6193,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "rust-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12902,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "saas-scaffolder",
    "source": "hana-home",
    "files": 1,
    "bytes": 6372,
    "skill_md_sha256": "318102848701adf2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "salesforce-apex-quality",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7338,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "salesforce-component-standards",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9866,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "salesforce-flow-design",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7055,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sandbox-npm-install",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 9405,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3881,6 +7451,15 @@
    "variants": []
   },
   {
+   "name": "scaffolding-oracle-to-postgres-migration-test-project",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2762,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "scamper",
    "source": "archive",
    "files": 3,
@@ -3890,11 +7469,38 @@
    "variants": []
   },
   {
+   "name": "scout-issue",
+   "source": "awesome-copilot",
+   "files": 17,
+   "bytes": 78967,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "scoutqa-test",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13914,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "scrapling-official",
    "source": "hana-home",
    "files": 26,
    "bytes": 286361,
    "skill_md_sha256": "510b4f91e7bf13f4",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "screen-recording",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8067,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -3913,6 +7519,15 @@
    "files": 3,
    "bytes": 14116,
    "skill_md_sha256": "fa699d926b367202",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "secret-scanning",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 28779,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4006,6 +7621,15 @@
    ]
   },
   {
+   "name": "security-review",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 36631,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "security-usernames",
    "source": "hana-home",
    "files": 4,
@@ -4061,6 +7685,15 @@
    "files": 2,
    "bytes": 16058,
    "skill_md_sha256": "2f778ce483afbced",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "semantic-kernel",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 4322,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4381,11 +8014,29 @@
    "variants": []
   },
   {
+   "name": "server-side-conversion-tracking",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8170,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "session-resume",
    "source": "hana-home",
    "files": 1,
    "bytes": 7214,
    "skill_md_sha256": "2c3680ee22eb376a",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "setup-my-iq",
+   "source": "awesome-copilot",
+   "files": 8,
+   "bytes": 49071,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4417,6 +8068,33 @@
    "variants": []
   },
   {
+   "name": "shopify-review-triage",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 16644,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "shuffle-json-data",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4490,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "signal-write",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5346,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "six-hats",
    "source": "archive",
    "files": 3,
@@ -4444,6 +8122,15 @@
    "variants": []
   },
   {
+   "name": "skill-distribution-audit",
+   "source": "awesome-copilot",
+   "files": 38,
+   "bytes": 592185,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "skill-improver",
    "source": "hana-home",
    "files": 1,
@@ -4462,6 +8149,15 @@
    "variants": []
   },
   {
+   "name": "slang-shader-engineer",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 67764,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "slides",
    "source": "archive",
    "files": 6,
@@ -4471,11 +8167,29 @@
    "variants": []
   },
   {
+   "name": "snowflake-semanticview",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4411,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "source-driven-development",
    "source": "hana-home",
    "files": 1,
    "bytes": 8435,
    "skill_md_sha256": "98f743de378d0caa",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "speak-summary",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 12351,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4498,11 +8212,92 @@
    "variants": []
   },
   {
+   "name": "sponsor-finder",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12179,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "spring-boot-4-migration",
+   "source": "awesome-copilot",
+   "files": 12,
+   "bytes": 62159,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "spring-boot-testing",
+   "source": "awesome-copilot",
+   "files": 16,
+   "bytes": 81574,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "spring-observability",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 13739,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "spring-security",
+   "source": "awesome-copilot",
+   "files": 9,
+   "bytes": 22642,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sql-code-review",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8927,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sql-object-impact-analysis",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5723,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sql-optimization",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9255,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "sql-review",
    "source": "hana-home",
    "files": 1,
    "bytes": 9033,
    "skill_md_sha256": "cf957794a987cbf2",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "sql-server-table-reconciliation",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 19019,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4516,6 +8311,24 @@
    "variants": []
   },
   {
+   "name": "ssma-console",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7176,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "steno-mode",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4216,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "step-parts",
    "source": "hana-home",
    "files": 4,
@@ -4525,11 +8338,74 @@
    "variants": []
   },
   {
+   "name": "structured-autonomy-generate",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4129,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "structured-autonomy-implement",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1086,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "structured-autonomy-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 3034,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "subagent-driven-development",
    "source": "hana-home",
    "files": 4,
    "bytes": 8848,
    "skill_md_sha256": "9f6ac3c075e1ffb7",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "suggest-awesome-github-copilot-agents",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7940,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "suggest-awesome-github-copilot-instructions",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7639,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "suggest-awesome-github-copilot-skills",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8096,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "supabase-rls-policies",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 14083,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4548,6 +8424,24 @@
    "files": 3,
    "bytes": 12202,
    "skill_md_sha256": "4420daae60839eff",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "swift-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 17652,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "system-commandline-cli",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 10638,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4597,6 +8491,24 @@
    "variants": []
   },
   {
+   "name": "technical-job-search",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4823,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "technology-stack-blueprint-generator",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9844,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "template-replicator",
    "source": "hana-home",
    "files": 1,
@@ -4606,11 +8518,29 @@
    "variants": []
   },
   {
+   "name": "terraform-azurerm-set-diff-analyzer",
+   "source": "awesome-copilot",
+   "files": 6,
+   "bytes": 48303,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "test-driven-development",
    "source": "hana-home",
    "files": 1,
    "bytes": 4506,
    "skill_md_sha256": "3278bdb8af86944f",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "test-gap-audit",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 31016,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -4912,6 +8842,42 @@
    "variants": []
   },
   {
+   "name": "threat-model-analyst",
+   "source": "awesome-copilot",
+   "files": 17,
+   "bytes": 335008,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tiny-stepping",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1233,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tldr-prompt",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 12299,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tm7-threat-model",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 1126340,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "to-tickets",
    "source": "hana-home",
    "files": 1,
@@ -4966,11 +8932,74 @@
    "variants": []
   },
   {
+   "name": "transloadit-media-processing",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5122,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "triage",
    "source": "hana-home",
    "files": 3,
    "bytes": 20677,
    "skill_md_sha256": "7bdbabedc226625e",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "tugboat",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 13787,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "typescript-mcp-server-generator",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 18641,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "typespec-api-operations",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 9157,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "typespec-create-agent",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2946,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "typespec-create-api-plugin",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4050,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "ui-screenshots",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 7485,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -5027,6 +9056,69 @@
    "variants": []
   },
   {
+   "name": "unit-test-vue-pinia",
+   "source": "awesome-copilot",
+   "files": 2,
+   "bytes": 8925,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "update-avm-modules-in-bicep",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2279,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "update-implementation-plan",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6382,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "update-llms",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8420,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "update-markdown-file-index",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 2679,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "update-specification",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5605,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "upstash-redis",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 6936,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "urdf",
    "source": "hana-home",
    "files": 9,
@@ -5061,11 +9153,47 @@
    "variants": []
   },
   {
+   "name": "v-development",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5568,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "vardoger-analyze",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5630,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "vcpkg",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 21261,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "verification-before-completion",
    "source": "hana-home",
    "files": 1,
    "bytes": 4154,
    "skill_md_sha256": "8e8cd60b6f00c5ca",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "verify-agent-action",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8218,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -5097,6 +9225,24 @@
    "variants": []
   },
   {
+   "name": "vscode-ext-commands",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1545,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "vscode-ext-localization",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 1473,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "wait-what",
    "source": "archive",
    "files": 1,
@@ -5124,11 +9270,56 @@
    "variants": []
   },
   {
+   "name": "web-design-reviewer",
+   "source": "awesome-copilot",
+   "files": 3,
+   "bytes": 24083,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "web-performance-investigation",
+   "source": "awesome-copilot",
+   "files": 4,
+   "bytes": 28527,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "web3d-delivery",
    "source": "hana-home",
    "files": 1,
    "bytes": 7586,
    "skill_md_sha256": "2d751a85039226a3",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "webapp-testing",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5418,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "webmcpify",
+   "source": "awesome-copilot",
+   "files": 25,
+   "bytes": 284549,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "what-context-needed",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 881,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -5160,11 +9351,29 @@
    "variants": []
   },
   {
+   "name": "winmd-api-search",
+   "source": "awesome-copilot",
+   "files": 9,
+   "bytes": 82387,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "winui-app",
    "source": "hana-home",
    "files": 15,
    "bytes": 56698,
    "skill_md_sha256": "bbdcd4a600b93d4c",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "winui3-migration-guide",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8961,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -5223,6 +9432,24 @@
    "variants": []
   },
   {
+   "name": "workiq-copilot",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 5539,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "workshop-create",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 4945,
+   "skill_md_sha256": "",
+   "also_at": [],
+   "variants": []
+  },
+  {
    "name": "world-model",
    "source": "hana-home",
    "files": 1,
@@ -5237,6 +9464,15 @@
    "files": 2,
    "bytes": 17837,
    "skill_md_sha256": "0c40882f7aed9be1",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "write-coding-standards-from-file",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 15378,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   },
@@ -5264,6 +9500,15 @@
    "files": 1,
    "bytes": 10351,
    "skill_md_sha256": "8ba4d3701f667ada",
+   "also_at": [],
+   "variants": []
+  },
+  {
+   "name": "x-twitter-scraper",
+   "source": "awesome-copilot",
+   "files": 1,
+   "bytes": 8736,
+   "skill_md_sha256": "",
    "also_at": [],
    "variants": []
   }

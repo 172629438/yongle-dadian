@@ -44,6 +44,42 @@
   "hardware": [],
   "evidence": []
  },
+ "acquire-codebase-knowledge": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "acreadiness-assess": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "acreadiness-generate-instructions": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "acreadiness-policy": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "active-directory-recon-authenticated-linux": {
   "level": "system",
   "python": [],
@@ -57,7 +93,70 @@
    "SKILL.md 安装语境/命令: netexec"
   ]
  },
+ "activity-log": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ad-campaign-analyzer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "adaptive-reasoning": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "add-educational-comments": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "adobe-after-effects-integrations": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "adobe-after-effects-scripting": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "adobe-illustrator-integrations": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "adobe-illustrator-scripting": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -93,6 +192,15 @@
   "hardware": [],
   "evidence": []
  },
+ "agent-architecture": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "agent-browser": {
   "level": "zero",
   "python": [],
@@ -111,6 +219,15 @@
   "hardware": [],
   "evidence": []
  },
+ "agent-governance": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "agent-memory": {
   "level": "zero",
   "python": [],
@@ -120,7 +237,42 @@
   "hardware": [],
   "evidence": []
  },
+ "agent-owasp-compliance": {
+  "level": "python",
+  "python": [
+   "agent-governance-toolkit"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: agent-governance-toolkit"
+  ]
+ },
  "agent-safety": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "agent-skill-stack": {
+  "level": "python",
+  "python": [
+   "inventory_skills"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: inventory_skills"
+  ]
+ },
+ "agent-supply-chain": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -141,6 +293,15 @@
   "evidence": [
    "SKILL.md 安装语境/命令: ffmpeg"
   ]
+ },
+ "agentic-eval": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "ai-image-prompts-skill": {
   "level": "node",
@@ -164,6 +325,24 @@
   ]
  },
  "ai-output-qa": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ai-prompt-engineering-safety-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ai-ready": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -225,6 +404,15 @@
    "SKILL.md 安装语境/命令: jadx"
   ]
  },
+ "anti-ui-slop": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "antigravity-artifacts": {
   "level": "zero",
   "python": [],
@@ -235,6 +423,33 @@
   "evidence": []
  },
  "api-and-interface-design": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "api-breaking-change-detector": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "appinsights-instrumentation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "apple-appstore-reviewer": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -270,6 +485,15 @@
   "hardware": [],
   "evidence": []
  },
+ "arch-linux-triage": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "archify": {
   "level": "node",
   "python": [],
@@ -289,7 +513,193 @@
    "package.json: simple-icons"
   ]
  },
+ "architecture-blueprint-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "arduino-azure-iot-edge-integration": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "arize-ai-provider-integration": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "ANTHROPIC",
+   "ANTHROPIC_API_KEY",
+   "ARIZE_API_KEY",
+   "AZURE_OPENAI_API_KEY",
+   "CURSOR_TOKEN",
+   "CUSTOM_LLM_API_KEY",
+   "GEMINI",
+   "GEMINI_API_KEY",
+   "NVIDIA_API_KEY",
+   "OPENAI",
+   "OPENAI_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "arize-annotation": {
+  "level": "credentials",
+  "python": [
+   "pandas"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "ARIZE_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md import/安装: pandas（数据处理）"
+  ]
+ },
+ "arize-dataset": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "CURSOR_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "arize-evaluator": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "ANTHROPIC",
+   "ANTHROPIC_API_KEY",
+   "OPENAI",
+   "OPENAI_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "arize-experiment": {
+  "level": "credentials",
+  "python": [
+   "anthropic",
+   "google-genai",
+   "openai"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "ANTHROPIC",
+   "ANTHROPIC_API_KEY",
+   "CURSOR_TOKEN",
+   "CUSTOM_API_KEY",
+   "GOOGLE_API_KEY",
+   "OPENAI",
+   "OPENAI_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: openai",
+   "SKILL.md pip install: anthropic",
+   "SKILL.md pip install: google-genai",
+   "SKILL.md pip install: openai",
+   "SKILL.md pip install: openai"
+  ]
+ },
+ "arize-instrumentation": {
+  "level": "credentials",
+  "python": [
+   "arize-otel",
+   "pydantic"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "ARIZE_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: arize-otel",
+   "SKILL.md 提及库: pydantic（数据校验）"
+  ]
+ },
+ "arize-link": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "arize-prompt-optimization": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "ANTHROPIC",
+   "ANTHROPIC_API_KEY",
+   "OPENAI",
+   "OPENAI_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "arize-trace": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "uv (python)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: uv"
+  ]
+ },
  "article-writing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aspire": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aspnet-minimal-api-openapi": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "audit-integrity": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -322,7 +732,242 @@
    "import: win32com"
   ]
  },
+ "automate-this": {
+  "level": "system",
+  "python": [
+   "openai-whisper",
+   "openpyxl",
+   "playwright",
+   "selenium"
+  ],
+  "node": [],
+  "system": [
+   "ffmpeg (media)",
+   "playwright (browser)",
+   "selenium (browser)",
+   "whisper (asr)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: openai-whisper",
+   "SKILL.md pip install: openai-whisper",
+   "SKILL.md 安装语境/命令: ffmpeg",
+   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 安装语境/命令: selenium",
+   "SKILL.md 安装语境/命令: whisper",
+   "SKILL.md 提及库: openpyxl（Excel）",
+   "SKILL.md 提及库: selenium（浏览器自动化）",
+   "SKILL.md 提及库: playwright（浏览器自动化）",
+   "SKILL.md 提及库: openai-whisper（语音转写）"
+  ]
+ },
  "autoresearch": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aws-cdk-python-setup": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "aws-cdk"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: aws-cdk"
+  ]
+ },
+ "aws-cloudwatch-investigation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aws-cost-optimize": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aws-resource-health-diagnose": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aws-resource-query": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "aws-well-architected-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "az-cost-optimize": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-architecture-autopilot": {
+  "level": "python",
+  "python": [
+   "generator",
+   "icons"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: generator",
+   "import: icons"
+  ]
+ },
+ "azure-container-registry-cli": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "docker (container)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: docker"
+  ]
+ },
+ "azure-deployment-preflight": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-developer-cli": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-devops-cli": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "YOUR_PAT_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-logic-apps-standard-cli": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-pricing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-resource-health-diagnose": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-resource-visualizer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-role-selector": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-smart-city-iot-solution-builder": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "azure-static-web-apps": {
+  "level": "credentials",
+  "python": [],
+  "node": [
+   "@azure/static-web-apps-cli"
+  ],
+  "system": [],
+  "credentials": [
+   "AZURE_STATIC_WEB_APPS_API_TOKEN",
+   "GITHUB_TOKEN",
+   "SWA_CLI_DEPLOYMENT_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @azure/static-web-apps-cli",
+   "SKILL.md npm install: @azure/static-web-apps-cli"
+  ]
+ },
+ "azure-well-architected-review": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -363,6 +1008,24 @@
   "hardware": [],
   "evidence": []
  },
+ "batch-files": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "batch-script-progress": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "bdi-mental-states": {
   "level": "zero",
   "python": [],
@@ -385,6 +1048,24 @@
    "SKILL.md 提及库: matplotlib（绘图）"
   ]
  },
+ "bench-read": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "bigquery-pipeline-audit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "bilibili-learner": {
   "level": "system",
   "python": [
@@ -406,6 +1087,28 @@
    "SKILL.md 提及库: python-docx（DOCX）",
    "SKILL.md import/安装: requests（HTTP）",
    "SKILL.md 提及库: faster-whisper（语音转写）"
+  ]
+ },
+ "boost-prompt": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "brag-sheet": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
   ]
  },
  "brainstorming": {
@@ -474,6 +1177,67 @@
    "import: brandkit"
   ]
  },
+ "breakdown-epic-arch": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "breakdown-epic-pm": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "breakdown-feature-implementation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "breakdown-feature-prd": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "breakdown-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "breakdown-test": {
+  "level": "system",
+  "python": [
+   "playwright"
+  ],
+  "node": [],
+  "system": [
+   "playwright (browser)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
+ },
  "browser-act": {
   "level": "system",
   "python": [],
@@ -497,6 +1261,37 @@
   "evidence": []
  },
  "browser-testing-with-devtools": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "bug-receipt": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "convert (image)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: convert"
+  ]
+ },
+ "bug-reproduction-brief": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "build-evidence-map": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -530,6 +1325,28 @@
   "hardware": [],
   "evidence": []
  },
+ "caption-qa": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "ffmpeg (media)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: ffmpeg"
+  ]
+ },
+ "centos-linux-triage": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "character-creator": {
   "level": "zero",
   "python": [],
@@ -540,6 +1357,15 @@
   "evidence": []
  },
  "chemeng-literature-search": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "chrome-devtools": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -597,6 +1423,24 @@
    "SKILL.md pip install: cli-anything-hub"
   ]
  },
+ "cli-mastery": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "cloud-design-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "cnki-vip-reader": {
   "level": "system",
   "python": [
@@ -628,6 +1472,15 @@
   "evidence": []
  },
  "code-engineering": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "code-exemplars-blueprint-generator": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -676,7 +1529,25 @@
   "hardware": [],
   "evidence": []
  },
+ "code-tour": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "codebase-design": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "codebase-memory-mcp": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -691,6 +1562,17 @@
   "node": [],
   "system": [],
   "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "codeql": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "GITHUB_TOKEN"
+  ],
   "hardware": [],
   "evidence": []
  },
@@ -716,7 +1598,34 @@
    "SKILL.md npm install: design-book"
   ]
  },
+ "comment-code-generate-a-tutorial": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "commit-message-storyteller": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "company-research-method": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "competitor-ad-intelligence": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -735,6 +1644,33 @@
   "evidence": []
  },
  "config-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "containerize-aspnet-framework": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "containerize-aspnetcore": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "content-management-systems": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -779,6 +1715,15 @@
   "hardware": [],
   "evidence": []
  },
+ "context-map": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "context-optimization": {
   "level": "zero",
   "python": [],
@@ -788,7 +1733,352 @@
   "hardware": [],
   "evidence": []
  },
+ "conventional-branch": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "conventional-commit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "convert-excel-to-md": {
+  "level": "python",
+  "python": [
+   "markitdown"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: markitdown"
+  ]
+ },
+ "convert-pdf-to-md": {
+  "level": "python",
+  "python": [
+   "fitz",
+   "markitdown",
+   "pymupdf"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: fitz",
+   "import: markitdown",
+   "SKILL.md 提及库: pymupdf（PDF）"
+  ]
+ },
+ "convert-plaintext-to-md": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "convert (image)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: convert"
+  ]
+ },
+ "convert-word-to-md": {
+  "level": "python",
+  "python": [
+   "markitdown"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: markitdown"
+  ]
+ },
+ "copilot-cli-quickstart": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "copilot-instructions-blueprint-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "copilot-pr-autopilot": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "copilot-sdk": {
+  "level": "node",
+  "python": [
+   "github-copilot-sdk",
+   "pydantic"
+  ],
+  "node": [
+   "@github/copilot-sdk"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: github-copilot-sdk",
+   "SKILL.md npm install: @github/copilot-sdk",
+   "SKILL.md 提及库: pydantic（数据校验）"
+  ]
+ },
+ "copilot-spaces": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "copilot-studio-agent-review": {
+  "level": "python",
+  "python": [
+   "agent_scan"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: agent_scan"
+  ]
+ },
+ "copilot-usage-metrics": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
  "core-discipline": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "cosmosdb-datamodeling": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-agentsmd": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-architectural-decision-record": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-github-action-workflow-specification": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-github-issue-feature-from-specification": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-github-issues-feature-from-implementation-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-github-issues-for-unmet-specification-requirements": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-implementation-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-llms": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-quarkus-project": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "docker (container)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: docker"
+  ]
+ },
+ "create-readme": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-specification": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-spring-boot-java-project": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "docker (container)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: docker"
+  ]
+ },
+ "create-spring-boot-kotlin-project": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-technical-spike": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "create-tldr-page": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "creating-oracle-to-postgres-master-migration-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "creating-oracle-to-postgres-migration-bug-report": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "creating-oracle-to-postgres-migration-integration-tests": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -824,7 +2114,61 @@
   "hardware": [],
   "evidence": []
  },
+ "csharp-async": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "csharp-developer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "csharp-docs": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "csharp-mstest": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "csharp-nunit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "csharp-tunit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "csharp-xunit": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1081,6 +2425,42 @@
   "hardware": [],
   "evidence": []
  },
+ "cypress-flake-fixer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "d365-solution-blueprint": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "daily-focus-board": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "daily-prep": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "daily-report": {
   "level": "zero",
   "python": [],
@@ -1111,6 +2491,15 @@
   "evidence": [
    "SKILL.md import/安装: scipy（科学计算）"
   ]
+ },
+ "data-breach-blast-radius": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "data-format": {
   "level": "zero",
@@ -1145,6 +2534,35 @@
   "hardware": [],
   "evidence": []
  },
+ "datanalysis-credit-risk": {
+  "level": "python",
+  "python": [
+   "joblib",
+   "lightgbm",
+   "numpy",
+   "openpyxl",
+   "pandas",
+   "references",
+   "sklearn",
+   "toad",
+   "tqdm"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: joblib",
+   "import: lightgbm",
+   "import: numpy",
+   "import: openpyxl",
+   "import: pandas",
+   "import: references",
+   "import: sklearn",
+   "import: toad",
+   "import: tqdm"
+  ]
+ },
  "datav-dashboard": {
   "level": "system",
   "python": [],
@@ -1157,6 +2575,55 @@
   "evidence": [
    "SKILL.md 安装语境/命令: uv"
   ]
+ },
+ "dataverse-python-advanced-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "dataverse-python-production-code": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "dataverse-python-quickstart": {
+  "level": "python",
+  "python": [
+   "PowerPlatform-Dataverse-Client"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: PowerPlatform-Dataverse-Client"
+  ]
+ },
+ "dataverse-python-usecase-builder": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "debian-linux-triage": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "deck-apprentice": {
   "level": "system",
@@ -1196,6 +2663,15 @@
   ]
  },
  "deck-suite": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "declarative-agents": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1248,6 +2724,23 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "dependabot": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "docker (container)",
+   "gh (github)",
+   "uv (python)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: uv",
+   "SKILL.md 安装语境/命令: docker",
+   "SKILL.md 安装语境/命令: gh"
+  ]
  },
  "dependency-audit": {
   "level": "zero",
@@ -1304,6 +2797,24 @@
   "hardware": [],
   "evidence": []
  },
+ "desk-journal": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "desk-open": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "dev-environment": {
   "level": "system",
   "python": [
@@ -1319,6 +2830,15 @@
    "SKILL.md pip install: pypi.org",
    "SKILL.md 安装语境/命令: conda"
   ]
+ },
+ "devops-rollout-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "dfam-check": {
   "level": "python",
@@ -1370,6 +2890,28 @@
    "import: trimesh"
   ]
  },
+ "diagnose": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "diagnose-ci-gate": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
  "diagnosing-bugs": {
   "level": "zero",
   "python": [],
@@ -1417,6 +2959,15 @@
   "hardware": [],
   "evidence": []
  },
+ "doc-and-modernize": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "docker-deploy": {
   "level": "zero",
   "python": [],
@@ -1442,7 +2993,29 @@
    "SKILL.md 安装语境/命令: convert"
   ]
  },
+ "docs-sync-audit": {
+  "level": "python",
+  "python": [
+   "docs_drift"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: docs_drift"
+  ]
+ },
  "documentation-and-adrs": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "documentation-writer": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1460,6 +3033,60 @@
   "hardware": [],
   "evidence": []
  },
+ "dotnet-best-practices": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "dotnet-design-pattern-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "dotnet-mcp-builder": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "dotnet-timezone": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "dotnet-upgrade": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "doublecheck": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "doubt-driven-development": {
   "level": "zero",
   "python": [],
@@ -1468,6 +3095,28 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "draw-io-diagram-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "drawio": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "Export"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: Export"
+  ]
  },
  "ds-vision": {
   "level": "zero",
@@ -1533,6 +3182,15 @@
    "SKILL.md 提及库: build123d（CAD 建模）"
   ]
  },
+ "editorconfig": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "edu-game-design": {
   "level": "zero",
   "python": [],
@@ -1541,6 +3199,62 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "ef-core": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "efcore-d2-db-diagram": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "em-dash": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "email-drafter": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "embedding-anisotropy-check": {
+  "level": "python",
+  "python": [
+   "datasets",
+   "numpy",
+   "sentence_transformers",
+   "torch"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: datasets",
+   "import: numpy",
+   "import: sentence_transformers",
+   "import: torch",
+   "SKILL.md 提及库: torch（深度学习）"
+  ]
  },
  "energy-procurement": {
   "level": "python",
@@ -1585,6 +3299,15 @@
    "SKILL.md 提及库: matplotlib（绘图）"
   ]
  },
+ "entra-agent-user": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "ess-calculator": {
   "level": "python",
   "python": [
@@ -1622,6 +3345,15 @@
    "SKILL.md 提及库: matplotlib（绘图）"
   ]
  },
+ "eval-driven-dev": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "evaluation": {
   "level": "zero",
   "python": [],
@@ -1631,7 +3363,69 @@
   "hardware": [],
   "evidence": []
  },
+ "exam-ready": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "excalidraw-diagram-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "executing-plans": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "eyeball": {
+  "level": "system",
+  "python": [
+   "PIL",
+   "docx",
+   "fitz",
+   "pillow",
+   "playwright",
+   "pymupdf",
+   "python-docx",
+   "pywin32",
+   "win32com"
+  ],
+  "node": [],
+  "system": [
+   "chromium (browser)",
+   "playwright (browser)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: PIL",
+   "import: docx",
+   "import: fitz",
+   "import: playwright",
+   "import: win32com",
+   "SKILL.md pip install: pymupdf",
+   "SKILL.md pip install: pywin32",
+   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 安装语境/命令: chromium",
+   "SKILL.md 提及库: python-docx（DOCX）",
+   "SKILL.md 提及库: pillow（图像）",
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
+ },
+ "fabric-lakehouse": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1653,7 +3447,25 @@
    "SKILL.md 安装语境/命令: uv"
   ]
  },
+ "fedora-linux-triage": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "filesystem-context": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "finalize-agent-prompt": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1732,6 +3544,120 @@
   "hardware": [],
   "evidence": []
  },
+ "finnish-humanizer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "first-ask": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-apps-canvas-edit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-apps-canvas-mcp": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-apps-canvas-read": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-apps-canvas-ship": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-automate-build": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "YOUR_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-automate-debug": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "YOUR_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-automate-governance": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-automate-mcp": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "YOUR_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "flowstudio-power-automate-monitoring": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "fluentui-blazor": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "flutter-dev": {
   "level": "zero",
   "python": [],
@@ -1741,7 +3667,103 @@
   "hardware": [],
   "evidence": []
  },
+ "folder-structure-blueprint-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "foundry-agent-sync": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "foundry-agentic-loop": {
+  "level": "system",
+  "python": [
+   "azure",
+   "copilot",
+   "httpx",
+   "opentelemetry",
+   "src"
+  ],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: azure",
+   "import: copilot",
+   "import: httpx",
+   "import: opentelemetry",
+   "import: src",
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "foundry-hosted-agent-copilotkit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "freecad-scripts": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "fresh-reader": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "from-the-other-side-anitta": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "from-the-other-side-quinn": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "from-the-other-side-vega": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "from-the-other-side-wiggins": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1801,6 +3823,15 @@
   "hardware": [],
   "evidence": []
  },
+ "game-engine": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "gcode": {
   "level": "system",
   "python": [],
@@ -1814,6 +3845,100 @@
    "SKILL.md 安装语境/命令: orca"
   ]
  },
+ "gdpr-compliant": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gem-devops-guidelines": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "kubectl (container)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: kubectl"
+  ]
+ },
+ "gen-specs-as-issues": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "generate-custom-instructions-from-codebase": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "generate-image": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "SKILL_IMAGE_GEN_GEMINI_KEY",
+   "SKILL_IMAGE_GEN_OPENAI_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "geofeed-tuner": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gh-attach": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [
+   "GH_ATTACH_SESSION_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "git-commit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "git-flow-branch-creator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "git-workflow": {
   "level": "zero",
   "python": [],
@@ -1822,6 +3947,87 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "github-actions-efficiency": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "github-actions-hardening": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "GITHUB_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "github-actions-runtime-upgrade-conventions": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "github-codespaces-efficiency": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "github-copilot-starter": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "github-issues": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "github-release": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
  },
  "github-repo-workflow": {
   "level": "system",
@@ -1836,7 +4042,34 @@
    "SKILL.md 安装语境/命令: gh"
   ]
  },
+ "gitmoji": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "glassmorphism": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "globestudio": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "go-mcp-server-generator": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -1899,6 +4132,23 @@
   "hardware": [],
   "evidence": []
  },
+ "gsap-framer-scroll-animation": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "framer-motion",
+   "gsap",
+   "motion"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: gsap",
+   "SKILL.md npm install: motion",
+   "SKILL.md npm install: framer-motion"
+  ]
+ },
  "gsap-performance": {
   "level": "zero",
   "python": [],
@@ -1909,6 +4159,105 @@
   "evidence": []
  },
  "gsap-scrolltrigger": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-0-to-1-launch": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-ai-gtm": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-board-and-investor-communication": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-developer-ecosystem": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-enterprise-account-planning": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-enterprise-onboarding": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-operating-cadence": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-partnership-architecture": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-positioning-strategy": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-product-led-growth": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "gtm-technical-product-pricing": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2474,7 +4823,70 @@
   "hardware": [],
   "evidence": []
  },
+ "image-annotations": {
+  "level": "python",
+  "python": [
+   "PIL",
+   "Pillow",
+   "numpy",
+   "scipy"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: Pillow",
+   "SKILL.md pip install: Pillow",
+   "SKILL.md pip install: scipy",
+   "SKILL.md import/安装: numpy（数值）",
+   "SKILL.md import/安装: scipy（科学计算）",
+   "SKILL.md import/安装: PIL（图像）"
+  ]
+ },
+ "image-manipulation-image-magick": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "convert (image)",
+   "magick (image)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: magick",
+   "SKILL.md 安装语境/命令: convert"
+  ]
+ },
+ "impediment-prioritization": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "import-infrastructure-as-code": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "improve-codebase-architecture": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "incident-postmortem": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2501,7 +4913,34 @@
   "hardware": [],
   "evidence": []
  },
+ "ingress-nginx-security-backport": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "inspiration-deck-workshop": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "integrate-context-matic": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "intent-drift": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2529,6 +4968,180 @@
   "evidence": []
  },
  "ios-application-dev": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "issue-fields-migration": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "java-add-graalvm-native-image-support": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-debugging": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "docker (container)",
+   "kubectl (container)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: docker",
+   "SKILL.md 安装语境/命令: kubectl"
+  ]
+ },
+ "java-development": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-diagnostics": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "java-docs": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-helidon": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-hibernate-jpa": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-junit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-mcp-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-refactoring-extract-method": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-refactoring-remove-parameter": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-springboot": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-testcontainers": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "java-upgrade": {
+  "level": "system",
+  "python": [],
+  "node": [
+   "@github/copilot"
+  ],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @github/copilot",
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "javascript-typescript-jest": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "javax-to-jakarta-migration": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2575,7 +5188,34 @@
   "hardware": [],
   "evidence": []
  },
+ "kotlin-mcp-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "kotlin-springboot": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "landify": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "landing-page-conversion-audit": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2651,6 +5291,17 @@
    "SKILL.md 提及库: playwright（浏览器自动化）"
   ]
  },
+ "latchshot-page-capture": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "LATCHSHOT_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
  "latent-briefing": {
   "level": "zero",
   "python": [],
@@ -2661,6 +5312,24 @@
   "evidence": []
  },
  "lateral": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "lean-comments": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "legacy-circuit-mockups": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2682,6 +5351,28 @@
    "import: curl_cffi",
    "SKILL.md pip install: curl_cffi"
   ]
+ },
+ "lightweight-charts-react-components": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "lightweight-charts-react-components"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: lightweight-charts-react-components"
+  ]
+ },
+ "linkedin-post-formatter": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "literature": {
   "level": "zero",
@@ -2729,6 +5420,15 @@
   "evidence": []
  },
  "log-analyzer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "logicapps-custom-code-net10-migration": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2801,6 +5501,15 @@
    "SKILL.md import/安装: transformers（模型）"
   ]
  },
+ "lsp-setup": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "lu-xun-perspective": {
   "level": "zero",
   "python": [],
@@ -2809,6 +5518,77 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "macos-golden-gate-design": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "make-blog-post": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "YOUR_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "make-repo-contribution": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "markdown-to-html": {
+  "level": "system",
+  "python": [],
+  "node": [
+   "marked"
+  ],
+  "system": [
+   "pandoc (doc)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: marked",
+   "SKILL.md npm install: marked",
+   "SKILL.md 安装语境/命令: pandoc"
+  ]
+ },
+ "markdown-to-word-mermaid": {
+  "level": "system",
+  "python": [
+   "docx",
+   "lxml",
+   "markdown_it",
+   "markdown_to_word"
+  ],
+  "node": [
+   "./run/mermaid-cli"
+  ],
+  "system": [
+   "convert (image)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: docx",
+   "import: lxml",
+   "import: markdown_it",
+   "import: markdown_to_word",
+   "SKILL.md npm install: ./run/mermaid-cli",
+   "SKILL.md 安装语境/命令: convert"
+  ]
  },
  "markitdown": {
   "level": "python",
@@ -2829,6 +5609,27 @@
    "SKILL.md 提及库: python-pptx（PPTX）",
    "SKILL.md 提及库: openpyxl（Excel）",
    "SKILL.md 提及库: xlrd（Excel 读）"
+  ]
+ },
+ "markstream-install": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "markstream-angular",
+   "markstream-react",
+   "markstream-svelte",
+   "markstream-vue",
+   "markstream-vue2"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: markstream-vue",
+   "SKILL.md npm install: markstream-react",
+   "SKILL.md npm install: markstream-svelte",
+   "SKILL.md npm install: markstream-angular",
+   "SKILL.md npm install: markstream-vue2"
   ]
  },
  "math-modeling": {
@@ -2874,7 +5675,118 @@
    "import: mcp"
   ]
  },
+ "mcp-cli": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-copilot-studio-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-create-adaptive-cards": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-create-declarative-agent": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "CLIENT_SECRET"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-deploy-manage-agents": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-implementation-security-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-release-qa": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mcp-security-audit": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [
+   "uv (python)"
+  ],
+  "credentials": [
+   "MY_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: uv"
+  ]
+ },
+ "md-to-docx": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "Convert"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: Convert"
+  ]
+ },
+ "meeting-minutes": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "megasearch": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "memory-merger": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -2895,6 +5807,15 @@
   "evidence": [
    "import: numpy"
   ]
+ },
+ "mentoring-juniors": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "mermaid-diagrams": {
   "level": "system",
@@ -2920,6 +5841,111 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "microsoft-agent-framework": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "microsoft-code-reference": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "@microsoft/learn-cli"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @microsoft/learn-cli"
+  ]
+ },
+ "microsoft-docs": {
+  "level": "system",
+  "python": [],
+  "node": [
+   "@microsoft/learn-cli"
+  ],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @microsoft/learn-cli",
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "microsoft-skill-creator": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "@microsoft/learn-cli"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @microsoft/learn-cli",
+   "SKILL.md npm install: @microsoft/learn-cli"
+  ]
+ },
+ "microsoft-store-publisher": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "migrating-oracle-to-postgres-data-access-code": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "migrating-oracle-to-postgres-stored-procedures": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "minecraft-plugin-development": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mini-context-graph": {
+  "level": "python",
+  "python": [
+   "config",
+   "contextgraph",
+   "tools"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: config",
+   "import: contextgraph",
+   "import: tools"
+  ]
  },
  "minimax-docx": {
   "level": "system",
@@ -3024,6 +6050,15 @@
    "SKILL.md 提及库: openpyxl（Excel）"
   ]
  },
+ "mkdocs-translations": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "mmx-cli": {
   "level": "credentials",
   "python": [],
@@ -3048,6 +6083,27 @@
   "hardware": [],
   "evidence": []
  },
+ "msgraph-sdk": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "msstore-cli": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "CLIENT_SECRET",
+   "MSSTORE_CLIENT_SECRET"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
  "multi-agent-patterns": {
   "level": "zero",
   "python": [],
@@ -3058,6 +6114,80 @@
   "evidence": []
  },
  "multi-engine-search": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "multi-stage-dockerfile": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mvvm-toolkit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mvvm-toolkit-di": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "mvvm-toolkit-messenger": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "namecheap": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "NAMECHEAP_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "nano-banana-pro-openrouter": {
+  "level": "credentials",
+  "python": [
+   "openai"
+  ],
+  "node": [],
+  "system": [
+   "uv (python)"
+  ],
+  "credentials": [
+   "OPENROUTER_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": [
+   "import: openai",
+   "SKILL.md 安装语境/命令: uv"
+  ]
+ },
+ "napkin": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -3113,6 +6243,53 @@
   ]
  },
  "news-briefing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "next-intl-add-language": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "noob-mode": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "command"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: command"
+  ]
+ },
+ "npm-trusted-publishing": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [
+   "NODE_AUTH_TOKEN",
+   "YARN_NPM_AUTH_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "nuget-manager": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -3826,6 +7003,51 @@
    "SKILL.md 提及库: weasyprint（HTML 转 PDF）"
   ]
  },
+ "on-device-delegate": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "onboard-context-matic": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "oo-component-documentation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "openapi-to-application-code": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "openapi-to-application-java-spring-boot": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "ops-alert-report": {
   "level": "python",
   "python": [
@@ -3845,6 +7067,15 @@
    "SKILL.md 提及库: matplotlib（绘图）",
    "SKILL.md 提及库: python-docx（DOCX）"
   ]
+ },
+ "optimize-simplicite-logs": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
  },
  "optimus-flow": {
   "level": "zero",
@@ -3904,7 +7135,185 @@
    "SKILL.md 安装语境/命令: kicad"
   ]
  },
+ "pdftk-server": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "penpot-uiux-design": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "Build"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: Build"
+  ]
+ },
  "perf-optimizer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "performance-review-writer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "pester-migration": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "pester-should-migration": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "phoenix-cli": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "PHOENIX_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "phoenix-evals": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "phoenix-tracing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "php-mcp-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "pinecone-rag": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "PINECONE_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
+ "planning-oracle-to-postgres-migration-integration-testing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "plantuml-ascii": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "playwright-automation-fill-in-form": {
+  "level": "python",
+  "python": [
+   "playwright"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
+ },
+ "playwright-explore-website": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "playwright-generate-test": {
+  "level": "python",
+  "python": [
+   "playwright"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
+ },
+ "poka-yoke": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "polytype-middleware": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ponder": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -3941,6 +7350,109 @@
   "evidence": []
  },
  "ponytail-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "postgresql-code-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "postgresql-optimization": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-apps-code-app-scaffold": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-bi-dax-optimization": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-bi-model-design-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-bi-performance-troubleshooting": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-bi-report-design-consultation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-platform-alm-review": {
+  "level": "python",
+  "python": [
+   "alm_scan"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: alm_scan"
+  ]
+ },
+ "power-platform-architect": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "power-platform-mcp-connector-suite": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "powerbi-modeling": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -4224,6 +7736,68 @@
    "SKILL.md 提及库: python-pptx（PPTX）"
   ]
  },
+ "pr-address-feedback": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "pr-artifact-explorer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "pr-dashboard": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "pr-screenshots": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "prd": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "premium-frontend-ui": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "presentation-builder": {
   "level": "zero",
   "python": [],
@@ -4273,6 +7847,15 @@
   "hardware": [],
   "evidence": []
  },
+ "project-workflow-analysis-blueprint-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "prompt-injection-review": {
   "level": "zero",
   "python": [],
@@ -4291,6 +7874,15 @@
   "hardware": [],
   "evidence": []
  },
+ "protobuf-grpc-api-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "prototype": {
   "level": "zero",
   "python": [],
@@ -4301,6 +7893,46 @@
   "evidence": []
  },
  "provocation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "publish-to-pages": {
+  "level": "system",
+  "python": [
+   "pptx",
+   "python-pptx"
+  ],
+  "node": [],
+  "system": [
+   "gh (github)",
+   "pdftoppm (pdf)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: pptx",
+   "SKILL.md pip install: python-pptx",
+   "SKILL.md pip install: python-pptx",
+   "SKILL.md 安装语境/命令: pdftoppm",
+   "SKILL.md 安装语境/命令: gh",
+   "SKILL.md 提及库: python-pptx（PPTX）"
+  ]
+ },
+ "pytest-coverage": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "python-azure-iot-edge-modules": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -4358,6 +7990,172 @@
    "SKILL.md 安装语境/命令: uv"
   ]
  },
+ "python-mcp-server-generator": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "uv (python)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: uv"
+  ]
+ },
+ "python-pypi-package-builder": {
+  "level": "python",
+  "python": [
+   "httpx",
+   "marshmallow",
+   "pydantic",
+   "typer",
+   "your-package"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: your-package",
+   "SKILL.md pip install: your-package",
+   "SKILL.md 提及库: httpx（HTTP）",
+   "SKILL.md 提及库: pydantic（数据校验）",
+   "SKILL.md 提及库: marshmallow（序列化）",
+   "SKILL.md 提及库: typer（CLI）"
+  ]
+ },
+ "qdrant-clients-sdk": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "@qdrant/js-client-rest"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @qdrant/js-client-rest"
+  ]
+ },
+ "qdrant-deployment-options": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "qdrant-model-migration": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "qdrant-monitoring": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "qdrant-performance-optimization": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "qdrant-scaling": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "qdrant-search-quality": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "qdrant-version-upgrade": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "quality-playbook": {
+  "level": "python",
+  "python": [
+   "bin"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: bin"
+  ]
+ },
+ "quarkus-application-development": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "quarkus-dev-services-and-testing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "quarkus-native-and-container": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "docker (container)",
+   "kubectl (container)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: docker",
+   "SKILL.md 安装语境/命令: kubectl"
+  ]
+ },
+ "quasi-coder": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "quiet-musing": {
   "level": "zero",
   "python": [],
@@ -4394,7 +8192,124 @@
   "hardware": [],
   "evidence": []
  },
+ "react-audit-grep-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react-container-presentation-component": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "react-native-dev": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react18-batching-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react18-dep-compatibility": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react18-enzyme-to-rtl": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react18-legacy-context": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react18-lifecycle-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react18-string-refs": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react19-concurrent-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react19-source-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "react19-test-patterns": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "readme-blueprint-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "rebase-current-branch": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -4425,6 +8340,33 @@
   "hardware": [],
   "evidence": []
  },
+ "refactor": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "refactor-method-complexity-reduce": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "refactor-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "refactor-safely": {
   "level": "zero",
   "python": [],
@@ -4435,6 +8377,24 @@
   "evidence": []
  },
  "regex-builder": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "remember": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "remember-interactive-programming": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -4471,6 +8431,28 @@
    "SKILL.md 提及库: matplotlib（绘图）"
   ]
  },
+ "repo-standardizer": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "repo-story-time": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "requesting-code-review": {
   "level": "zero",
   "python": [],
@@ -4489,7 +8471,27 @@
   "hardware": [],
   "evidence": []
  },
+ "resemble-detect": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "RESEMBLE_API_KEY"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
  "resume-optimizer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "resx-source-generator-migration": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -4607,6 +8609,33 @@
    "SKILL.md 安装语境/命令: mitmproxy"
   ]
  },
+ "review-and-refactor": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "reviewing-oracle-to-postgres-migration": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "rhino3d-scripts": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "rigor-guard": {
   "level": "zero",
   "python": [],
@@ -4659,6 +8688,64 @@
    "SKILL.md 提及库: build123d（CAD 建模）"
   ]
  },
+ "roslyn-analyzers": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "roundup": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "roundup-setup": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ruby-mcp-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ruff-recursive-fix": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "uv (python)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: uv"
+  ]
+ },
+ "rust-mcp-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "saas-scaffolder": {
   "level": "credentials",
   "python": [],
@@ -4673,7 +8760,52 @@
   "hardware": [],
   "evidence": []
  },
+ "salesforce-apex-quality": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "salesforce-component-standards": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "salesforce-flow-design": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "sandbox-npm-install": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "sc-datav": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "scaffolding-oracle-to-postgres-migration-test-project": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -4691,6 +8823,32 @@
   "hardware": [],
   "evidence": []
  },
+ "scout-issue": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "scoutqa-test": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "@scoutqa/cli@latest"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @scoutqa/cli@latest"
+  ]
+ },
  "scrapling-official": {
   "level": "python",
   "python": [
@@ -4706,6 +8864,33 @@
    "import: scrapling",
    "SKILL.md 提及库: lxml（XML/HTML）",
    "SKILL.md 提及库: scrapy（爬虫）"
+  ]
+ },
+ "screen-recording": {
+  "level": "system",
+  "python": [
+   "PIL",
+   "imageio",
+   "numpy",
+   "playwright",
+   "scipy"
+  ],
+  "node": [],
+  "system": [
+   "chromium (browser)",
+   "playwright (browser)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: playwright",
+   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 安装语境/命令: chromium",
+   "SKILL.md import/安装: numpy（数值）",
+   "SKILL.md import/安装: scipy（科学计算）",
+   "SKILL.md import/安装: PIL（图像）",
+   "SKILL.md 提及库: playwright（浏览器自动化）",
+   "SKILL.md import/安装: imageio（媒体 IO）"
   ]
  },
  "sdf": {
@@ -4729,6 +8914,15 @@
   "credentials": [
    "GITHUB_TOKEN"
   ],
+  "hardware": [],
+  "evidence": []
+ },
+ "secret-scanning": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
   "hardware": [],
   "evidence": []
  },
@@ -4786,6 +8980,19 @@
   "hardware": [],
   "evidence": []
  },
+ "security-review": {
+  "level": "python",
+  "python": [
+   "cryptography"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 提及库: cryptography（加密）"
+  ]
+ },
  "security-usernames": {
   "level": "zero",
   "python": [],
@@ -4823,6 +9030,15 @@
   "evidence": []
  },
  "self-training": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "semantic-kernel": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5181,7 +9397,25 @@
   "hardware": [],
   "evidence": []
  },
+ "server-side-conversion-tracking": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "session-resume": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "setup-my-iq": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5213,6 +9447,33 @@
   "evidence": []
  },
  "shipping-and-launch": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "shopify-review-triage": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "shuffle-json-data": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "signal-write": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5254,6 +9515,15 @@
    "import: yaml"
   ]
  },
+ "skill-distribution-audit": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "skill-improver": {
   "level": "zero",
   "python": [],
@@ -5278,7 +9548,27 @@
    "SKILL.md 提及库: seaborn（统计图）"
   ]
  },
+ "slang-shader-engineer": {
+  "level": "hardware",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [
+   "CUDA"
+  ],
+  "evidence": []
+ },
  "slides": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "snowflake-semanticview": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5295,6 +9585,22 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "speak-summary": {
+  "level": "system",
+  "python": [
+   "pocket-tts"
+  ],
+  "node": [],
+  "system": [
+   "ffmpeg (media)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: pocket-tts",
+   "SKILL.md 安装语境/命令: ffmpeg"
+  ]
  },
  "spec-do": {
   "level": "zero",
@@ -5314,6 +9620,82 @@
   "hardware": [],
   "evidence": []
  },
+ "sponsor-finder": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "spring-boot-4-migration": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "spring-boot-testing": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "spring-observability": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
+ "spring-security": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "sql-code-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "sql-object-impact-analysis": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "sql-optimization": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "sql-review": {
   "level": "zero",
   "python": [],
@@ -5322,6 +9704,26 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "sql-server-table-reconciliation": {
+  "level": "python",
+  "python": [
+   "mssql-python",
+   "mssql_python",
+   "pandas",
+   "pyarrow"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "import: mssql_python",
+   "import: pandas",
+   "import: pyarrow",
+   "SKILL.md pip install: mssql-python",
+   "SKILL.md import/安装: pandas（数据处理）"
+  ]
  },
  "srdf": {
   "level": "system",
@@ -5336,6 +9738,28 @@
    "SKILL.md 安装语境/命令: uv"
   ]
  },
+ "ssma-console": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "convert (image)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: convert"
+  ]
+ },
+ "steno-mode": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "step-parts": {
   "level": "zero",
   "python": [],
@@ -5345,7 +9769,70 @@
   "hardware": [],
   "evidence": []
  },
+ "structured-autonomy-generate": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "structured-autonomy-implement": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "structured-autonomy-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "subagent-driven-development": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "suggest-awesome-github-copilot-agents": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "suggest-awesome-github-copilot-instructions": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "suggest-awesome-github-copilot-skills": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "supabase-rls-policies": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5364,6 +9851,24 @@
   "evidence": []
  },
  "supply-chain-review": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "swift-mcp-server-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "system-commandline-cli": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5423,6 +9928,24 @@
   "hardware": [],
   "evidence": []
  },
+ "technical-job-search": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "technology-stack-blueprint-generator": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "template-replicator": {
   "level": "zero",
   "python": [],
@@ -5432,7 +9955,25 @@
   "hardware": [],
   "evidence": []
  },
+ "terraform-azurerm-set-diff-analyzer": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "test-driven-development": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "test-gap-audit": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -5746,6 +10287,42 @@
   "hardware": [],
   "evidence": []
  },
+ "threat-model-analyst": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "tiny-stepping": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "tldr-prompt": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "tm7-threat-model": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "to-tickets": {
   "level": "zero",
   "python": [],
@@ -5804,6 +10381,20 @@
   "hardware": [],
   "evidence": []
  },
+ "transloadit-media-processing": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "TRANSLOADIT_KEY",
+   "TRANSLOADIT_SECRET",
+   "YOUR_AUTH_KEY",
+   "YOUR_AUTH_SECRET"
+  ],
+  "hardware": [],
+  "evidence": []
+ },
  "triage": {
   "level": "zero",
   "python": [],
@@ -5812,6 +10403,82 @@
   "credentials": [],
   "hardware": [],
   "evidence": []
+ },
+ "tugboat": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "typescript-mcp-server-generator": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "@modelcontextprotocol/server",
+   "tsx"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @modelcontextprotocol/server",
+   "SKILL.md npm install: tsx"
+  ]
+ },
+ "typespec-api-operations": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "typespec-create-agent": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "typespec-create-api-plugin": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "ui-screenshots": {
+  "level": "system",
+  "python": [
+   "PIL",
+   "mss",
+   "pillow",
+   "playwright"
+  ],
+  "node": [],
+  "system": [
+   "chromium (browser)",
+   "playwright (browser)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md pip install: playwright",
+   "SKILL.md pip install: mss",
+   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 安装语境/命令: chromium",
+   "SKILL.md 提及库: pillow（图像）",
+   "SKILL.md import/安装: PIL（图像）",
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
  },
  "ui-styling": {
   "level": "node",
@@ -5923,6 +10590,75 @@
    "SKILL.md 安装语境/命令: adb"
   ]
  },
+ "unit-test-vue-pinia": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "update-avm-modules-in-bicep": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "update-implementation-plan": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "update-llms": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "update-markdown-file-index": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "update-specification": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "upstash-redis": {
+  "level": "credentials",
+  "python": [],
+  "node": [
+   "@upstash/redis"
+  ],
+  "system": [],
+  "credentials": [
+   "UPSTASH_REDIS_REST_TOKEN"
+  ],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @upstash/redis"
+  ]
+ },
  "urdf": {
   "level": "system",
   "python": [],
@@ -5958,7 +10694,43 @@
    "SKILL.md pip install: fi"
   ]
  },
+ "v-development": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "vardoger-analyze": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "vcpkg": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "verification-before-completion": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "verify-agent-action": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -6005,6 +10777,24 @@
   "hardware": [],
   "evidence": []
  },
+ "vscode-ext-commands": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "vscode-ext-localization": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "wait-what": {
   "level": "zero",
   "python": [],
@@ -6032,7 +10822,66 @@
   "hardware": [],
   "evidence": []
  },
+ "web-design-reviewer": {
+  "level": "python",
+  "python": [
+   "playwright"
+  ],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
+ },
+ "web-performance-investigation": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "web3d-delivery": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "webapp-testing": {
+  "level": "system",
+  "python": [
+   "playwright"
+  ],
+  "node": [
+   "@playwright/cli@0.1"
+  ],
+  "system": [
+   "playwright (browser)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @playwright/cli@0.1",
+   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 提及库: playwright（浏览器自动化）"
+  ]
+ },
+ "webmcpify": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "what-context-needed": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -6068,7 +10917,25 @@
   "hardware": [],
   "evidence": []
  },
+ "winmd-api-search": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
  "winui-app": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "winui3-migration-guide": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -6157,6 +11024,32 @@
   "hardware": [],
   "evidence": []
  },
+ "workiq-copilot": {
+  "level": "node",
+  "python": [],
+  "node": [
+   "@microsoft/workiq"
+  ],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md npm install: @microsoft/workiq"
+  ]
+ },
+ "workshop-create": {
+  "level": "system",
+  "python": [],
+  "node": [],
+  "system": [
+   "gh (github)"
+  ],
+  "credentials": [],
+  "hardware": [],
+  "evidence": [
+   "SKILL.md 安装语境/命令: gh"
+  ]
+ },
  "world-model": {
   "level": "zero",
   "python": [],
@@ -6167,6 +11060,15 @@
   "evidence": []
  },
  "worst-idea": {
+  "level": "zero",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "write-coding-standards-from-file": {
   "level": "zero",
   "python": [],
   "node": [],
@@ -6203,6 +11105,17 @@
   "node": [],
   "system": [],
   "credentials": [],
+  "hardware": [],
+  "evidence": []
+ },
+ "x-twitter-scraper": {
+  "level": "credentials",
+  "python": [],
+  "node": [],
+  "system": [],
+  "credentials": [
+   "APIFY_API_TOKEN"
+  ],
   "hardware": [],
   "evidence": []
  }
