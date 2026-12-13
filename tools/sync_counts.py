@@ -49,6 +49,9 @@ def real_counts():
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if d not in SKIP]
         for f in fn:
+            # 与 tools/selfcheck.py 的 walk() 完全一致：下划线开头的 .txt/.json 是临时/本机配置，不计入
+            if f.startswith("_") and f.endswith((".txt", ".json")):
+                continue
             files += 1
             if f.endswith(".md"):
                 mds += 1

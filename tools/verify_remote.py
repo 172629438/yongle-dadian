@@ -26,16 +26,11 @@ import sys
 import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = {".git", "__pycache__", "node_modules"}
-
-
-TEXT_EXT = {".md", ".py", ".txt", ".json", ".yaml", ".yml", ".js", ".mjs", ".ts",
-            ".css", ".html", ".svg", ".sh", ".ps1", ".tmp", ".csv", ".toml", ".cfg", ".ini"}
 
 
 def tracked(root):
     """git 跟踪的文件清单。不用 os.walk——它会扫到 .gitignore 的本机配置（如 tools/_yd_roots.json），
-    那些文件木来就不该在远端，算成「only_local」是假告警。"""
+    那些文件本来就不该在远端，算成「only_local」是假告警。"""
     r = subprocess.run(["git", "ls-files", "-z"], cwd=root, capture_output=True)
     if r.returncode != 0:
         return []

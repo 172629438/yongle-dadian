@@ -78,6 +78,10 @@ def walk(skip_git=True):
             # 技能库自己的规模单列在 check_skill_lib()。
             dirs[:] = [d for d in dirs if d not in (".git", "__pycache__", "技能库", "_variants")]
         for f in files:
+            # 与 .gitignore 的 `_*.txt` / `_*.json` 保持一致：下划线开头的临时产物不入库，
+            # 也不该被算进库体数字——否则「为了取证而写的文件」会改变被取证的数（实测 226→227）。
+            if f.startswith("_") and f.endswith((".txt", ".json")):
+                continue
             out.append(os.path.join(base, f))
     return out
 
@@ -153,19 +157,24 @@ def check_skill_lib():
     if os.path.isdir(vdir):
         n_variants = sum(1 for d in os.listdir(vdir) if os.path.isdir(os.path.join(vdir, d)))
     print(f"  {n_files} 文件 / {n_skills} 个主份 SKILL.md（含嵌套）/ {n_dep} 份 DEPENDENCIES / {n_variants} 个同名变体 / {total/1048576:.1f} MB")
-    # 基准以 _deps.json 为准：它的 key 数就是「应当有 DEPENDENCIES.md 的技能数」
+    # 逐个目录核，不只看总数——总数相等掩盖不了「A 缺一份、B 多一份」
     deps_json = os.path.join(lib, "_deps.json")
     expect = None
     if os.path.exists(deps_json):
         try:
             import json as _json
-            expect = len(_json.load(open(deps_json, encoding="utf-8")))
+            expect = _json.load(open(deps_json, encoding="utf-8"))
         except Exception:
             expect = None
-    if expect is not None and n_dep < expect:
-        F(f"DEPENDENCIES.md 少 {expect - n_dep} 份（应 {expect} / 已有 {n_dep}）——跑 python tools/gen_deps_md.py")
-    elif expect is not None:
-        print(f"  {expect} 个技能都有 DEPENDENCIES.md")
+    if expect:
+        missing = [n for n in expect if not os.path.isfile(os.path.join(lib, n, "DEPENDENCIES.md"))]
+        if missing:
+            F(f"{len(missing)} 个技能目录缺 DEPENDENCIES.md（前 5 个：{missing[:5]}）——跑 python tools/gen_deps_md.py")
+        elif n_dep != len(expect):
+            # 多出来的（如变体目录误带）也报，但不阻断
+            print(f"  注意：DEPENDENCIES 总数 {n_dep} ≠ 技能数 {len(expect)}，逐个核无缺失")
+        else:
+            print(f"  {len(expect)} 个技能目录逐个核过，都有 DEPENDENCIES.md")
 
 
 def check_readme_per_dir():

@@ -16,16 +16,15 @@
   ]
  ],
  "summary": {
-  "skill_names": 523,
+  "skill_names": 994,
   "mains": 994,
   "variants": 79,
-  "duplicate_same_content": 57,
-  "total_files": 16645,
-  "total_mb": 253.0,
   "by_source": {
    "hana-home": 438,
+   "awesome-copilot": 471,
    "archive": 85
-  }
+  },
+  "skip": "条目自带 files/bytes 是搬运时（单份）的快照；技能库当前实际规模见 selfcheck 的「技能库规模」行"
  },
  "entries": [
   {
