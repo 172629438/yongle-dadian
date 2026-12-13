@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 196 | 2026-12-13（补录后 + stats.py） |
+| 文件总数 | 197 | 2026-12-13（补录后 + stats.py） |
 | md | 159 | 2026-12-13（补录后） |
-| py | 23 | 2026-12-13（补录后 + stats.py） |
+| py | 24 | 2026-12-13（补录后 + stats.py） |
 | tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
 
-当前实测：159 个 md / 196 文件 / 23 个 py / 22 个检查器。
+当前实测：159 个 md / 197 文件 / 24 个 py / 23 个检查器。
+
+**变更留痕（2026-12-13·sync_counts）**：新增 tools/normalize_eol.py（行尾归一：verify_remote 报的 32 处『内容差异』实为 CRLF vs LF）。改前值 196 文件 / 159 md；实测值 197 文件 / 159 md / 24 py / 23 检查器。
 
 **变更留痕（2026-12-13·sync_counts）**：新增 90-meta/维护手册.md（什么时候跑什么：三命令/四周期/四条自设红线/五种必须报告）/ 12 条内核各加『下一步动作』段。改前值 195 文件 / 158 md；实测值 196 文件 / 159 md / 23 py / 22 检查器。
 
