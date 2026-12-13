@@ -197,7 +197,7 @@ def main():
     manifest = {
         "generated_by": "tools/bulk_skills.py",
         "rule": "同名同哈希留一份；同名不同哈希留主份 + _variants",
-        "priority": [[t, p] for t, _, p in ROOTS],
+        "priority": [[t, p] for t, p, _ in load_roots()],
         "summary": summary,
         "entries": [
             {

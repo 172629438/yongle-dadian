@@ -81,6 +81,7 @@ SKIP_FILES = {
     # 它们原来只因为「含源库路径」被豁免，而路径已改走 YD_REPOS_DIR，理由不再成立。
     "check_exempt_kw.py",     # 它必须包含 BLOCK_KW 词表才能检查别人——与本条第一句同理
     "_yd_roots.json",         # 本机源仓路径配置，已在 .gitignore 里，不入库
+    "_reading_ledger.json",   # 读库进度账本：内容是文件路径清单（含技能名），不是文档正文；也不入库
 }
 
 # 报告里展示命中片段时先掩码，否则报告本身会把泄漏串写进库
