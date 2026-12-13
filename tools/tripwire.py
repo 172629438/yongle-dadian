@@ -34,11 +34,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXP_DIR = os.path.join(ROOT, "20-experience")
 OUT = os.path.join(EXP_DIR, "动作索引.md")
 
-# 支持单编号、双编号（A / B）、带证据等级前缀的写法
+# 支持单编号、双编号（A / B）、带证据等级前缀的写法。
+# 2026-12-13 修：原正则只认 `E\d{2}-\d{4}` 与 `[MRAI]短编号`，
+# 漏掉了全量补录的 `C1-0088` / `C3-0040` / `C11-0049` 这种 `C数字-四位` 格式——
+# 而全量补录正是最新、最具体的那一批（实测：C 系列一条都没进索引）。
 ENTRY_RE = re.compile(
     r"^\s*(?:[-*]\s+)?\*\*\s*"
-    r"(E\d{2}-\d{4}|[MRAIC]\d{1,3}(?:/[A-Z]\d+)*)"
-    r"(?:\s*/\s*(?:E\d{2}-\d{4}|[MRAIC]\d{1,3}))*"
+    r"([EC]\d{1,2}-\d{4}|[MRAI]\d{1,3}(?:/[A-Z]\d+)*)"
+    r"(?:\s*/\s*(?:[EC]\d{1,2}-\d{4}|[MRAI]\d{1,3}))*"
     r"\s*\*\*"
 )
 
@@ -52,8 +55,8 @@ GROUPS = [
     ("写文件与改配置", ["写文件", "写入磁盘", "落盘", "frontmatter", "配置文件", "write(",
                   "覆盖写入", "编码写回", "BOM"],
      "创建或覆盖持久内容：新文件、改配置、写生成物"),
-    ("跑脚本与命令", ["退出码", "exit code", "stdout", "管道", "shell 命令", "命令行",
-                  "编码错误", "乱码", "grep ", "编码解"],
+    ("跑脚本与命令", ["退出码", "exit code", "stdout", "管道", "shell 路由", "首 token",
+                  "打头", "cmd.exe", "PATH", "命令行", "编码错误", "乱码", "grep ", "编码解"],
      "执行外部程序：shell、Python 脚本、CLI 工具"),
     ("审查别人的东西", ["审查", "复核", "审计", "subagent", "子代理", "对抗性审"],
      "看别人的产出并下判断：代码审查、文档审阅、资产审计"),
@@ -147,7 +150,7 @@ def gen_index(entries):
         "",
         "**本库原创（生成物）。** 不来自任何来源仓；内容是经验库各条目的摘录重组。",
         "",
-        "> **为什么有这一页**：454 条经验按「域」组织，但你干活时脑子里是「动作」。",
+        f"> **为什么有这一页**：{len(entries)} 条经验按「域」组织，但你干活时脑子里是「动作」。",
         "> 两个维度对不上，就等于没有索引——你不会在工作到一半时想起「代码审查那个文件里好像有一条」。",
         f"> **用法**：干活前扫一眼你那个动作组。每组只列前 {MAX_PER_GROUP} 条（按致命度排序），",
         "> 超出部分只报数。查具体条目：`python tools/tripwire.py 关键词`。",
@@ -174,6 +177,11 @@ def gen_index(entries):
         if len(items) > MAX_PER_GROUP:
             lines.append(f"| … | 另有 {len(items) - MAX_PER_GROUP} 条未列 | 用 `tripwire.py 关键词` 查 |")
         lines.append("")
+        # 全编号清单：不膨胀，但让读者知道本组到底有哪些条（截断只影响展开，不影响可见性）
+        if len(items) > MAX_PER_GROUP:
+            nums = " · ".join(f"`{n}`" for n, _f, _fn, _fa in items)
+            lines.append(f"<sub>本组全部 {len(items)} 条：{nums}</sub>")
+            lines.append("")
 
     ungrouped_sorted = sorted(ungrouped, key=lambda x: -x[3])
     lines.append("---")
