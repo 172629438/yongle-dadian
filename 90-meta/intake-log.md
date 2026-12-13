@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 200 | 2026-12-13（补录后 + stats.py） |
+| 文件总数 | 201 | 2026-12-13（补录后 + stats.py） |
 | md | 161 | 2026-12-13（补录后） |
-| py | 25 | 2026-12-13（补录后 + stats.py） |
+| py | 26 | 2026-12-13（补录后 + stats.py） |
 | tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
 
-当前实测：161 个 md / 200 文件 / 25 个 py / 24 个检查器。
+当前实测：161 个 md / 201 文件 / 26 个 py / 25 个检查器。
+
+**变更留痕（2026-12-13·sync_counts）**：新增 tools/check_tools_refs.py（补 link_check 对 tools/ 目录的检查盲区）。改前值 200 文件 / 161 md；实测值 201 文件 / 161 md / 26 py / 25 检查器。
 
 **变更留痕（2026-12-13·sync_counts）**：新增 tools/refrank.py（被引排行，用来客观判断哪些篇目该全文读）；tripwire 与 stats 的条目正则修正后重生成动作索引（454→1036 条）。改前值 199 文件 / 161 md；实测值 200 文件 / 161 md / 25 py / 24 检查器。
 
