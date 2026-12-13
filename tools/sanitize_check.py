@@ -54,9 +54,10 @@ SECRET_SKIP_FILES = {"sanitization.md", "sanitization-appendix.md", "sanitize_ch
 # BLOCK_KW 命中 = 必须处理（指向真客户、真账号、真机器）
 # INFO_KW 命中 = 允许保留（仓名与平台名，属于「来源可追」必需信息）
 BLOCK_KW = [
-    # 2026-12-13 仓库转公开后，从必挡词里撤掉了 GitHub 账号名：
-    # 它现在就写在公开仓库的 URL 里（README 的 clone 命令），不再是秘密；
-    # 继续把它当必挡词，会让「主页写真实地址」与「脱敏全绿」变成二选一。
+    # GitHub 账号名不加回必挡词（虽然仓库现在是 private）：
+    # README 的 clone 命令里写了真实地址，其他 agent 靠它拉库；
+    # 把账号名当必挡词会让「主页写可用的地址」与「脱敏全绿」二选一。
+    # 它属于 INFO_KW 的定位：来源可追的必需信息，允许保留。
     "隆基", "精控", "LENOVO", "Administrator", "小老板",
 ]
 INFO_KW = [
