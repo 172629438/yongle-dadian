@@ -34,6 +34,7 @@
 | 完整案例 | `50-cases/` |
 | 可复用的结构 | `60-patterns/` |
 | 这个库自己的规矩 | `90-meta/editorial-principles.md` · `90-meta/sanitization.md` |
+| **这个库由谁管、能自己做什么** | **`90-meta/AUTONOMY.md`**（仓库级三色分区 + 自证义务） |
 | **四仓精读的原始判定** | `90-meta/repo-inventory/README.md` |
 | 本轮的实跑证据 | `90-meta/验证记录.md` |
 | **换一个宿主时该改什么** | **`90-meta/通用性说明.md`** |
