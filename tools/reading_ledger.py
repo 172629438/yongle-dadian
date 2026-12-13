@@ -168,7 +168,13 @@ def cmd_mark(args):
 
 
 def cmd_mark_batch(args):
-    """一次标记一批（从 stdin 读路径，一行一个）——批量读时用。"""
+    """一次标记一批（从 stdin 读路径，一行一个）——批量读时用。
+
+    已知问题（2026-12-14 实测）：**会静默漏掉第一行**。
+    实跑标的 10 个只成功 9 个，漏的正是首行 `00-START.md`；单条 mark 则正常。
+    未定位到根因（PowerShell 管道首行的 BOM / 编码 / 行缓冲三选一）。
+    规避：标完必须 `stat` 对数，或改用单条 mark。
+    """
     d = load()
     if not d:
         return 2
