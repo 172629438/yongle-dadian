@@ -29,7 +29,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {".git", "__pycache__", "node_modules"}
 
 
-def snap(root):
+TEXT_EXT = {".md", ".py", ".txt", ".json", ".yaml", ".yml", ".js", ".mjs", ".ts",
+            ".css", ".html", ".svg", ".sh", ".ps1", ".tmp", ".csv", ".toml", ".cfg", ".ini"}
+
+
+def snap(root, text_mode=False):
+    """文件 → sha256。
+
+    text_mode=True 时先把 CRLF 归一成 LF 再算。为什么要两种模式：
+    `.gitattributes` 写着 `*.md text eol=lf`，提交时 CRLF→LF 存储，检出也是 LF；
+    本地工作区如果还是 CRLF，逐字节比必然不同——那是换行，不是内容差。
+    只跑字节模式会造出大批假不一致；只跑文本模式会漏掉二进制差异。
+    """
     d = {}
     for dp, dn, fn in os.walk(root):
         dn[:] = [x for x in dn if x not in SKIP_DIRS]
@@ -37,7 +48,10 @@ def snap(root):
             p = os.path.join(dp, f)
             rel = os.path.relpath(p, root).replace(os.sep, "/")
             with open(p, "rb") as fh:
-                d[rel] = hashlib.sha256(fh.read()).hexdigest()
+                data = fh.read()
+            if text_mode and os.path.splitext(f)[1].lower() in TEXT_EXT:
+                data = data.replace(b"\r\n", b"\n")
+            d[rel] = hashlib.sha256(data).hexdigest()
     return d
 
 
