@@ -128,14 +128,16 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 189 | 2026-12-13（补录后） |
+| 文件总数 | 190 | 2026-12-13（补录后 + stats.py） |
 | md | 155 | 2026-12-13（补录后） |
-| py | 20 | 2026-12-13（补录后） |
-| tools/ 下检查器 | 19（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后） |
+| py | 21 | 2026-12-13（补录后 + stats.py） |
+| tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
 
-当前实测：155 个 md / 189 文件 / 20 个 py / 19 个检查器。
+当前实测：155 个 md / 190 文件 / 21 个 py / 20 个检查器。
 
 **变更留痕（黄区改台账数字必写）**：2026-12-13 md 130→126、检查器 3→6、文件数 137→145。因 12-11 后陆续新增（含本轮自治机制文件），本轮独立复核指出台账与实测不符。改前值 130 / 3 / 137，实测值 126 / 6 / 145。
+
+**变更留痕第三次（2026-12-13 深夜·库体测量）**：新增 `tools/stats.py`（库体测量器：规模 / 编号条目 / 硬软比 / 死引用分类），文件数 189→190、py 20→21、检查器 19→20。动因：诊断任务需要可复算的库体数字，手写统计已漂移三次。改前值 189 / 20 / 19，实测值 190 / 21 / 20。
 
 **变更留痕第二次**：2026-12-13 全量补录后，md 142→155（新增 `90-meta/backfill-log.md` + `missing-*.md` × 11 + `provenance-map.tsv`）、文件数 167→187、py 14→18（新增 `build_provenance` / `import_source` / `diff_by_text` / `retitle` / `fix_guide`）。动因：发现首版收录口径错误地剔除了大量具体操作判据，补录后重建溯源对账链路。
 
