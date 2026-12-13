@@ -33,28 +33,37 @@ TEXT_EXT = {".md", ".py", ".txt", ".json", ".yaml", ".yml", ".js", ".mjs", ".ts"
             ".css", ".html", ".svg", ".sh", ".ps1", ".tmp", ".csv", ".toml", ".cfg", ".ini"}
 
 
+def tracked(root):
+    """git 跟踪的文件清单。不用 os.walk——它会扫到 .gitignore 的本机配置（如 tools/_yd_roots.json），
+    那些文件木来就不该在远端，算成「only_local」是假告警。"""
+    r = subprocess.run(["git", "ls-files", "-z"], cwd=root, capture_output=True)
+    if r.returncode != 0:
+        return []
+    out = r.stdout.decode("utf-8", "replace").split("\x00")
+    return [x for x in out if x.strip()]
+
+
 def snap(root, text_mode=False):
-    """文件 → sha256。
+    """文件 → sha256。只算 git 跟踪的文件。
 
     text_mode=True 时先把 CRLF 归一成 LF 再算。为什么要两种模式：
     `.gitattributes` 写着 `*.md text eol=lf`，提交时 CRLF→LF 存储，检出也是 LF；
     本地工作区如果还是 CRLF，逐字节比必然不同——那是换行，不是内容差。
     只跑字节模式会造出大批假不一致；只跑文本模式会漏掉二进制差异。
 
-    「是不是文本」不靠后缀表判断（.cjs / .jsx / 无后缀的脚本都会漏），
-    直接看内容：不含 NUL 字节就当文本——这是 `git` 自己用的同一条判据。
+    「是不是文本」不靠后缀表判断（.cjs / .jsx / 无后缀脚本都会漏），
+    直接看内容：不含 NUL 字节就当文本——这是 git 自己判二进制的同一条规则。
     """
     d = {}
-    for dp, dn, fn in os.walk(root):
-        dn[:] = [x for x in dn if x not in SKIP_DIRS]
-        for f in fn:
-            p = os.path.join(dp, f)
-            rel = os.path.relpath(p, root).replace(os.sep, "/")
-            with open(p, "rb") as fh:
-                data = fh.read()
-            if text_mode and b"\x00" not in data[:8192]:
-                data = data.replace(b"\r\n", b"\n")
-            d[rel] = hashlib.sha256(data).hexdigest()
+    for rel in tracked(root):
+        p = os.path.join(root, rel.replace("/", os.sep))
+        if not os.path.isfile(p):
+            continue
+        with open(p, "rb") as fh:
+            data = fh.read()
+        if text_mode and b"\x00" not in data[:8192]:
+            data = data.replace(b"\r\n", b"\n")
+        d[rel] = hashlib.sha256(data).hexdigest()
     return d
 
 
