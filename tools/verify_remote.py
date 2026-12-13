@@ -40,6 +40,9 @@ def snap(root, text_mode=False):
     `.gitattributes` 写着 `*.md text eol=lf`，提交时 CRLF→LF 存储，检出也是 LF；
     本地工作区如果还是 CRLF，逐字节比必然不同——那是换行，不是内容差。
     只跑字节模式会造出大批假不一致；只跑文本模式会漏掉二进制差异。
+
+    「是不是文本」不靠后缀表判断（.cjs / .jsx / 无后缀的脚本都会漏），
+    直接看内容：不含 NUL 字节就当文本——这是 `git` 自己用的同一条判据。
     """
     d = {}
     for dp, dn, fn in os.walk(root):
@@ -49,7 +52,7 @@ def snap(root, text_mode=False):
             rel = os.path.relpath(p, root).replace(os.sep, "/")
             with open(p, "rb") as fh:
                 data = fh.read()
-            if text_mode and os.path.splitext(f)[1].lower() in TEXT_EXT:
+            if text_mode and b"\x00" not in data[:8192]:
                 data = data.replace(b"\r\n", b"\n")
             d[rel] = hashlib.sha256(data).hexdigest()
     return d
