@@ -35,8 +35,13 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VAULT = os.path.join(ROOT, "20-experience")
 META = os.path.join(ROOT, "90-meta")
-COMPANY = os.environ.get("HANA_COMPANY_EXP") or os.path.expanduser(
-    os.path.join("~", ".hanako", "repos", "172629438__Hana-company", "30-experience"))
+# 源仓本地路径。**2026-12-13 修：原来默认路径里硬编码了 GitHub 账号名**（`<owner>__Hana-company`），
+# 而 `sanitize_check.py` 把本文件列在 SKIP_FILES 里（因为它含源库路径与正则）——
+# **豁免造成的直接后果：账号名就在库里躺了很久没人发现。**
+# 现改为同 `intake.py` 一样从 `YD_REPOS_DIR` 取，默认值不含任何账号。
+_REPOS_DIR = os.environ.get("YD_REPOS_DIR", "")
+COMPANY = os.environ.get("HANA_COMPANY_EXP") or (
+    os.path.join(_REPOS_DIR, "Hana-company", "30-experience") if _REPOS_DIR else "")
 
 # (源文件, 库内文件, 域号)
 PAIRS = [

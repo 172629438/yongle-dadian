@@ -22,8 +22,10 @@ import re
 import sys
 
 VAULT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "20-experience")
-COMPANY = os.environ.get("HANA_COMPANY_EXP") or os.path.expanduser(
-    os.path.join("~", ".hanako", "repos", "172629438__Hana-company", "30-experience"))
+# 源仓本地路径。**2026-12-13 修：去掉硬编码的 GitHub 账号名**。
+_REPOS_DIR = os.environ.get("YD_REPOS_DIR", "")
+COMPANY = os.environ.get("HANA_COMPANY_EXP") or (
+    os.path.join(_REPOS_DIR, "Hana-company", "30-experience") if _REPOS_DIR else "")
 
 # company 的 C 编号 -> 库内域名
 PAIRS = [
