@@ -1,0 +1,48 @@
+#!/bin/sh
+# 提交信息三要素校验：改了什么 / 凭什么 / 怎么验的。
+# 这是 AUTONOMY.md 第三节「提交信息里必须能看出」的技术实现。
+# 启用：git config core.hooksPath .githooks
+
+MSG_FILE="$1"
+[ -f "$MSG_FILE" ] || exit 0
+
+# 去掉注释行与空行
+BODY=$(grep -v '^#' "$MSG_FILE" | grep -v '^[[:space:]]*$')
+LINES=$(printf '%s\n' "$BODY" | wc -l | tr -d ' ')
+CHARS=$(printf '%s' "$BODY" | wc -c | tr -d ' ')
+SUBJECT=$(printf '%s\n' "$BODY" | head -n 1)
+
+fail() {
+    echo ""
+    echo "=============================================="
+    echo "提交信息不合格：$1"
+    echo ""
+    echo "要求（AUTONOMY.md 第三节）：改了什么 / 凭什么 / 怎么验的，三样都要看得出。"
+    echo "示例："
+    echo "  fix(charter): 红区补 7 条"
+    echo ""
+    echo "  复核指出章程自身不在任何区，改章程无程序。"
+    echo "  现补：修宪程序 / 两层取严 / 检查器与台账纳入红区。"
+    echo ""
+    echo "  验证：run_all 四件全绿 exit=0；hook 放行本次提交。"
+    echo ""
+    echo "绕过（仅限非脱敏类）：git commit --no-verify"
+    echo "=============================================="
+    exit 1
+}
+
+# 1. subject 够长
+[ ${#SUBJECT} -lt 10 ] && fail "标题太短（<10 字符），看不出改了什么"
+
+# 2. 有正文（不是只有一行标题）
+[ "$LINES" -lt 3 ] && fail "没有正文（需 ≥3 行），凭什么与怎么验的写在哪"
+
+# 3. 总长度下限
+[ "$CHARS" -lt 80 ] && fail "正文太短（<80 字符）"
+
+# 4. 必须出现验证类词
+if ! printf '%s' "$BODY" | grep -qiE '验证|实测|复跑|exit|判据|证据|检查|通过|green|PASS'; then
+    fail "没写「怎么验的」（需出现 验证/实测/复跑/exit/判据/证据/检查/PASS 之一）"
+fi
+
+exit 0
