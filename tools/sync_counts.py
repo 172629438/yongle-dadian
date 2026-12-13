@@ -89,14 +89,28 @@ def main():
     log = re.sub(r"当前实测：\d+ 个 md / \d+ 文件 / \d+ 个 py / \d+ 个检查器",
                  f"当前实测：{mds} 个 md / {files} 文件 / {pys} 个 py / {checkers} 个检查器", log)
 
+    # 5) QUICKSTART 里的同一口径数字（2026-12-13 补：selfcheck 只管 INDEX 与 intake-log，
+    #    QUICKSTART 与 README 的数字无人管——实测漂移过 133→190）
+    qs_changed = False
+    qs_p = os.path.join(ROOT, "QUICKSTART.md")
+    if os.path.isfile(qs_p):
+        qs = read(qs_p)
+        qs2 = re.sub(r"\*\*\d+ 个文件（\d+ 份 md）",
+                     f"**{files} 个文件（{mds} 份 md）", qs)
+        if qs2 != qs:
+            write(qs_p, qs2)
+            qs_changed = True
+
     changed = []
     if idx != orig_idx:
         changed.append("INDEX.md")
     if log != orig_log:
         changed.append("90-meta/intake-log.md")
+    if qs_changed:
+        changed.append("QUICKSTART.md")
 
     if not changed:
-        print("四处声明已与实测一致，无需改动")
+        print("五处声明已与实测一致，无需改动")
         return 0
 
     if not args.reason:

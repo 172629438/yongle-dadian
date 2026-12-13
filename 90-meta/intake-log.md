@@ -135,6 +135,8 @@ python tools/verify_remote.py
 
 当前实测：161 个 md / 201 文件 / 26 个 py / 25 个检查器。
 
+**变更留痕（2026-12-13·sync_counts）**：QUICKSTART 文件数 190→201、md 155→161（新增脚本与文档后未同步；sync_counts 新增此条规则）。改前值 201 文件 / 161 md；实测值 201 文件 / 161 md / 26 py / 25 检查器。
+
 **变更留痕（2026-12-13·sync_counts）**：新增 tools/check_tools_refs.py（补 link_check 对 tools/ 目录的检查盲区）。改前值 200 文件 / 161 md；实测值 201 文件 / 161 md / 26 py / 25 检查器。
 
 **变更留痕（2026-12-13·sync_counts）**：新增 tools/refrank.py（被引排行，用来客观判断哪些篇目该全文读）；tripwire 与 stats 的条目正则修正后重生成动作索引（454→1036 条）。改前值 199 文件 / 161 md；实测值 200 文件 / 161 md / 25 py / 24 检查器。
