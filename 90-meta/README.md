@@ -51,7 +51,7 @@
 
 | 文件 | 生成器 | 重跑时机 |
 |---|---|---|
-| `cut-index.md` | `tools/build_cut_index.py` | 剔除表变动后 |
+| `cut-index.md` | `tools/build_cut_index.py` | 剔除表变动后。**已知局限（2026-12-13 核实）**：它基于**首版剔除口径**生成，而 2026-12-13 已改为全量收录——部分「剔除理由」（如「特定项目的审查过程记录」）已不再适用。**当历史追溯用，不当现行口径用** |
 | `provenance-map.tsv` | `tools/build_provenance.py` | 收录变动后 |
 | `specs-batch*.txt`（4 份） | 手工分批的收录清单（**例外：这四份是手写的**） | 新增批次时手写 |
 | `deleted-files.txt` | 手写 + `deadref_check.py --add`（**红区：改它必须问**） | 每次删除前 |
