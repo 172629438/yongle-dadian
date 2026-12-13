@@ -32,8 +32,9 @@ EXEMPT = [
     "diff_by_text.py", "compare_company.py",
 ]
 
-# 与 sanitize_check.py 的 BLOCK_KW 一致
-BLOCK_KW = ["隆基", "精控", "172629438", "LENOVO", "Administrator", "小老板"]
+# 与 sanitize_check.py 的 BLOCK_KW 一致（那边改了这里要跟）
+# 注：GitHub 账号名已于 2026-12-13 从必挡词里撤出（仓库转公开后它写在 URL 里）
+BLOCK_KW = ["隆基", "精控", "LENOVO", "Administrator", "小老板"]
 
 # 合法的「词表用法」：脱敏工具必须把这些词作为待替换的 key 写出来。
 # 判据不是「出现就报」，而是「出现在不该出现的地方才报」——

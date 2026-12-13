@@ -20,7 +20,7 @@
 ## 三行安装
 
 ```bash
-git clone https://github.com/<owner>/yongle-dadian.git
+git clone https://github.com/172629438/yongle-dadian.git
 cd yongle-dadian
 python tools/run_all.py
 ```
