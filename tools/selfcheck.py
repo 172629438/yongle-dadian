@@ -73,10 +73,10 @@ def walk(skip_git=True):
     out = []
     for base, dirs, files in os.walk(ROOT):
         if skip_git:
-            # 技能库是外部收录内容（523 个第三方技能，带自己的 references/assets）。
-            # 算进「本库有多少文件」会让这个数字失去意义（13045 md 里 99% 不是本库写的）。
+            # 技能库是外部收录内容（994 个第三方技能，带自己的 references/assets）。
+            # 算进「本库有多少文件」会让这个数字失去意义（上万篇 md 里 99% 不是本库写的）。
             # 技能库自己的规模单列在 check_skill_lib()。
-            dirs[:] = [d for d in dirs if d not in (".git", "__pycache__", "技能库", "_variants")]
+            dirs[:] = [d for d in dirs if d not in (".git", "__pycache__", "node_modules", "技能库", "_variants")]
         for f in files:
             # 与 .gitignore 的 `_*.txt` / `_*.json` 保持一致：下划线开头的临时产物不入库，
             # 也不该被算进库体数字——否则「为了取证而写的文件」会改变被取证的数（实测 226→227）。
