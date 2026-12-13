@@ -128,12 +128,16 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 190 | 2026-12-13（补录后 + stats.py） |
-| md | 155 | 2026-12-13（补录后） |
-| py | 21 | 2026-12-13（补录后 + stats.py） |
+| 文件总数 | 192 | 2026-12-13（补录后 + stats.py） |
+| md | 156 | 2026-12-13（补录后） |
+| py | 22 | 2026-12-13（补录后 + stats.py） |
 | tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
 
-当前实测：155 个 md / 190 文件 / 21 个 py / 20 个检查器。
+当前实测：156 个 md / 192 文件 / 22 个 py / 21 个检查器。
+
+**变更留痕（2026-12-13·sync_counts）**：口径修正：py 字段取 tools/ 口径（与历史 20/21 一致），并非全库 py 数。改前值 192 文件 / 156 md；实测值 192 文件 / 156 md / 22 py / 21 检查器。
+
+**变更留痕（2026-12-13·sync_counts）**：新增 90-meta/diagnosis-弱模型可执行性-20261213.md 诊断报告 + tools/sync_counts.py 数字同步器。改前值 190 文件 / 155 md；实测值 192 文件 / 156 md / 24 py / 21 检查器。
 
 **变更留痕（黄区改台账数字必写）**：2026-12-13 md 130→126、检查器 3→6、文件数 137→145。因 12-11 后陆续新增（含本轮自治机制文件），本轮独立复核指出台账与实测不符。改前值 130 / 3 / 137，实测值 126 / 6 / 145。
 

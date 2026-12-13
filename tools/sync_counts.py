@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+sync_counts.py · 数字同步器
+
+**本库原创。** 不来自任何来源仓。
+
+为什么需要它：selfcheck.py 要求 INDEX.md 与 intake-log.md 里的数字与磁盘实测一致，
+而每次新增/删除一个文件，就要四处联动改（INDEX 开头 / INDEX 末尾 / 台账表格 / 台账末尾）。
+手改四次、忘一次就红。这是「证据锁」的代价，得用工具付。
+
+设计原则（照 selfcheck.py 的立场）：**改数字是黄区动作，必须留痕。**
+所以本脚本强制要求 --reason，并把「改前值 → 改成值」写进 intake-log 的变更留痕区。
+没有 --reason 就只报告不修改，退出码 1。
+
+用法：
+  python tools/sync_counts.py --reason "新增 00-START.md"          # 改
+  python tools/sync_counts.py                                      # 只报告差多少
+"""
+import argparse
+import io
+import os
+import re
+import sys
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP = {".git", "__pycache__", "node_modules"}
+
+
+def read(p):
+    with io.open(p, encoding="utf-8") as f:
+        return f.read()
+
+
+def write(p, t):
+    with io.open(p, "w", encoding="utf-8", newline="\n") as f:
+        f.write(t)
+
+
+def real_counts():
+    """返回 (全库文件数, 全库 md 数, tools/ 下 py 数, 检查器数)。
+    py 取 tools/ 口径，与 intake-log 历史口径一致（2026-12-13 前的 20/21 都是 tools 口径）。
+    """
+    files = 0
+    mds = 0
+    for dp, dn, fn in os.walk(ROOT):
+        dn[:] = [d for d in dn if d not in SKIP]
+        for f in fn:
+            files += 1
+            if f.endswith(".md"):
+                mds += 1
+    tools_py = len([f for f in os.listdir(os.path.join(ROOT, "tools")) if f.endswith(".py")])
+    checkers = len([f for f in os.listdir(os.path.join(ROOT, "tools"))
+                    if f.endswith(".py") and f != "intake.py"])
+    return files, mds, tools_py, checkers
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--reason", help="为什么改（必填才会真正写入）")
+    args = ap.parse_args()
+
+    files, mds, pys, checkers = real_counts()
+    print(f"实测：{files} 文件 / {mds} md / tools {pys} py / {checkers} 检查器（不含 intake.py）")
+
+    idx_p = os.path.join(ROOT, "INDEX.md")
+    log_p = os.path.join(ROOT, "90-meta", "intake-log.md")
+    idx, log = read(idx_p), read(log_p)
+    orig_idx, orig_log = idx, log
+
+    # 1) INDEX 开头声明
+    m = re.search(r"(\d+)\s*个文件（\s*(\d+)\s*份\s*md）", idx)
+    if not m:
+        print("FAIL INDEX.md 找不到『N 个文件（M 份 md）』声明，无法同步")
+        return 1
+    old_files, old_mds = int(m.group(1)), int(m.group(2))
+    idx = idx[:m.start()] + f"{files} 个文件（{mds} 份 md）" + idx[m.end():]
+
+    # 2) INDEX 末尾『当前 N 个 md』（可能不存在）
+    idx = re.sub(r"当前：\s*(\d+)\s*个\s*md", f"当前：{mds} 个 md", idx)
+
+    # 3) 台账表格
+    log = re.sub(r"(\|\s*文件总数\s*\|\s*)\d+", r"\g<1>%d" % files, log)
+    log = re.sub(r"(\|\s*md\s*\|\s*)\d+", r"\g<1>%d" % mds, log)
+    log = re.sub(r"(\|\s*py\s*\|\s*)\d+", r"\g<1>%d" % pys, log)
+
+    # 4) 台账末尾「当前实测：…」
+    log = re.sub(r"当前实测：\d+ 个 md / \d+ 文件 / \d+ 个 py / \d+ 个检查器",
+                 f"当前实测：{mds} 个 md / {files} 文件 / {pys} 个 py / {checkers} 个检查器", log)
+
+    changed = []
+    if idx != orig_idx:
+        changed.append("INDEX.md")
+    if log != orig_log:
+        changed.append("90-meta/intake-log.md")
+
+    if not changed:
+        print("四处声明已与实测一致，无需改动")
+        return 0
+
+    if not args.reason:
+        print("需要改动：" + " / ".join(changed))
+        print("这是黄区动作（改台账数字），必须给 --reason 并留痕。未写入。")
+        return 1
+
+    # 追加变更留痕（插在台账末尾「当前实测」段之后的第一条留痕之前，保持倒序阅读习惯）
+    stamp = date.today().isoformat()
+    note = (f"\n**变更留痕（{stamp}·sync_counts）**：{args.reason}。"
+            f"改前值 {old_files} 文件 / {old_mds} md；实测值 {files} 文件 / {mds} md / {pys} py / {checkers} 检查器。\n")
+    anchor = "**变更留痕"
+    if anchor in log:
+        i = log.index(anchor)
+        log = log[:i] + note.lstrip("\n") + "\n" + log[i:]
+    else:
+        log = log.rstrip() + "\n" + note
+
+    write(idx_p, idx)
+    write(log_p, log)
+    print("已同步：" + " / ".join(changed) + "（留痕已写入 intake-log）")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.exit(main())
