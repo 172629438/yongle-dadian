@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 197 | 2026-12-13（补录后 + stats.py） |
-| md | 159 | 2026-12-13（补录后） |
+| 文件总数 | 198 | 2026-12-13（补录后 + stats.py） |
+| md | 160 | 2026-12-13（补录后） |
 | py | 24 | 2026-12-13（补录后 + stats.py） |
 | tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
 
-当前实测：159 个 md / 197 文件 / 24 个 py / 23 个检查器。
+当前实测：160 个 md / 198 文件 / 24 个 py / 23 个检查器。
+
+**变更留痕（2026-12-13·sync_counts）**：删 10-skills/NOT-for边界 的 144 行技能名对照表（留方法）、新增 50-cases/案例-资产库可执行性改造.md、重写 10-skills 与 50-cases 两个 README。改前值 197 文件 / 159 md；实测值 198 文件 / 160 md / 24 py / 23 检查器。
 
 **变更留痕（2026-12-13·sync_counts）**：新增 tools/normalize_eol.py（行尾归一：verify_remote 报的 32 处『内容差异』实为 CRLF vs LF）。改前值 196 文件 / 159 md；实测值 197 文件 / 159 md / 24 py / 23 检查器。
 
