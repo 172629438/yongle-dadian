@@ -17,7 +17,6 @@
 | `beautifulsoup4` | `pip install beautifulsoup4`（或 `uv pip install beautifulsoup4`） |
 | `beautifulsoup4`（import 名是 `bs4`） | `pip install beautifulsoup4`（或 `uv pip install beautifulsoup4`） |
 | `cairosvg` | `pip install cairosvg`（或 `uv pip install cairosvg`） |
-| `confirm_ui` | `pip install confirm_ui`（或 `uv pip install confirm_ui`） |
 | `curl_cffi` | `pip install curl_cffi`（或 `uv pip install curl_cffi`） |
 | `python-docx`（import 名是 `docx`） | `pip install python-docx`（或 `uv pip install python-docx`） |
 | `ebooklib` | `pip install ebooklib`（或 `uv pip install ebooklib`） |
@@ -25,10 +24,7 @@
 | `edge_tts` | `pip install edge_tts`（或 `uv pip install edge_tts`） |
 | `pymupdf`（import 名是 `fitz`） | `pip install pymupdf`（或 `uv pip install pymupdf`） |
 | `flask` | `pip install flask`（或 `uv pip install flask`） |
-| `google` | `pip install google`（或 `uv pip install google`） |
 | `google-genai` | `pip install google-genai`（或 `uv pip install google-genai`） |
-| `image_backends` | `pip install image_backends`（或 `uv pip install image_backends`） |
-| `image_sources` | `pip install image_sources`（或 `uv pip install image_sources`） |
 | `lxml` | `pip install lxml`（或 `uv pip install lxml`） |
 | `mammoth` | `pip install mammoth`（或 `uv pip install mammoth`） |
 | `markdownify` | `pip install markdownify`（或 `uv pip install markdownify`） |
@@ -39,23 +35,14 @@
 | `pathops` | `pip install pathops`（或 `uv pip install pathops`） |
 | `playwright` | `pip install playwright`（或 `uv pip install playwright`） |
 | `python-pptx`（import 名是 `pptx`） | `pip install python-pptx`（或 `uv pip install python-pptx`） |
-| `pptx_ooxml` | `pip install pptx_ooxml`（或 `uv pip install pptx_ooxml`） |
-| `pptx_shapes` | `pip install pptx_shapes`（或 `uv pip install pptx_shapes`） |
-| `project_management` | `pip install project_management`（或 `uv pip install project_management`） |
 | `python-pptx` | `pip install python-pptx`（或 `uv pip install python-pptx`） |
 | `rapidocr` | `pip install rapidocr`（或 `uv pip install rapidocr`） |
 | `reportlab` | `pip install reportlab`（或 `uv pip install reportlab`） |
 | `requests` | `pip install requests`（或 `uv pip install requests`） |
 | `skia-pathops` | `pip install skia-pathops`（或 `uv pip install skia-pathops`） |
-| `spec_review` | `pip install spec_review`（或 `uv pip install spec_review`） |
 | `stable_whisper` | `pip install stable_whisper`（或 `uv pip install stable_whisper`） |
-| `svg_editor` | `pip install svg_editor`（或 `uv pip install svg_editor`） |
-| `svg_finalize` | `pip install svg_finalize`（或 `uv pip install svg_finalize`） |
-| `svg_quality` | `pip install svg_quality`（或 `uv pip install svg_quality`） |
 | `svglib` | `pip install svglib`（或 `uv pip install svglib`） |
-| `template_import` | `pip install template_import`（或 `uv pip install template_import`） |
 | `tiktoken` | `pip install tiktoken`（或 `uv pip install tiktoken`） |
-| `tts_backends` | `pip install tts_backends`（或 `uv pip install tts_backends`） |
 | `uharfbuzz` | `pip install uharfbuzz`（或 `uv pip install uharfbuzz`） |
 | `urllib3` | `pip install urllib3`（或 `uv pip install urllib3`） |
 | `werkzeug` | `pip install werkzeug`（或 `uv pip install werkzeug`） |

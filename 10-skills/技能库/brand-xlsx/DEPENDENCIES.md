@@ -8,7 +8,7 @@
 
 | 包 | 装法 |
 |---|---|
-| `brandkit` | `pip install brandkit`（或 `uv pip install brandkit`） |
+| `brandkit` | **装不上**（上游残缺）：PyPI 无此包（404）；技能自带 scripts/cli.py 要 from brandkit.cli import main，但 brandkit/ 目录在源仓也不存在——上游就是坏的 |
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import brandkit"` 确认。
 

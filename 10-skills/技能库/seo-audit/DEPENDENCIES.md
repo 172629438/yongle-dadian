@@ -10,9 +10,8 @@
 |---|---|
 | `beautifulsoup4`（import 名是 `bs4`） | `pip install beautifulsoup4`（或 `uv pip install beautifulsoup4`） |
 | `google` | `pip install google`（或 `uv pip install google`） |
-| `googleapiclient` | `pip install googleapiclient`（或 `uv pip install googleapiclient`） |
+| `google-api-python-client`（import 名是 `googleapiclient`） | `pip install google-api-python-client`（或 `uv pip install google-api-python-client`） |
 | `htmldate` | `pip install htmldate`（或 `uv pip install htmldate`） |
-| `lib` | `pip install lib`（或 `uv pip install lib`） |
 | `lxml` | `pip install lxml`（或 `uv pip install lxml`） |
 | `matplotlib` | `pip install matplotlib`（或 `uv pip install matplotlib`） |
 | `numpy` | `pip install numpy`（或 `uv pip install numpy`） |
@@ -31,9 +30,9 @@
 - `import: google`
 - `import: googleapiclient`
 - `import: htmldate`
-- `import: lib`
 - `import: lxml`
 - `import: matplotlib`
 - `import: numpy`
+- `import: openpyxl`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

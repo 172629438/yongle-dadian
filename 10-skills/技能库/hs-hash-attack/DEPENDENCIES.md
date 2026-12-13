@@ -16,12 +16,14 @@
 
 | 工具 | 用途 | Windows | macOS | Linux |
 |---|---|---|---|---|
+| `hashcat` | GPU 破解 | `winget install Hashcat.Hashcat` | `brew install hashcat` | `sudo apt install hashcat` |
 | `john` | John the Ripper | `从官网下 Windows 版` | `brew install john` | `sudo apt install john` |
 
 > 装完要开新终端（PATH 才会刷新）。Windows 上用 `where <工具>`、macOS/Linux 用 `which <工具>` 确认。
 
 ## 判定依据（抓到的原文片段）
 
+- `SKILL.md 行首命令: hashcat`
 - `SKILL.md 安装语境/命令: john`
 - `SKILL.md import/安装: requests（HTTP）`
 

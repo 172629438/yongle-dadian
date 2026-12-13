@@ -12,7 +12,6 @@
 | `copilot` | `pip install copilot`（或 `uv pip install copilot`） |
 | `httpx` | `pip install httpx`（或 `uv pip install httpx`） |
 | `opentelemetry` | `pip install opentelemetry`（或 `uv pip install opentelemetry`） |
-| `src` | `pip install src`（或 `uv pip install src`） |
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import azure"` 确认。
 
@@ -30,7 +29,6 @@
 - `import: copilot`
 - `import: httpx`
 - `import: opentelemetry`
-- `import: src`
 - `SKILL.md 安装语境/命令: gh`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

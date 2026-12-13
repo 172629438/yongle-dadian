@@ -20,6 +20,7 @@
 | 工具 | 用途 | Windows | macOS | Linux |
 |---|---|---|---|---|
 | `ffmpeg` | 视频转码/抽帧 | `winget install Gyan.FFmpeg` | `brew install ffmpeg` | `sudo apt install ffmpeg` |
+| `ffprobe` | 随 ffmpeg 一起安装 | `随 ffmpeg` | `随 ffmpeg` | `随 ffmpeg` |
 | `playwright` | 浏览器自动化 | `pip install playwright && playwright install chromium` | `pip install playwright && playwright install chromium` | `pip install playwright && playwright install chromium` |
 | `selenium` | 浏览器自动化 | `pip install selenium` | `pip install selenium` | `pip install selenium` |
 | `whisper` | 语音转写 | `pip install openai-whisper` | `pip install openai-whisper` | `pip install openai-whisper` |
@@ -30,11 +31,11 @@
 
 - `SKILL.md pip install: openai-whisper`
 - `SKILL.md pip install: openai-whisper`
-- `SKILL.md 安装语境/命令: ffmpeg`
+- `SKILL.md 行首命令: ffmpeg`
+- `SKILL.md 行首命令: ffprobe`
 - `SKILL.md 安装语境/命令: playwright`
 - `SKILL.md 安装语境/命令: selenium`
-- `SKILL.md 安装语境/命令: whisper`
+- `SKILL.md 行首命令: whisper`
 - `SKILL.md 提及库: openpyxl（Excel）`
-- `SKILL.md 提及库: selenium（浏览器自动化）`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

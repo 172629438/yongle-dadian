@@ -29,7 +29,7 @@
 
 - `SKILL.md pip install: z3-solver`
 - `SKILL.md 安装语境/命令: ffmpeg`
-- `SKILL.md 安装语境/命令: docker`
+- `SKILL.md 行首命令: docker`
 - `SKILL.md import/安装: numpy（数值）`
 - `SKILL.md import/安装: PIL（图像）`
 - `SKILL.md import/安装: requests（HTTP）`

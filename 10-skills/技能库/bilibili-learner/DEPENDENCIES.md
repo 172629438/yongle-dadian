@@ -19,6 +19,7 @@
 
 | 工具 | 用途 | Windows | macOS | Linux |
 |---|---|---|---|---|
+| `whisper` | 语音转写 | `pip install openai-whisper` | `pip install openai-whisper` | `pip install openai-whisper` |
 | `yt-dlp` | 视频下载 | `winget install yt-dlp.yt-dlp` | `brew install yt-dlp` | `pip install yt-dlp` |
 
 > 装完要开新终端（PATH 才会刷新）。Windows 上用 `where <工具>`、macOS/Linux 用 `which <工具>` 确认。
@@ -27,7 +28,8 @@
 
 - `import: faster_whisper`
 - `import: requests`
-- `SKILL.md 安装语境/命令: yt-dlp`
+- `SKILL.md 行首命令: yt-dlp`
+- `SKILL.md 行首命令: whisper`
 - `SKILL.md 提及库: python-docx（DOCX）`
 - `SKILL.md import/安装: requests（HTTP）`
 - `SKILL.md 提及库: faster-whisper（语音转写）`

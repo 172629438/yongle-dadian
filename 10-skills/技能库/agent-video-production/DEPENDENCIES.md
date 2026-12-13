@@ -9,11 +9,13 @@
 | 工具 | 用途 | Windows | macOS | Linux |
 |---|---|---|---|---|
 | `ffmpeg` | 视频转码/抽帧 | `winget install Gyan.FFmpeg` | `brew install ffmpeg` | `sudo apt install ffmpeg` |
+| `ffprobe` | 随 ffmpeg 一起安装 | `随 ffmpeg` | `随 ffmpeg` | `随 ffmpeg` |
 
 > 装完要开新终端（PATH 才会刷新）。Windows 上用 `where <工具>`、macOS/Linux 用 `which <工具>` 确认。
 
 ## 判定依据（抓到的原文片段）
 
-- `SKILL.md 安装语境/命令: ffmpeg`
+- `SKILL.md 行首命令: ffmpeg`
+- `SKILL.md 行首命令: ffprobe`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

@@ -29,7 +29,7 @@ python tools/run_all.py
 **看到什么算成功**：
 
 ```
-  PASS 7 项检查通过，0 条提示
+  PASS 8 项检查通过，0 条提示
   OK   sanitize   exit=0
   OK   link       exit=0
   OK   deadref    exit=0

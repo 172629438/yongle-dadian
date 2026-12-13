@@ -13,7 +13,6 @@
 | `numpy` | `pip install numpy`（或 `uv pip install numpy`） |
 | `openpyxl` | `pip install openpyxl`（或 `uv pip install openpyxl`） |
 | `pandas` | `pip install pandas`（或 `uv pip install pandas`） |
-| `references` | `pip install references`（或 `uv pip install references`） |
 | `scikit-learn`（import 名是 `sklearn`） | `pip install scikit-learn`（或 `uv pip install scikit-learn`） |
 | `toad` | `pip install toad`（或 `uv pip install toad`） |
 | `tqdm` | `pip install tqdm`（或 `uv pip install tqdm`） |
@@ -27,8 +26,8 @@
 - `import: numpy`
 - `import: openpyxl`
 - `import: pandas`
-- `import: references`
 - `import: sklearn`
 - `import: toad`
+- `import: tqdm`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

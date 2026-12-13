@@ -31,7 +31,7 @@
 ## 判定依据（抓到的原文片段）
 
 - `SKILL.md npm install: @playwright/cli@0.1`
-- `SKILL.md 安装语境/命令: playwright`
+- `SKILL.md 行首命令: playwright`
 - `SKILL.md 提及库: playwright（浏览器自动化）`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

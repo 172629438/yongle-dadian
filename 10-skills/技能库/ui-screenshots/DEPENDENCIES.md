@@ -28,7 +28,7 @@
 
 - `SKILL.md pip install: playwright`
 - `SKILL.md pip install: mss`
-- `SKILL.md 安装语境/命令: playwright`
+- `SKILL.md 行首命令: playwright`
 - `SKILL.md 安装语境/命令: chromium`
 - `SKILL.md 提及库: pillow（图像）`
 - `SKILL.md import/安装: PIL（图像）`

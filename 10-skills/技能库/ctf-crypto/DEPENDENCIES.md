@@ -28,7 +28,7 @@
 - `SKILL.md pip install: pycryptodome`
 - `SKILL.md pip install: coppersmith`
 - `SKILL.md pip install: coppersmith`
-- `SKILL.md 安装语境/命令: hashcat`
+- `SKILL.md 行首命令: hashcat`
 - `SKILL.md 提及库: sympy（符号计算）`
 - `SKILL.md 提及库: cryptography（加密）`
 - `SKILL.md 提及库: pycryptodome（加密）`

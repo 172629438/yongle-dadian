@@ -27,6 +27,7 @@
 | `hashcat` | GPU 破解 | `winget install Hashcat.Hashcat` | `brew install hashcat` | `sudo apt install hashcat` |
 | `impacket` | 网络协议工具集 | `pip install impacket` | `pip install impacket` | `pip install impacket` |
 | `john` | John the Ripper | `从官网下 Windows 版` | `brew install john` | `sudo apt install john` |
+| `pdftotext` | PDF 取文本（poppler） | `scoop install poppler` | `brew install poppler` | `sudo apt install poppler-utils` |
 | `tshark` | 命令行抓包 | `随 Wireshark` | `brew install wireshark` | `sudo apt install tshark` |
 | `wireshark` | 抓包分析（tshark 命令行随附） | `winget install WiresharkFoundation.Wireshark` | `brew install --cask wireshark` | `sudo apt install wireshark` |
 
@@ -35,12 +36,12 @@
 ## 判定依据（抓到的原文片段）
 
 - `SKILL.md pip install: volatility3`
-- `SKILL.md 安装语境/命令: ffmpeg`
+- `SKILL.md 行首命令: ffmpeg`
 - `SKILL.md 安装语境/命令: ffprobe`
+- `SKILL.md 行首命令: pdftotext`
 - `SKILL.md 安装语境/命令: docker`
 - `SKILL.md 安装语境/命令: apktool`
 - `SKILL.md 安装语境/命令: adb`
-- `SKILL.md 安装语境/命令: hashcat`
-- `SKILL.md 安装语境/命令: john`
+- `SKILL.md 行首命令: hashcat`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

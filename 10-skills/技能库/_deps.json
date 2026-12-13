@@ -90,7 +90,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: netexec"
+   "SKILL.md 行首命令: netexec"
   ]
  },
  "activity-log": {
@@ -251,13 +251,17 @@
   ]
  },
  "agent-safety": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "gh (github)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: gh"
+  ]
  },
  "agent-skill-stack": {
   "level": "zero",
@@ -282,12 +286,14 @@
   "python": [],
   "node": [],
   "system": [
-   "ffmpeg (media)"
+   "ffmpeg (media)",
+   "ffprobe (media)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: ffmpeg"
+   "SKILL.md 行首命令: ffmpeg",
+   "SKILL.md 行首命令: ffprobe"
   ]
  },
  "agentic-eval": {
@@ -739,6 +745,7 @@
   "node": [],
   "system": [
    "ffmpeg (media)",
+   "ffprobe (media)",
    "playwright (browser)",
    "selenium (browser)",
    "whisper (asr)"
@@ -748,10 +755,11 @@
   "evidence": [
    "SKILL.md pip install: openai-whisper",
    "SKILL.md pip install: openai-whisper",
-   "SKILL.md 安装语境/命令: ffmpeg",
+   "SKILL.md 行首命令: ffmpeg",
+   "SKILL.md 行首命令: ffprobe",
    "SKILL.md 安装语境/命令: playwright",
    "SKILL.md 安装语境/命令: selenium",
-   "SKILL.md 安装语境/命令: whisper",
+   "SKILL.md 行首命令: whisper",
    "SKILL.md 提及库: openpyxl（Excel）",
    "SKILL.md 提及库: selenium（浏览器自动化）",
    "SKILL.md 提及库: playwright（浏览器自动化）",
@@ -1066,6 +1074,7 @@
   ],
   "node": [],
   "system": [
+   "whisper (asr)",
    "yt-dlp (download)"
   ],
   "credentials": [],
@@ -1073,7 +1082,8 @@
   "evidence": [
    "import: faster_whisper",
    "import: requests",
-   "SKILL.md 安装语境/命令: yt-dlp",
+   "SKILL.md 行首命令: yt-dlp",
+   "SKILL.md 行首命令: whisper",
    "SKILL.md 提及库: python-docx（DOCX）",
    "SKILL.md import/安装: requests（HTTP）",
    "SKILL.md 提及库: faster-whisper（语音转写）"
@@ -1098,7 +1108,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "brainstorming": {
@@ -1238,7 +1248,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "browser-automation": {
@@ -1447,7 +1457,7 @@
    "import: playwright",
    "SKILL.md pip install: playwright",
    "SKILL.md pip install: playwright",
-   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 行首命令: playwright",
    "SKILL.md 安装语境/命令: chromium",
    "SKILL.md 提及库: playwright（浏览器自动化）"
   ]
@@ -1643,22 +1653,30 @@
   "evidence": []
  },
  "containerize-aspnet-framework": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: docker"
+  ]
  },
  "containerize-aspnetcore": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: docker"
+  ]
  },
  "content-management-systems": {
   "level": "zero",
@@ -1860,7 +1878,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "copilot-studio-agent-review": {
@@ -2203,7 +2221,7 @@
    "SKILL.md pip install: pycryptodome",
    "SKILL.md pip install: coppersmith",
    "SKILL.md pip install: coppersmith",
-   "SKILL.md 安装语境/命令: hashcat",
+   "SKILL.md 行首命令: hashcat",
    "SKILL.md 提及库: sympy（符号计算）",
    "SKILL.md 提及库: cryptography（加密）",
    "SKILL.md 提及库: pycryptodome（加密）"
@@ -2227,6 +2245,7 @@
    "hashcat (netsec)",
    "impacket (netsec)",
    "john (netsec)",
+   "pdftotext (pdf)",
    "tshark (netsec)",
    "wireshark (netsec)"
   ],
@@ -2234,17 +2253,17 @@
   "hardware": [],
   "evidence": [
    "SKILL.md pip install: volatility3",
-   "SKILL.md 安装语境/命令: ffmpeg",
+   "SKILL.md 行首命令: ffmpeg",
    "SKILL.md 安装语境/命令: ffprobe",
+   "SKILL.md 行首命令: pdftotext",
    "SKILL.md 安装语境/命令: docker",
    "SKILL.md 安装语境/命令: apktool",
    "SKILL.md 安装语境/命令: adb",
-   "SKILL.md 安装语境/命令: hashcat",
+   "SKILL.md 行首命令: hashcat",
    "SKILL.md 安装语境/命令: john",
    "SKILL.md 安装语境/命令: impacket",
    "SKILL.md 安装语境/命令: wireshark",
-   "SKILL.md 安装语境/命令: tshark",
-   "SKILL.md import/安装: numpy（数值）"
+   "SKILL.md 行首命令: tshark"
   ]
  },
  "ctf-malware": {
@@ -2265,7 +2284,7 @@
    "SKILL.md pip install: yara-python",
    "SKILL.md 安装语境/命令: ghidra",
    "SKILL.md 安装语境/命令: wireshark",
-   "SKILL.md 安装语境/命令: tshark",
+   "SKILL.md 行首命令: tshark",
    "SKILL.md 提及库: pycryptodome（加密）"
   ]
  },
@@ -2288,7 +2307,7 @@
   "evidence": [
    "SKILL.md pip install: z3-solver",
    "SKILL.md 安装语境/命令: ffmpeg",
-   "SKILL.md 安装语境/命令: docker",
+   "SKILL.md 行首命令: docker",
    "SKILL.md import/安装: numpy（数值）",
    "SKILL.md import/安装: PIL（图像）",
    "SKILL.md import/安装: requests（HTTP）",
@@ -2328,7 +2347,7 @@
   "hardware": [],
   "evidence": [
    "import: pwn",
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "ctf-reverse": {
@@ -2396,7 +2415,7 @@
    "import: httpx",
    "import: requests",
    "SKILL.md pip install: sqlmap",
-   "SKILL.md 安装语境/命令: sqlmap",
+   "SKILL.md 行首命令: sqlmap",
    "SKILL.md 安装语境/命令: hashcat",
    "SKILL.md import/安装: requests（HTTP）",
    "SKILL.md 提及库: httpx（HTTP）"
@@ -2488,13 +2507,17 @@
   "evidence": []
  },
  "data-format": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "pandoc (doc)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: pandoc"
+  ]
  },
  "data-visualization": {
   "level": "python",
@@ -2528,7 +2551,6 @@
    "numpy",
    "openpyxl",
    "pandas",
-   "references",
    "sklearn",
    "toad",
    "tqdm"
@@ -2543,7 +2565,6 @@
    "import: numpy",
    "import: openpyxl",
    "import: pandas",
-   "import: references",
    "import: sklearn",
    "import: toad",
    "import: tqdm"
@@ -2559,7 +2580,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "dataverse-python-advanced-patterns": {
@@ -2800,7 +2821,7 @@
   "hardware": [],
   "evidence": [
    "SKILL.md pip install: pypi.org",
-   "SKILL.md 安装语境/命令: conda"
+   "SKILL.md 行首命令: conda"
   ]
  },
  "devops-rollout-plan": {
@@ -2881,7 +2902,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "diagnosing-bugs": {
@@ -3275,7 +3296,6 @@
  "ess-calculator": {
   "level": "python",
   "python": [
-   "ele_trading",
    "pulp"
   ],
   "node": [],
@@ -3283,7 +3303,6 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: ele_trading",
    "import: pulp"
   ]
  },
@@ -3452,7 +3471,7 @@
   ]
  },
  "financial-statement-analyzer": {
-  "level": "python",
+  "level": "system",
   "python": [
    "docx",
    "fitz",
@@ -3463,7 +3482,9 @@
    "win32com"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "soffice (office)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
@@ -3473,6 +3494,7 @@
    "import: openpyxl",
    "import: pythoncom",
    "import: win32com",
+   "SKILL.md 行首命令: soffice",
    "SKILL.md 提及库: python-docx（DOCX）",
    "SKILL.md 提及库: openpyxl（Excel）"
   ]
@@ -3655,8 +3677,7 @@
    "azure",
    "copilot",
    "httpx",
-   "opentelemetry",
-   "src"
+   "opentelemetry"
   ],
   "node": [],
   "system": [
@@ -3669,7 +3690,6 @@
    "import: copilot",
    "import: httpx",
    "import: opentelemetry",
-   "import: src",
    "SKILL.md 安装语境/命令: gh"
   ]
  },
@@ -3882,7 +3902,7 @@
   ],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "git-commit": {
@@ -3922,7 +3942,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "github-actions-hardening": {
@@ -3955,7 +3975,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "github-copilot-starter": {
@@ -3977,7 +3997,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "github-release": {
@@ -3990,7 +4010,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "github-repo-workflow": {
@@ -4003,7 +4023,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "gitmoji": {
@@ -4369,12 +4389,16 @@
   "level": "credentials",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "crackmapexec (netsec)"
+  ],
   "credentials": [
    "AS_REP_KEY"
   ],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: crackmapexec"
+  ]
  },
  "hs-ad-kerberos": {
   "level": "system",
@@ -4387,30 +4411,36 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: hashcat",
-   "SKILL.md 安装语境/命令: john"
+   "SKILL.md 行首命令: hashcat",
+   "SKILL.md 行首命令: john"
   ]
  },
  "hs-adcs": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "certipy (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: certipy"
+  ]
  },
  "hs-android-pentest": {
   "level": "system",
   "python": [],
   "node": [],
   "system": [
-   "adb (android)"
+   "adb (android)",
+   "frida (reverse)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: adb"
+   "SKILL.md 行首命令: frida",
+   "SKILL.md 行首命令: adb"
   ]
  },
  "hs-anti-debugging": {
@@ -4465,11 +4495,13 @@
   ],
   "node": [],
   "system": [
+   "hashcat (netsec)",
    "john (netsec)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
+   "SKILL.md 行首命令: hashcat",
    "SKILL.md 安装语境/命令: john",
    "SKILL.md import/安装: requests（HTTP）"
   ]
@@ -4484,7 +4516,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: frida"
+   "SKILL.md 行首命令: frida"
   ]
  },
  "hs-linux-lateral": {
@@ -4517,12 +4549,18 @@
   "python": [],
   "node": [],
   "system": [
-   "nmap (netsec)"
+   "hashcat (netsec)",
+   "john (netsec)",
+   "nmap (netsec)",
+   "responder (netsec)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: nmap"
+   "SKILL.md 行首命令: nmap",
+   "SKILL.md 行首命令: responder",
+   "SKILL.md 行首命令: hashcat",
+   "SKILL.md 行首命令: john"
   ]
  },
  "hs-ntlm-relay": {
@@ -4531,13 +4569,15 @@
   "node": [],
   "system": [
    "crackmapexec (netsec)",
-   "nmap (netsec)"
+   "nmap (netsec)",
+   "responder (netsec)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: nmap",
-   "SKILL.md 安装语境/命令: crackmapexec"
+   "SKILL.md 行首命令: nmap",
+   "SKILL.md 行首命令: responder",
+   "SKILL.md 行首命令: crackmapexec"
   ]
  },
  "hs-recon-for-sec": {
@@ -4550,15 +4590,20 @@
   "evidence": []
  },
  "hs-recon-methodology": {
-  "level": "python",
+  "level": "system",
   "python": [
    "httpx"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "masscan (netsec)",
+   "nmap (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
+   "SKILL.md 行首命令: nmap",
+   "SKILL.md 行首命令: masscan",
    "SKILL.md 提及库: httpx（HTTP）"
   ]
  },
@@ -4589,6 +4634,8 @@
   "system": [
    "adb (android)",
    "apktool (reverse)",
+   "frida (reverse)",
+   "jadx (reverse)",
    "mitmproxy (netsec)",
    "responder (netsec)"
   ],
@@ -4596,8 +4643,10 @@
   "hardware": [],
   "evidence": [
    "SKILL.md pip install: reflutter",
-   "SKILL.md 安装语境/命令: apktool",
-   "SKILL.md 安装语境/命令: adb",
+   "SKILL.md 行首命令: frida",
+   "SKILL.md 行首命令: jadx",
+   "SKILL.md 行首命令: apktool",
+   "SKILL.md 行首命令: adb",
    "SKILL.md 安装语境/命令: mitmproxy",
    "SKILL.md 安装语境/命令: responder"
   ]
@@ -4642,13 +4691,19 @@
   ]
  },
  "hs-traffic-analysis": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "hashcat (netsec)",
+   "tshark (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: hashcat",
+   "SKILL.md 行首命令: tshark"
+  ]
  },
  "hs-tunneling-pivoting": {
   "level": "credentials",
@@ -4663,7 +4718,7 @@
   ],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: proxychains",
+   "SKILL.md 行首命令: proxychains",
    "SKILL.md 安装语境/命令: crackmapexec"
   ]
  },
@@ -4671,12 +4726,16 @@
   "level": "credentials",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "nmap (netsec)"
+  ],
   "credentials": [
    "STRONG_SECRET"
   ],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: nmap"
+  ]
  },
  "hs-vm-bytecode-reverse": {
   "level": "zero",
@@ -4691,12 +4750,16 @@
   "level": "credentials",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "crackmapexec (netsec)"
+  ],
   "credentials": [
    "AES256_KEY"
   ],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: crackmapexec"
+  ]
  },
  "huaban-image-crawler": {
   "level": "system",
@@ -4808,7 +4871,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: magick",
+   "SKILL.md 行首命令: magick",
    "SKILL.md 安装语境/命令: convert"
   ]
  },
@@ -4939,7 +5002,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "java-add-graalvm-native-image-support": {
@@ -4962,7 +5025,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: docker",
+   "SKILL.md 行首命令: docker",
    "SKILL.md 安装语境/命令: kubectl"
   ]
  },
@@ -5169,19 +5232,22 @@
   "evidence": []
  },
  "landing-page-conversion-audit": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: docker"
+  ]
  },
  "last30days": {
   "level": "credentials",
   "python": [
-   "jieba",
-   "lib"
+   "jieba"
   ],
   "node": [],
   "system": [
@@ -5206,7 +5272,6 @@
   "hardware": [],
   "evidence": [
    "import: jieba",
-   "import: lib",
    "SKILL.md 安装语境/命令: yt-dlp"
   ]
  },
@@ -5214,7 +5279,6 @@
   "level": "credentials",
   "python": [
    "jieba",
-   "lib",
    "playwright"
   ],
   "node": [],
@@ -5233,7 +5297,6 @@
   "hardware": [],
   "evidence": [
    "import: jieba",
-   "import: lib",
    "import: playwright",
    "SKILL.md pip install: playwright",
    "SKILL.md 安装语境/命令: gh",
@@ -5513,7 +5576,7 @@
   "evidence": [
    "SKILL.md npm install: marked",
    "SKILL.md npm install: marked",
-   "SKILL.md 安装语境/命令: pandoc"
+   "SKILL.md 行首命令: pandoc"
   ]
  },
  "markdown-to-word-mermaid": {
@@ -5878,17 +5941,13 @@
   "evidence": []
  },
  "mini-context-graph": {
-  "level": "python",
-  "python": [
-   "tools"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: tools"
-  ]
+  "evidence": []
  },
  "minimax-docx": {
   "level": "system",
@@ -6127,7 +6186,7 @@
   "hardware": [],
   "evidence": [
    "import: openai",
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "napkin": {
@@ -6264,14 +6323,20 @@
   "python": [],
   "node": [],
   "system": [
+   "bloodhound (netsec)",
+   "certipy (netsec)",
    "hashcat (netsec)",
-   "mimikatz (netsec)"
+   "mimikatz (netsec)",
+   "responder (netsec)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: hashcat",
-   "SKILL.md 安装语境/命令: mimikatz"
+   "SKILL.md 行首命令: responder",
+   "SKILL.md 行首命令: hashcat",
+   "SKILL.md 行首命令: certipy",
+   "SKILL.md 行首命令: mimikatz",
+   "SKILL.md 行首命令: bloodhound"
   ]
  },
  "offensive-advanced-redteam": {
@@ -6302,13 +6367,19 @@
   "evidence": []
  },
  "offensive-bluetooth-ble": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "adb (android)",
+   "jadx (reverse)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: jadx",
+   "SKILL.md 行首命令: adb"
+  ]
  },
  "offensive-bluetooth-classic": {
   "level": "zero",
@@ -6398,7 +6469,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: mitmproxy"
+   "SKILL.md 行首命令: mitmproxy"
   ]
  },
  "offensive-exploit-dev-course": {
@@ -6500,13 +6571,29 @@
   "evidence": []
  },
  "offensive-iot": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "apktool (reverse)",
+   "frida (reverse)",
+   "jadx (reverse)",
+   "mitmproxy (netsec)",
+   "zbdump (iot)",
+   "zbreplay (iot)",
+   "zbstumbler (iot)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: frida",
+   "SKILL.md 行首命令: jadx",
+   "SKILL.md 行首命令: apktool",
+   "SKILL.md 行首命令: mitmproxy",
+   "SKILL.md 行首命令: zbstumbler",
+   "SKILL.md 行首命令: zbdump",
+   "SKILL.md 行首命令: zbreplay"
+  ]
  },
  "offensive-jwt": {
   "level": "system",
@@ -6520,7 +6607,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: adb",
+   "SKILL.md 行首命令: adb",
    "SKILL.md import/安装: requests（HTTP）"
   ]
  },
@@ -6567,14 +6654,16 @@
   "system": [
    "adb (android)",
    "apktool (reverse)",
-   "frida (reverse)"
+   "frida (reverse)",
+   "jadx (reverse)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: frida",
-   "SKILL.md 安装语境/命令: apktool",
-   "SKILL.md 安装语境/命令: adb"
+   "SKILL.md 行首命令: frida",
+   "SKILL.md 行首命令: jadx",
+   "SKILL.md 行首命令: apktool",
+   "SKILL.md 行首命令: adb"
   ]
  },
  "offensive-oauth": {
@@ -6631,37 +6720,50 @@
   "evidence": []
  },
  "offensive-race-condition": {
-  "level": "python",
+  "level": "system",
   "python": [
    "aiohttp",
    "requests"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "kubectl (container)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
+   "SKILL.md 行首命令: kubectl",
    "SKILL.md import/安装: requests（HTTP）",
    "SKILL.md 提及库: aiohttp（异步 HTTP）"
   ]
  },
  "offensive-rce": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "convert (image)",
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: convert",
+   "SKILL.md 行首命令: docker"
+  ]
  },
  "offensive-reporting": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "pandoc (doc)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: pandoc"
+  ]
  },
  "offensive-request-smuggling": {
   "level": "zero",
@@ -6686,15 +6788,18 @@
   ]
  },
  "offensive-sqli": {
-  "level": "python",
+  "level": "system",
   "python": [
    "httpx"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "sqlmap (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
+   "SKILL.md 行首命令: sqlmap",
    "SKILL.md 提及库: httpx（HTTP）"
   ]
  },
@@ -6763,12 +6868,16 @@
   "python": [],
   "node": [],
   "system": [
-   "tcpdump (netsec)"
+   "hashcat (netsec)",
+   "tcpdump (netsec)",
+   "tshark (netsec)"
   ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: tcpdump"
+   "SKILL.md 行首命令: hashcat",
+   "SKILL.md 行首命令: tshark",
+   "SKILL.md 行首命令: tcpdump"
   ]
  },
  "offensive-wifi-recon": {
@@ -6799,22 +6908,32 @@
   "evidence": []
  },
  "offensive-wpa-enterprise": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "hashcat (netsec)",
+   "wireshark (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: hashcat",
+   "SKILL.md 行首命令: wireshark"
+  ]
  },
  "offensive-wpa2-psk": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "hashcat (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: hashcat"
+  ]
  },
  "offensive-wpa3-sae": {
   "level": "zero",
@@ -6844,31 +6963,45 @@
   "evidence": []
  },
  "offensive-xxe": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "kubectl (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: kubectl"
+  ]
  },
  "offensive-z-wave": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "wireshark (netsec)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: wireshark"
+  ]
  },
  "offensive-zigbee-thread-matter": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "zbdump (iot)",
+   "zbstumbler (iot)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: zbstumbler",
+   "SKILL.md 行首命令: zbdump"
+  ]
  },
  "office-documents": {
   "level": "python",
@@ -6934,7 +7067,7 @@
   "evidence": [
    "SKILL.md pip install: azure-ai-documentintelligence",
    "SKILL.md 安装语境/命令: pandoc",
-   "SKILL.md 安装语境/命令: soffice",
+   "SKILL.md 行首命令: soffice",
    "SKILL.md import/安装: pandas（数据处理）",
    "SKILL.md 提及库: python-pptx（PPTX）",
    "SKILL.md 提及库: python-docx（DOCX）",
@@ -7073,7 +7206,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: kicad"
+   "SKILL.md 行首命令: kicad"
   ]
  },
  "pdftk-server": {
@@ -7437,16 +7570,19 @@
   ]
  },
  "ppt-design-skill": {
-  "level": "python",
+  "level": "system",
   "python": [
    "pptx"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "convert (image)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: pptx"
+   "import: pptx",
+   "SKILL.md 行首命令: convert"
   ]
  },
  "ppt-design-systems": {
@@ -7470,7 +7606,6 @@
    "beautifulsoup4",
    "bs4",
    "cairosvg",
-   "confirm_ui",
    "curl_cffi",
    "docx",
    "ebooklib",
@@ -7478,10 +7613,7 @@
    "edge_tts",
    "fitz",
    "flask",
-   "google",
    "google-genai",
-   "image_backends",
-   "image_sources",
    "lxml",
    "mammoth",
    "markdownify",
@@ -7492,23 +7624,14 @@
    "pathops",
    "playwright",
    "pptx",
-   "pptx_ooxml",
-   "pptx_shapes",
-   "project_management",
    "python-pptx",
    "rapidocr",
    "reportlab",
    "requests",
    "skia-pathops",
-   "spec_review",
    "stable_whisper",
-   "svg_editor",
-   "svg_finalize",
-   "svg_quality",
    "svglib",
-   "template_import",
    "tiktoken",
-   "tts_backends",
    "uharfbuzz",
    "urllib3",
    "werkzeug",
@@ -7756,7 +7879,7 @@
    "SKILL.md pip install: python-pptx",
    "SKILL.md pip install: python-pptx",
    "SKILL.md 安装语境/命令: pdftoppm",
-   "SKILL.md 安装语境/命令: gh",
+   "SKILL.md 行首命令: gh",
    "SKILL.md 提及库: python-pptx（PPTX）"
   ]
  },
@@ -7791,7 +7914,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: uv",
+   "SKILL.md 行首命令: uv",
    "SKILL.md import/安装: numpy（数值）",
    "SKILL.md 提及库: matplotlib（绘图）"
   ]
@@ -7824,7 +7947,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "python-mcp-server-generator": {
@@ -7837,7 +7960,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "python-pypi-package-builder": {
@@ -8278,7 +8401,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "repo-story-time": {
@@ -8338,22 +8461,30 @@
   "evidence": []
  },
  "rev-dex-dumper": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "adb (android)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: adb"
+  ]
  },
  "rev-frida": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "frida (reverse)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: frida"
+  ]
  },
  "rev-idapython": {
   "level": "system",
@@ -8365,7 +8496,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: ida"
+   "SKILL.md 行首命令: ida"
   ]
  },
  "rev-struct": {
@@ -8499,8 +8630,7 @@
   "level": "python",
   "python": [
    "cryptography",
-   "docx",
-   "scripts"
+   "docx"
   ],
   "node": [],
   "system": [],
@@ -8508,8 +8638,7 @@
   "hardware": [],
   "evidence": [
    "import: cryptography",
-   "import: docx",
-   "import: scripts"
+   "import: docx"
   ]
  },
  "robot-simulation": {
@@ -8571,7 +8700,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: uv"
+   "SKILL.md 行首命令: uv"
   ]
  },
  "rust-mcp-server-generator": {
@@ -8670,7 +8799,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "scoutqa-test": {
@@ -8687,18 +8816,21 @@
   ]
  },
  "scrapling-official": {
-  "level": "python",
+  "level": "system",
   "python": [
    "lxml",
    "scrapling",
    "scrapy"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
    "import: scrapling",
+   "SKILL.md 行首命令: docker",
    "SKILL.md 提及库: lxml（XML/HTML）",
    "SKILL.md 提及库: scrapy（爬虫）"
   ]
@@ -8721,7 +8853,7 @@
   "hardware": [],
   "evidence": [
    "SKILL.md pip install: playwright",
-   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 行首命令: playwright",
    "SKILL.md 安装语境/命令: chromium",
    "SKILL.md import/安装: numpy（数值）",
    "SKILL.md import/安装: scipy（科学计算）",
@@ -8922,7 +9054,6 @@
    "google",
    "googleapiclient",
    "htmldate",
-   "lib",
    "lxml",
    "matplotlib",
    "numpy",
@@ -8942,14 +9073,14 @@
    "import: google",
    "import: googleapiclient",
    "import: htmldate",
-   "import: lib",
    "import: lxml",
    "import: matplotlib",
    "import: numpy",
    "import: openpyxl",
    "import: playwright",
    "import: pypdf",
-   "import: requests"
+   "import: requests",
+   "import: trafilatura"
   ]
  },
  "seo-backlinks": {
@@ -9093,12 +9224,16 @@
   "level": "credentials",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "magick (image)"
+  ],
   "credentials": [
    "YOUR_KEY"
   ],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: magick"
+  ]
  },
  "seo-images": {
   "level": "system",
@@ -9111,8 +9246,8 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: ffmpeg",
-   "SKILL.md 安装语境/命令: convert"
+   "SKILL.md 行首命令: ffmpeg",
+   "SKILL.md 行首命令: convert"
   ]
  },
  "seo-local": {
@@ -9228,13 +9363,17 @@
   "evidence": []
  },
  "server-side-conversion-tracking": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "SKILL.md 行首命令: docker"
+  ]
  },
  "session-resume": {
   "level": "zero",
@@ -9333,7 +9472,6 @@
  "skill-creator": {
   "level": "python",
   "python": [
-   "scripts",
    "yaml"
   ],
   "node": [],
@@ -9341,7 +9479,6 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: scripts",
    "import: yaml"
   ]
  },
@@ -10303,7 +10440,7 @@
   "evidence": [
    "SKILL.md pip install: playwright",
    "SKILL.md pip install: mss",
-   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 行首命令: playwright",
    "SKILL.md 安装语境/命令: chromium",
    "SKILL.md 提及库: pillow（图像）",
    "SKILL.md import/安装: PIL（图像）",
@@ -10353,7 +10490,6 @@
    "matplotlib",
    "numpy",
    "pdfplumber",
-   "review_loop",
    "seaborn"
   ],
   "node": [
@@ -10373,7 +10509,6 @@
    "import: fitz",
    "import: numpy",
    "import: pdfplumber",
-   "import: review_loop",
    "SKILL.md 安装语境/命令: xelatex",
    "SKILL.md 提及库: matplotlib（绘图）",
    "SKILL.md 提及库: seaborn（统计图）"
@@ -10393,11 +10528,11 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: frida",
-   "SKILL.md 安装语境/命令: jadx",
-   "SKILL.md 安装语境/命令: apktool",
+   "SKILL.md 行首命令: frida",
+   "SKILL.md 行首命令: jadx",
+   "SKILL.md 行首命令: apktool",
    "SKILL.md 安装语境/命令: radare2",
-   "SKILL.md 安装语境/命令: adb"
+   "SKILL.md 行首命令: adb"
   ]
  },
  "unit-test-vue-pinia": {
@@ -10678,7 +10813,7 @@
   "hardware": [],
   "evidence": [
    "SKILL.md npm install: @playwright/cli@0.1",
-   "SKILL.md 安装语境/命令: playwright",
+   "SKILL.md 行首命令: playwright",
    "SKILL.md 提及库: playwright（浏览器自动化）"
   ]
  },
@@ -10755,16 +10890,19 @@
   "evidence": []
  },
  "work-convert": {
-  "level": "python",
+  "level": "system",
   "python": [
    "reportlab",
    "weasyprint"
   ],
   "node": [],
-  "system": [],
+  "system": [
+   "soffice (office)"
+  ],
   "credentials": [],
   "hardware": [],
   "evidence": [
+   "SKILL.md 行首命令: soffice",
    "SKILL.md 提及库: reportlab（PDF 生成）",
    "SKILL.md 提及库: weasyprint（HTML 转 PDF）"
   ]
@@ -10810,8 +10948,7 @@
  "work-sc-docx-comment-reply": {
   "level": "system",
   "python": [
-   "ooxml",
-   "scripts"
+   "ooxml"
   ],
   "node": [],
   "system": [
@@ -10821,7 +10958,6 @@
   "hardware": [],
   "evidence": [
    "import: ooxml",
-   "import: scripts",
    "SKILL.md 安装语境/命令: soffice"
   ]
  },
@@ -10857,7 +10993,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "SKILL.md 安装语境/命令: gh"
+   "SKILL.md 行首命令: gh"
   ]
  },
  "world-model": {

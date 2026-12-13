@@ -28,7 +28,7 @@
 - `SKILL.md pip install: python-pptx`
 - `SKILL.md pip install: python-pptx`
 - `SKILL.md 安装语境/命令: pdftoppm`
-- `SKILL.md 安装语境/命令: gh`
+- `SKILL.md 行首命令: gh`
 - `SKILL.md 提及库: python-pptx（PPTX）`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

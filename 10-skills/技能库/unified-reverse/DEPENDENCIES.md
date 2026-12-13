@@ -18,10 +18,10 @@
 
 ## 判定依据（抓到的原文片段）
 
-- `SKILL.md 安装语境/命令: frida`
-- `SKILL.md 安装语境/命令: jadx`
-- `SKILL.md 安装语境/命令: apktool`
+- `SKILL.md 行首命令: frida`
+- `SKILL.md 行首命令: jadx`
+- `SKILL.md 行首命令: apktool`
 - `SKILL.md 安装语境/命令: radare2`
-- `SKILL.md 安装语境/命令: adb`
+- `SKILL.md 行首命令: adb`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

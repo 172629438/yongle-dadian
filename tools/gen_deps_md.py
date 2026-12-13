@@ -128,6 +128,16 @@ PIP_NAME = {
     "whisper": "openai-whisper", "win32com": "pywin32", "pythoncom": "pywin32",
     "sklearn": "scikit-learn", "skimage": "scikit-image", "dotenv": "python-dotenv",
     "Crypto": "pycryptodome", "jose": "python-jose", "magic": "python-magic",
+    # 第四轮复核员抽验发现实存在的错：import 名 googleapiclient 的真包名是 google-api-python-client
+    "googleapiclient": "google-api-python-client",
+    "google_auth_oauthlib": "google-auth-oauthlib",
+    "googleapiclient.discovery": "google-api-python-client",
+}
+
+# 已知上游残缺：PyPI 上没有这个包，且技能自带代码也引它。
+# 不是我们的判定错，是源仓的技能本身就是坏的——标出来，不伪装成可装。
+UPSTREAM_BROKEN = {
+    "brandkit": "PyPI 无此包（404）；技能自带 scripts/cli.py 要 from brandkit.cli import main，但 brandkit/ 目录在源仓也不存在——上游就是坏的",
 }
 
 LEVEL_TITLE = {
@@ -175,6 +185,9 @@ def gen_one(name, d):
     if d["python"]:
         lines += ["## Python 包", "", "| 包 | 装法 |", "|---|---|"]
         for p in d["python"]:
+            if p in UPSTREAM_BROKEN:
+                lines.append(f"| `{p}` | **装不上**（上游残缺）：{UPSTREAM_BROKEN[p]} |")
+                continue
             real = PIP_NAME.get(p, p)
             extra = f"（import 名是 `{p}`）" if real != p else ""
             lines.append(f"| `{real}`{extra} | `pip install {real}`（或 `uv pip install {real}`） |")

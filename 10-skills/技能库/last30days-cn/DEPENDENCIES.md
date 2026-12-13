@@ -9,7 +9,6 @@
 | 包 | 装法 |
 |---|---|
 | `jieba` | `pip install jieba`（或 `uv pip install jieba`） |
-| `lib` | `pip install lib`（或 `uv pip install lib`） |
 | `playwright` | `pip install playwright`（或 `uv pip install playwright`） |
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import jieba"` 确认。
@@ -43,7 +42,6 @@
 ## 判定依据（抓到的原文片段）
 
 - `import: jieba`
-- `import: lib`
 - `import: playwright`
 - `SKILL.md pip install: playwright`
 - `SKILL.md 安装语境/命令: gh`

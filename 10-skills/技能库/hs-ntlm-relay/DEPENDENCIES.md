@@ -10,12 +10,14 @@
 |---|---|---|---|---|
 | `crackmapexec` | 已停更，用 netexec | `pip install netexec` | `pip install netexec` | `pip install netexec` |
 | `nmap` | 端口扫描 | `winget install Insecure.Nmap` | `brew install nmap` | `sudo apt install nmap` |
+| `responder` | LLMNR/NBT-NS 投毒 | `不可用（用 WSL）` | `不支持` | `git clone 后运行` |
 
 > 装完要开新终端（PATH 才会刷新）。Windows 上用 `where <工具>`、macOS/Linux 用 `which <工具>` 确认。
 
 ## 判定依据（抓到的原文片段）
 
-- `SKILL.md 安装语境/命令: nmap`
-- `SKILL.md 安装语境/命令: crackmapexec`
+- `SKILL.md 行首命令: nmap`
+- `SKILL.md 行首命令: responder`
+- `SKILL.md 行首命令: crackmapexec`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

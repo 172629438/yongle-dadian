@@ -14,7 +14,6 @@
 | `matplotlib` | `pip install matplotlib`（或 `uv pip install matplotlib`） |
 | `numpy` | `pip install numpy`（或 `uv pip install numpy`） |
 | `pdfplumber` | `pip install pdfplumber`（或 `uv pip install pdfplumber`） |
-| `review_loop` | `pip install review_loop`（或 `uv pip install review_loop`） |
 | `seaborn` | `pip install seaborn`（或 `uv pip install seaborn`） |
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import PIL"` 确认。
@@ -45,6 +44,6 @@
 - `import: fitz`
 - `import: numpy`
 - `import: pdfplumber`
-- `import: review_loop`
+- `SKILL.md 安装语境/命令: xelatex`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

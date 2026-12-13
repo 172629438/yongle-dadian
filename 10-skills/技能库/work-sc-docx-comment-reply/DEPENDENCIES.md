@@ -9,7 +9,6 @@
 | 包 | 装法 |
 |---|---|
 | `ooxml` | `pip install ooxml`（或 `uv pip install ooxml`） |
-| `scripts` | `pip install scripts`（或 `uv pip install scripts`） |
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import ooxml"` 确认。
 
@@ -24,7 +23,6 @@
 ## 判定依据（抓到的原文片段）
 
 - `import: ooxml`
-- `import: scripts`
 - `SKILL.md 安装语境/命令: soffice`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

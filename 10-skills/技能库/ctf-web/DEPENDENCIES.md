@@ -28,7 +28,7 @@
 - `import: httpx`
 - `import: requests`
 - `SKILL.md pip install: sqlmap`
-- `SKILL.md 安装语境/命令: sqlmap`
+- `SKILL.md 行首命令: sqlmap`
 - `SKILL.md 安装语境/命令: hashcat`
 - `SKILL.md import/安装: requests（HTTP）`
 - `SKILL.md 提及库: httpx（HTTP）`

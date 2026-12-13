@@ -23,7 +23,7 @@
 
 ## 判定依据（抓到的原文片段）
 
-- `SKILL.md 安装语境/命令: uv`
+- `SKILL.md 行首命令: uv`
 - `SKILL.md import/安装: numpy（数值）`
 - `SKILL.md 提及库: matplotlib（绘图）`
 

@@ -32,7 +32,7 @@
 
 - `SKILL.md pip install: azure-ai-documentintelligence`
 - `SKILL.md 安装语境/命令: pandoc`
-- `SKILL.md 安装语境/命令: soffice`
+- `SKILL.md 行首命令: soffice`
 - `SKILL.md import/安装: pandas（数据处理）`
 - `SKILL.md 提及库: python-pptx（PPTX）`
 - `SKILL.md 提及库: python-docx（DOCX）`

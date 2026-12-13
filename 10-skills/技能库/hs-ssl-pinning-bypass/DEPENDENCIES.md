@@ -18,6 +18,8 @@
 |---|---|---|---|---|
 | `adb` | Android 调试桥 | `装 Android Platform Tools` | `brew install --cask android-platform-tools` | `sudo apt install adb` |
 | `apktool` | APK 解包重打包 | `从官网下 jar` | `brew install apktool` | `sudo apt install apktool` |
+| `frida` | 运行时 hook | `pip install frida-tools` | `pip install frida-tools` | `pip install frida-tools` |
+| `jadx` | APK 反编译 | `从 GitHub 下 zip 解压` | `brew install jadx` | `从 GitHub 下 zip 解压` |
 | `mitmproxy` | 中间人代理 | `pip install mitmproxy` | `pip install mitmproxy` | `pip install mitmproxy` |
 | `responder` | LLMNR/NBT-NS 投毒 | `不可用（用 WSL）` | `不支持` | `git clone 后运行` |
 
@@ -26,8 +28,10 @@
 ## 判定依据（抓到的原文片段）
 
 - `SKILL.md pip install: reflutter`
-- `SKILL.md 安装语境/命令: apktool`
-- `SKILL.md 安装语境/命令: adb`
+- `SKILL.md 行首命令: frida`
+- `SKILL.md 行首命令: jadx`
+- `SKILL.md 行首命令: apktool`
+- `SKILL.md 行首命令: adb`
 - `SKILL.md 安装语境/命令: mitmproxy`
 - `SKILL.md 安装语境/命令: responder`
 

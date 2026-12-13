@@ -28,7 +28,7 @@
 ## 判定依据（抓到的原文片段）
 
 - `SKILL.md pip install: playwright`
-- `SKILL.md 安装语境/命令: playwright`
+- `SKILL.md 行首命令: playwright`
 - `SKILL.md 安装语境/命令: chromium`
 - `SKILL.md import/安装: numpy（数值）`
 - `SKILL.md import/安装: scipy（科学计算）`

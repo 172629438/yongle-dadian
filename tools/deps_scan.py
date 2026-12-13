@@ -66,6 +66,9 @@ CLI_TOOLS = {
     "orca": "3dprint", "prusa": "3dprint",
     # 压缩
     "7z": "archive", "unzip": "archive", "tar": "archive",
+    # 无线/IoT 安全（zigbee 那类技能靠这些命令，不装跑不了）
+    "zbstumbler": "iot", "zbdump": "iot", "zbreplay": "iot",
+    "hackrf": "iot", "ubertooth": "iot", "gnuradio": "iot",
 }
 
 # 常见 Python 包词表：SKILL.md 里不一定写 pip install，但会直接说用哪个库。
@@ -129,10 +132,13 @@ STD = set(sys.stdlib_module_names)
 
 def py_third_party(skill_dir):
     """扫技能目录内（不含嵌套技能）的 .py，返回第三方 import 集合。"""
-    # 本技能自带的所有 .py 模块名（含 scripts/ 等子目录）——它们不是「第三方依赖」
+    # 本技能自带的所有模块/目录名（含 scripts/ 子目录）——它们不是「第三方依赖」。
+    # 不只 .py：有些技能带的是包目录（如 seo-audit/lib/），import lib 也不是第三方。
     local_mods = set()
     for root2, dirs2, files2 in os.walk(skill_dir):
         dirs2[:] = [d for d in dirs2 if d not in SKIP_DIRS]
+        for d in dirs2:
+            local_mods.add(d)
         for f in files2:
             if f.endswith(".py"):
                 local_mods.add(f[:-3])
@@ -261,7 +267,15 @@ def scan_skill(skill_dir):
         hits = [m.start() for m in re.finditer(r"(?<![\w\-])" + re.escape(tool) + r"(?![\w\-])", text)]
         if not hits:
             continue
-        # 强信号：工具名前后 200 字内有安装/必需语境，或出现在反引号命令里
+        # 强信号一：行首命令（前面只有空白）——代码块里的命令行靠这条抓，
+        # 否则 
+        #     zbstumbler -i 0
+        # 这种写法会被当成「只是提到」，实测漏判了 offensive-zigbee-thread-matter。
+        if re.search(r"(?m)^[ \t]*" + re.escape(tool) + r"\b", text):
+            deps["system"].add(f"{tool} ({cat})")
+            deps["evidence"].append(f"SKILL.md 行首命令: {tool}")
+            continue
+        # 强信号二：前后 200 字内有安装/必需语境，或出现在反引号里
         strong = False
         for pos in hits[:5]:
             window = text[max(0, pos - 200):pos + 200]

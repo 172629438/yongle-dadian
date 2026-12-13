@@ -2,7 +2,7 @@
 
 > 本文件由 `tools/gen_deps_md.py` 从 `_deps.json` 生成。改了技能内容要重跑 `python tools/deps_scan.py && python tools/gen_deps_md.py`。
 
-**判定：需要 Python 包。** 缺了它技能会直接报 ImportError，跑不起来。
+**判定：需要系统工具。** 缺了它命令会「不是内部或外部命令」，技能里的调用全部失效。
 
 ## Python 包
 
@@ -13,8 +13,17 @@
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import reportlab"` 确认。
 
+## 系统工具
+
+| 工具 | 用途 | Windows | macOS | Linux |
+|---|---|---|---|---|
+| `soffice` | Office 转 PDF/渲染 | `winget install TheDocumentFoundation.LibreOffice` | `brew install --cask libreoffice` | `sudo apt install libreoffice` |
+
+> 装完要开新终端（PATH 才会刷新）。Windows 上用 `where <工具>`、macOS/Linux 用 `which <工具>` 确认。
+
 ## 判定依据（抓到的原文片段）
 
+- `SKILL.md 行首命令: soffice`
 - `SKILL.md 提及库: reportlab（PDF 生成）`
 - `SKILL.md 提及库: weasyprint（HTML 转 PDF）`
 
