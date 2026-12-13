@@ -1,13 +1,17 @@
 # 脱敏报告 · Sanitization Report
 
 > **本文件为生成物 · 原创。** 由 `tools/sanitize_check.py` 自动生成，不手改。
-> 生成：2026-12-13 · 脚本：`tools/sanitize_check.py`
-> 扫描文件：**178** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
+> 生成：2026-12-14 · 脚本：`tools/sanitize_check.py`
+> 扫描文件：**192** 个（.md / .py / .txt / .json / .yaml / .js / .mjs）
 > **自指排除**：本报告与两个检查脚本自身不计入统计——它们必然包含被检查的词。
 
 ## 第一重 · 路径白名单
 
-**0 命中。** 全库无本机绝对路径。
+**命中 1 处。** 逐条处置：
+
+| 文件 | 类型 | 命中片段 |
+|---|---|---|
+| `30-tools/reader-kit/README.md` | 未替换的旧命名空间 | `[旧命名空间]` |
 
 ## 第二重 · 内容正则（凭据 / 隐私）
 
@@ -47,10 +51,10 @@
 | `20-experience/数据与系统工程.md` | Hana-home×2 · hanako×5 |
 | `20-experience/输出质量与验证.md` | Hana-home×2 · hanako×5 |
 | `20-experience/代码审查.md` | Hana-home×2 · hanako×4 |
-| `README.md` | Hana-home×1 · Hana-company×1 · DSH-home×1 · DSH-company×1 · 金轮×1 |
 | `40-methods/工具选型.md` | Hana-company×1 · hanako×4 |
 | `50-cases/人格样本-公开版.md` | Hana-company×1 · 金轮×4 |
 | `50-cases/人格样本-金轮.md` | Hana-company×1 · 金轮×4 |
+| `90-meta/精读记录-20261213.md` | Hana-home×1 · Hana-company×1 · DSH-home×1 · DSH-company×1 · 金轮×1 |
 | … | 其余 101 个 |
 
 **这些一律保留**：编辑原则第七条要求来源可追。删了仓名，读者就不知道这份判据是谁的经验。
@@ -61,7 +65,7 @@
 
 | 重 | 命中 | 判定 |
 |---|---:|---|
-| 路径白名单 | 0 | 通过 |
+| 路径白名单 | 1 | 需修 |
 | 内容正则 | 0 | 通过 |
 | 必挡关键词 | 0 | 通过 |
 | 保留关键词 | 131 | 允许保留（来源可追） |
