@@ -9,8 +9,6 @@
 | 包 | 装法 |
 |---|---|
 | `pillow`（import 名是 `PIL`） | `pip install pillow`（或 `uv pip install pillow`） |
-| `attendance_report_common` | `pip install attendance_report_common`（或 `uv pip install attendance_report_common`） |
-| `minutes_list_parse` | `pip install minutes_list_parse`（或 `uv pip install minutes_list_parse`） |
 | `openpyxl` | `pip install openpyxl`（或 `uv pip install openpyxl`） |
 | `requests` | `pip install requests`（或 `uv pip install requests`） |
 
@@ -19,8 +17,6 @@
 ## 判定依据（抓到的原文片段）
 
 - `import: PIL`
-- `import: attendance_report_common`
-- `import: minutes_list_parse`
 - `import: openpyxl`
 - `import: requests`
 

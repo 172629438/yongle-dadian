@@ -2,18 +2,9 @@
 
 > 本文件由 `tools/gen_deps_md.py` 从 `_deps.json` 生成。改了技能内容要重跑 `python tools/deps_scan.py && python tools/gen_deps_md.py`。
 
-**判定：需要 Python 包。** 缺了它技能会直接报 ImportError，跑不起来。
+**零依赖。** 不需要装任何东西，直接读同目录的 `SKILL.md` 就能用。
 
-## Python 包
+判定依据：目录内没有 `requirements.txt` / `package.json`，脚本无第三方 import，
+SKILL.md 里没有安装指令、没有外部命令调用、没有 API 密钥要求。
 
-| 包 | 装法 |
-|---|---|
-| `agent_scan` | `pip install agent_scan`（或 `uv pip install agent_scan`） |
-
-> Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import agent_scan"` 确认。
-
-## 判定依据（抓到的原文片段）
-
-- `import: agent_scan`
-
-> 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。
+> 如果实际用起来报错说缺某个命令，**那是本文件的判定错了**——把缺的东西补进 `tools/deps_scan.py` 的词表，重跑一遍。

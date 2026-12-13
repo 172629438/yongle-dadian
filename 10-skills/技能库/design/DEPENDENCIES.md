@@ -9,7 +9,6 @@
 | 包 | 装法 |
 |---|---|
 | `pillow`（import 名是 `PIL`） | `pip install pillow`（或 `uv pip install pillow`） |
-| `core` | `pip install core`（或 `uv pip install core`） |
 | `google` | `pip install google`（或 `uv pip install google`） |
 | `google-genai` | `pip install google-genai`（或 `uv pip install google-genai`） |
 | `pillow` | `pip install pillow`（或 `uv pip install pillow`） |
@@ -32,7 +31,6 @@
 ## 判定依据（抓到的原文片段）
 
 - `import: PIL`
-- `import: core`
 - `import: google`
 - `SKILL.md pip install: google-genai`
 - `SKILL.md 提及库: pillow（图像）`

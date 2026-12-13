@@ -11,7 +11,6 @@
 | `python-docx`（import 名是 `docx`） | `pip install python-docx`（或 `uv pip install python-docx`） |
 | `lxml` | `pip install lxml`（或 `uv pip install lxml`） |
 | `markdown_it` | `pip install markdown_it`（或 `uv pip install markdown_it`） |
-| `markdown_to_word` | `pip install markdown_to_word`（或 `uv pip install markdown_to_word`） |
 
 > Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import docx"` 确认。
 
@@ -36,7 +35,6 @@
 - `import: docx`
 - `import: lxml`
 - `import: markdown_it`
-- `import: markdown_to_word`
 - `SKILL.md npm install: ./run/mermaid-cli`
 - `SKILL.md 安装语境/命令: convert`
 

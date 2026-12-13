@@ -8,19 +8,15 @@
 
 | 包 | 装法 |
 |---|---|
-| `build_matrix2` | `pip install build_matrix2`（或 `uv pip install build_matrix2`） |
 | `pymupdf`（import 名是 `fitz`） | `pip install pymupdf`（或 `uv pip install pymupdf`） |
-| `opt_layout` | `pip install opt_layout`（或 `uv pip install opt_layout`） |
 | `python-pptx`（import 名是 `pptx`） | `pip install python-pptx`（或 `uv pip install python-pptx`） |
 | `pywin32`（import 名是 `win32com`） | `pip install pywin32`（或 `uv pip install pywin32`） |
 
-> Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import build_matrix2"` 确认。
+> Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import fitz"` 确认。
 
 ## 判定依据（抓到的原文片段）
 
-- `import: build_matrix2`
 - `import: fitz`
-- `import: opt_layout`
 - `import: pptx`
 - `import: win32com`
 

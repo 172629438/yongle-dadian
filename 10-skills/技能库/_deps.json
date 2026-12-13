@@ -260,17 +260,13 @@
   "evidence": []
  },
  "agent-skill-stack": {
-  "level": "python",
-  "python": [
-   "inventory_skills"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: inventory_skills"
-  ]
+  "evidence": []
  },
  "agent-supply-chain": {
   "level": "zero",
@@ -839,19 +835,13 @@
   "evidence": []
  },
  "azure-architecture-autopilot": {
-  "level": "python",
-  "python": [
-   "generator",
-   "icons"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: generator",
-   "import: icons"
-  ]
+  "evidence": []
  },
  "azure-container-registry-cli": {
   "level": "system",
@@ -1874,17 +1864,13 @@
   ]
  },
  "copilot-studio-agent-review": {
-  "level": "python",
-  "python": [
-   "agent_scan"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: agent_scan"
-  ]
+  "evidence": []
  },
  "copilot-usage-metrics": {
   "level": "system",
@@ -2629,17 +2615,12 @@
   "level": "system",
   "python": [
    "PIL",
-   "dissect",
    "fitz",
    "lxml",
    "numpy",
    "pptx",
    "pptx_render",
-   "probe_ooxml",
-   "probe_vision",
-   "python-pptx",
-   "render",
-   "slim"
+   "python-pptx"
   ],
   "node": [],
   "system": [
@@ -2649,17 +2630,14 @@
   "hardware": [],
   "evidence": [
    "import: PIL",
-   "import: dissect",
    "import: fitz",
    "import: lxml",
    "import: numpy",
    "import: pptx",
    "import: pptx_render",
-   "import: probe_ooxml",
-   "import: probe_vision",
-   "import: render",
-   "import: slim",
-   "SKILL.md 安装语境/命令: soffice"
+   "SKILL.md 安装语境/命令: soffice",
+   "SKILL.md 提及库: python-pptx（PPTX）",
+   "SKILL.md 提及库: lxml（XML/HTML）"
   ]
  },
  "deck-suite": {
@@ -2755,7 +2733,6 @@
   "level": "credentials",
   "python": [
    "PIL",
-   "core",
    "google",
    "google-genai",
    "pillow"
@@ -2769,24 +2746,19 @@
   "hardware": [],
   "evidence": [
    "import: PIL",
-   "import: core",
    "import: google",
    "SKILL.md pip install: google-genai",
    "SKILL.md 提及库: pillow（图像）"
   ]
  },
  "design-system": {
-  "level": "python",
-  "python": [
-   "slide_search_core"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: slide_search_core"
-  ]
+  "evidence": []
  },
  "design-taste-frontend": {
   "level": "zero",
@@ -2994,17 +2966,13 @@
   ]
  },
  "docs-sync-audit": {
-  "level": "python",
-  "python": [
-   "docs_drift"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: docs_drift"
-  ]
+  "evidence": []
  },
  "documentation-and-adrs": {
   "level": "zero",
@@ -3149,8 +3117,6 @@
   "level": "python",
   "python": [
    "PIL",
-   "attendance_report_common",
-   "minutes_list_parse",
    "openpyxl",
    "requests"
   ],
@@ -3160,8 +3126,6 @@
   "hardware": [],
   "evidence": [
    "import: PIL",
-   "import: attendance_report_common",
-   "import: minutes_list_parse",
    "import: openpyxl",
    "import: requests"
   ]
@@ -4335,12 +4299,7 @@
  },
  "harmony-next": {
   "level": "system",
-  "python": [
-   "check_packaging_docs",
-   "device_evidence_bundle",
-   "package_skill",
-   "sync_release_version"
-  ],
+  "python": [],
   "node": [],
   "system": [
    "gh (github)",
@@ -4349,10 +4308,6 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: check_packaging_docs",
-   "import: device_evidence_bundle",
-   "import: package_skill",
-   "import: sync_release_version",
    "SKILL.md 安装语境/命令: gh",
    "SKILL.md 安装语境/命令: hdc"
   ]
@@ -4751,7 +4706,6 @@
    "pillow-heif",
    "pillow_heif",
    "playwright",
-   "preflight",
    "requests"
   ],
   "node": [],
@@ -4765,7 +4719,6 @@
    "import: PIL",
    "import: pillow_heif",
    "import: playwright",
-   "import: preflight",
    "import: requests",
    "SKILL.md pip install: playwright",
    "SKILL.md pip install: pillow-heif",
@@ -5228,8 +5181,7 @@
   "level": "credentials",
   "python": [
    "jieba",
-   "lib",
-   "store"
+   "lib"
   ],
   "node": [],
   "system": [
@@ -5255,7 +5207,6 @@
   "evidence": [
    "import: jieba",
    "import: lib",
-   "import: store",
    "SKILL.md 安装语境/命令: yt-dlp"
   ]
  },
@@ -5570,8 +5521,7 @@
   "python": [
    "docx",
    "lxml",
-   "markdown_it",
-   "markdown_to_word"
+   "markdown_it"
   ],
   "node": [
    "./run/mermaid-cli"
@@ -5585,7 +5535,6 @@
    "import: docx",
    "import: lxml",
    "import: markdown_it",
-   "import: markdown_to_word",
    "SKILL.md npm install: ./run/mermaid-cli",
    "SKILL.md 安装语境/命令: convert"
   ]
@@ -5662,7 +5611,6 @@
   "level": "python",
   "python": [
    "anthropic",
-   "connections",
    "mcp"
   ],
   "node": [],
@@ -5671,7 +5619,6 @@
   "hardware": [],
   "evidence": [
    "import: anthropic",
-   "import: connections",
    "import: mcp"
   ]
  },
@@ -5933,8 +5880,6 @@
  "mini-context-graph": {
   "level": "python",
   "python": [
-   "config",
-   "contextgraph",
    "tools"
   ],
   "node": [],
@@ -5942,8 +5887,6 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: config",
-   "import: contextgraph",
    "import: tools"
   ]
  },
@@ -6932,9 +6875,7 @@
   "python": [
    "PIL",
    "docx",
-   "extract_form_field_info",
    "markitdown",
-   "office_common",
    "openpyxl",
    "pdf2image",
    "pdfplumber",
@@ -6950,16 +6891,16 @@
   "evidence": [
    "import: PIL",
    "import: docx",
-   "import: extract_form_field_info",
    "import: markitdown",
-   "import: office_common",
    "import: openpyxl",
    "import: pdf2image",
    "import: pdfplumber",
    "import: pptx",
    "import: pypdf",
    "SKILL.md 提及库: python-pptx（PPTX）",
-   "SKILL.md 提及库: python-docx（DOCX）"
+   "SKILL.md 提及库: python-docx（DOCX）",
+   "SKILL.md 提及库: openpyxl（Excel）",
+   "SKILL.md 提及库: pypdf（PDF 处理）"
   ]
  },
  "office-format-analyzer": {
@@ -7422,17 +7363,13 @@
   "evidence": []
  },
  "power-platform-alm-review": {
-  "level": "python",
-  "python": [
-   "alm_scan"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: alm_scan"
-  ]
+  "evidence": []
  },
  "power-platform-architect": {
   "level": "zero",
@@ -7466,11 +7403,8 @@
   "python": [
    "PIL",
    "lxml",
-   "planning_validator",
    "pptx",
-   "prompt_harness",
-   "python-pptx",
-   "workflow_versions"
+   "python-pptx"
   ],
   "node": [],
   "system": [],
@@ -7479,10 +7413,7 @@
   "evidence": [
    "import: PIL",
    "import: lxml",
-   "import: planning_validator",
    "import: pptx",
-   "import: prompt_harness",
-   "import: workflow_versions",
    "SKILL.md pip install: python-pptx",
    "SKILL.md 提及库: python-pptx（PPTX）",
    "SKILL.md 提及库: lxml（XML/HTML）"
@@ -7493,10 +7424,7 @@
   "python": [
    "PIL",
    "lxml",
-   "planning_validator",
-   "pptx",
-   "prompt_harness",
-   "workflow_versions"
+   "pptx"
   ],
   "node": [],
   "system": [],
@@ -7505,27 +7433,20 @@
   "evidence": [
    "import: PIL",
    "import: lxml",
-   "import: planning_validator",
-   "import: pptx",
-   "import: prompt_harness",
-   "import: workflow_versions"
+   "import: pptx"
   ]
  },
  "ppt-design-skill": {
   "level": "python",
   "python": [
-   "pptx",
-   "runtime_deps",
-   "validate_visual_pack"
+   "pptx"
   ],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: pptx",
-   "import: runtime_deps",
-   "import: validate_visual_pack"
+   "import: pptx"
   ]
  },
  "ppt-design-systems": {
@@ -7545,132 +7466,52 @@
    "PyMuPDF",
    "PyYAML",
    "XlsxWriter",
-   "_batch",
-   "_conversion_profile",
-   "_dispatcher",
-   "_markdown_links",
-   "_markdown_text",
-   "_omml_latex",
-   "_text_encoding",
    "aiohttp",
-   "animation_config",
-   "annotations",
-   "apply_template",
-   "attribution_guard",
-   "authoring_roundtrip",
    "beautifulsoup4",
-   "beautify_identity",
-   "beautify_inventory",
    "bs4",
    "cairosvg",
-   "check_spec_annotations",
-   "compact_svg_coordinates",
-   "compact_svg_styles",
-   "config",
    "confirm_ui",
-   "console_encoding",
    "curl_cffi",
-   "doc_to_md",
    "docx",
    "ebooklib",
    "edge-tts",
    "edge_tts",
-   "embed_icons",
-   "error_helper",
-   "excel_to_md",
-   "extract_svg_assets",
    "fitz",
    "flask",
-   "gemini_watermark_remover",
    "google",
    "google-genai",
-   "hyperlink_contract",
    "image_backends",
-   "image_gen",
-   "image_layers",
-   "image_normalization",
-   "image_ocr",
-   "image_search",
    "image_sources",
-   "image_treat",
-   "language_tags",
    "lxml",
    "mammoth",
    "markdownify",
-   "mirror_template_materialize",
-   "narration_sync",
-   "native_payloads",
    "nbconvert",
    "nbformat",
-   "notes_to_audio",
    "numpy",
    "openpyxl",
    "pathops",
-   "pdf_to_md",
    "playwright",
-   "ppt_to_md",
    "pptx",
-   "pptx_animations",
-   "pptx_delivery_check",
-   "pptx_effects",
-   "pptx_embedded_fonts",
-   "pptx_gradients",
-   "pptx_intake",
    "pptx_ooxml",
-   "pptx_opc_validation",
    "pptx_shapes",
-   "pptx_template_import",
-   "pptx_to_svg",
-   "pptx_transitions",
-   "pptx_workspace",
-   "preset_shape_svg",
    "project_management",
-   "project_specs",
-   "project_utils",
    "python-pptx",
    "rapidocr",
-   "register_template",
    "reportlab",
    "requests",
-   "resource_paths",
-   "rotate_images",
-   "semantic_table",
-   "server_common",
    "skia-pathops",
-   "slice_images",
-   "slide_roster",
-   "source_to_md",
    "spec_review",
    "stable_whisper",
-   "stamp_native_fallbacks",
-   "svg_authoring_contract",
-   "svg_authoring_view",
-   "svg_compatibility",
    "svg_editor",
    "svg_finalize",
-   "svg_position_calculator",
    "svg_quality",
-   "svg_to_pptx",
    "svglib",
-   "template_fill_pptx",
    "template_import",
-   "template_preview_pptx",
-   "template_text_slots",
-   "text_measure",
    "tiktoken",
-   "total_md_split",
    "tts_backends",
    "uharfbuzz",
-   "update_repo",
-   "update_spec",
    "urllib3",
-   "video_subtitles",
-   "visualization_catalog",
-   "visualization_recall",
-   "web_to_md",
    "werkzeug",
-   "workflow_log",
-   "workflow_transcript",
    "xlsxwriter",
    "yaml"
   ],
@@ -7705,9 +7546,7 @@
  "pptx-native-pipeline": {
   "level": "python",
   "python": [
-   "build_matrix2",
    "fitz",
-   "opt_layout",
    "pptx",
    "win32com"
   ],
@@ -7716,9 +7555,7 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: build_matrix2",
    "import: fitz",
-   "import: opt_layout",
    "import: pptx",
    "import: win32com"
   ]
@@ -9081,12 +8918,8 @@
  "seo-audit": {
   "level": "python",
   "python": [
-   "backlinks_auth",
    "bs4",
-   "drift_baseline",
-   "fetch_page",
    "google",
-   "google_auth",
    "googleapiclient",
    "htmldate",
    "lib",
@@ -9094,13 +8927,10 @@
    "matplotlib",
    "numpy",
    "openpyxl",
-   "parse_html",
    "playwright",
    "pypdf",
-   "render_page",
    "requests",
    "trafilatura",
-   "url_safety",
    "weasyprint"
   ],
   "node": [],
@@ -9108,18 +8938,18 @@
   "credentials": [],
   "hardware": [],
   "evidence": [
-   "import: backlinks_auth",
    "import: bs4",
-   "import: drift_baseline",
-   "import: fetch_page",
    "import: google",
-   "import: google_auth",
    "import: googleapiclient",
    "import: htmldate",
    "import: lib",
    "import: lxml",
    "import: matplotlib",
-   "import: numpy"
+   "import: numpy",
+   "import: openpyxl",
+   "import: playwright",
+   "import: pypdf",
+   "import: requests"
   ]
  },
  "seo-backlinks": {
@@ -10483,9 +10313,7 @@
  "ui-styling": {
   "level": "node",
   "python": [
-   "pytest",
-   "shadcn_add",
-   "tailwind_config_gen"
+   "pytest"
   ],
   "node": [
    "tailwindcss"
@@ -10495,44 +10323,26 @@
   "hardware": [],
   "evidence": [
    "import: pytest",
-   "import: shadcn_add",
-   "import: tailwind_config_gen",
    "SKILL.md npm install: tailwindcss"
   ]
  },
  "ui-ux-pro-max": {
-  "level": "python",
-  "python": [
-   "core",
-   "design_system",
-   "reasoning_contract",
-   "validate_data"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: core",
-   "import: design_system",
-   "import: reasoning_contract",
-   "import: validate_data"
-  ]
+  "evidence": []
  },
  "ui-ux-pro-max-v2.5.0-20261112": {
-  "level": "python",
-  "python": [
-   "core",
-   "design_system"
-  ],
+  "level": "zero",
+  "python": [],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "import: core",
-   "import: design_system"
-  ]
+  "evidence": []
  },
  "ultramath": {
   "level": "system",

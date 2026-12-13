@@ -10,9 +10,7 @@
 |---|---|
 | `pillow`（import 名是 `PIL`） | `pip install pillow`（或 `uv pip install pillow`） |
 | `python-docx`（import 名是 `docx`） | `pip install python-docx`（或 `uv pip install python-docx`） |
-| `extract_form_field_info` | `pip install extract_form_field_info`（或 `uv pip install extract_form_field_info`） |
 | `markitdown` | `pip install markitdown`（或 `uv pip install markitdown`） |
-| `office_common` | `pip install office_common`（或 `uv pip install office_common`） |
 | `openpyxl` | `pip install openpyxl`（或 `uv pip install openpyxl`） |
 | `pdf2image` | `pip install pdf2image`（或 `uv pip install pdf2image`） |
 | `pdfplumber` | `pip install pdfplumber`（或 `uv pip install pdfplumber`） |
@@ -27,11 +25,11 @@
 
 - `import: PIL`
 - `import: docx`
-- `import: extract_form_field_info`
 - `import: markitdown`
-- `import: office_common`
 - `import: openpyxl`
 - `import: pdf2image`
 - `import: pdfplumber`
+- `import: pptx`
+- `import: pypdf`
 
 > 这些是机器抓出来的，可能含误报。**如果你实际跑起来不缺这项，以实际为准**，并把误报反馈到 `tools/deps_scan.py`。

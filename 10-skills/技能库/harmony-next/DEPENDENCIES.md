@@ -4,17 +4,6 @@
 
 **判定：需要系统工具。** 缺了它命令会「不是内部或外部命令」，技能里的调用全部失效。
 
-## Python 包
-
-| 包 | 装法 |
-|---|---|
-| `check_packaging_docs` | `pip install check_packaging_docs`（或 `uv pip install check_packaging_docs`） |
-| `device_evidence_bundle` | `pip install device_evidence_bundle`（或 `uv pip install device_evidence_bundle`） |
-| `package_skill` | `pip install package_skill`（或 `uv pip install package_skill`） |
-| `sync_release_version` | `pip install sync_release_version`（或 `uv pip install sync_release_version`） |
-
-> Python 包装了还必须在同一个解释器里——`pip` 装到 A 环境、脚本用 B 解释器跑，是最常见的「明明装了却报错」。用 `python -c "import check_packaging_docs"` 确认。
-
 ## 系统工具
 
 | 工具 | 用途 | Windows | macOS | Linux |
@@ -26,10 +15,6 @@
 
 ## 判定依据（抓到的原文片段）
 
-- `import: check_packaging_docs`
-- `import: device_evidence_bundle`
-- `import: package_skill`
-- `import: sync_release_version`
 - `SKILL.md 安装语境/命令: gh`
 - `SKILL.md 安装语境/命令: hdc`
 

@@ -129,6 +129,13 @@ STD = set(sys.stdlib_module_names)
 
 def py_third_party(skill_dir):
     """扫技能目录内（不含嵌套技能）的 .py，返回第三方 import 集合。"""
+    # 本技能自带的所有 .py 模块名（含 scripts/ 等子目录）——它们不是「第三方依赖」
+    local_mods = set()
+    for root2, dirs2, files2 in os.walk(skill_dir):
+        dirs2[:] = [d for d in dirs2 if d not in SKIP_DIRS]
+        for f in files2:
+            if f.endswith(".py"):
+                local_mods.add(f[:-3])
     mods = set()
     for dirpath, dirnames, filenames in os.walk(skill_dir):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
@@ -149,12 +156,12 @@ def py_third_party(skill_dir):
                 if isinstance(node, ast.Import):
                     for a in node.names:
                         m = a.name.split(".")[0]
-                        if m not in STD:
+                        if m not in STD and m not in local_mods:
                             mods.add(m)
                 elif isinstance(node, ast.ImportFrom):
                     if node.level == 0 and node.module:
                         m = node.module.split(".")[0]
-                        if m not in STD:
+                        if m not in STD and m not in local_mods:
                             mods.add(m)
     return mods
 
@@ -212,9 +219,6 @@ def scan_skill(skill_dir):
         deps["evidence"].append(f"package.json: {pkg}")
     # 3) .py 第三方 import
     for mod in sorted(py_third_party(skill_dir)):
-        # 排除本目录自己的模块名
-        if os.path.exists(os.path.join(skill_dir, mod + ".py")):
-            continue
         deps["python"].add(mod)
         deps["evidence"].append(f"import: {mod}")
 
