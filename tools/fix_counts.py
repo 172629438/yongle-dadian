@@ -5,14 +5,21 @@
 
 起因：2026-12-13 复核员指出数字行与正文实际条目数不符（前端少报 16 条）。
 根因：写的时候按小节估算，没真数。
-本脚本按 `**E..-....**` 的实际出现次数重算，并保持「原文 = 收录 + 剔除」自洽。
+
+**重要**：一个域文件可能「另收自其它源文件」，所以「收录」只算**本源文件里
+存在的编号**，不能拿库内全部编号去减——那会把外部来源算进去，虚高。
+
 只改数字行，不动正文。
+
+用法：python tools/fix_counts.py
 """
 import os
 import re
 import sys
 
 VAULT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "20-experience")
+SRC = os.environ.get("HANA_SRC") or os.path.expanduser(
+    os.path.join("~", ".hanako", "agents", "hanako", "experience"))
 
 FILES = [
     "输出质量与验证", "代码审查", "工具与运行时", "语言与框架陷阱",
@@ -20,8 +27,16 @@ FILES = [
     "数据与系统工程", "前端与设计", "文档与演示文稿",
 ]
 
-ID_RE = re.compile(r"\*\*([A-Z]\d+-\d+)")
-NUM_LINE = re.compile(r"原文\s*(\d+)\s*条\s*→\s*收录\s*(\d+)\s*条[^→]*→\s*剔除\s*(\d+)\s*条")
+ID_RE = re.compile(r"\*\*([A-Z]\d+-\d+)\*\*")
+NUM_LINE = re.compile(
+    r"原文\s*(\d+)\s*条\s*→\s*收录\s*(\d+)\s*条[^→\n]*→\s*剔除\s*(\d+)\s*条(?:\uff08[^\uff09]*\uff09)?")
+SRC_ITEM = re.compile(r"^\[([A-Z]\d+-\d+)\]", re.M)
+
+
+def src_ids(path):
+    if not os.path.isfile(path):
+        return set()
+    return set(SRC_ITEM.findall(open(path, encoding="utf-8", errors="replace").read()))
 
 
 def main():
@@ -36,17 +51,24 @@ def main():
             print("[skip] %s：找不到数字行" % name)
             continue
         src_total = int(m.group(1))
-        real_kept = len(set(ID_RE.findall(txt)))
-        real_cut = src_total - real_kept
+        src = src_ids(os.path.join(SRC, name + ".md"))
+        ids = set(ID_RE.findall(txt))
+        if src:
+            kept_in_src = len(ids & src)
+            extra = len(ids - src)
+        else:
+            kept_in_src, extra = len(ids), 0
+        real_cut = max(src_total - kept_in_src, 0)
+        tail = "（另收自其它源 %d 条）" % extra if extra else ""
         old = m.group(0)
-        new = "原文 %d 条 → 收录 %d 条 → 剔除 %d 条" % (src_total, real_kept, real_cut)
+        new = "原文 %d 条 → 收录 %d 条 → 剔除 %d 条%s" % (src_total, kept_in_src, real_cut, tail)
         if new != old:
             txt = txt.replace(old, new, 1)
             open(p, "w", encoding="utf-8", newline="\n").write(txt)
-            print("[fixed] %-22s %s   →   %s" % (name, old, new))
+            print("[fixed] %-20s %s   →   %s" % (name, old, new))
             changed += 1
         else:
-            print("[ok]    %-22s %s" % (name, new))
+            print("[ok]    %-20s %s" % (name, new))
     print("\n共修改 %d 份。" % changed)
     return 0
 
