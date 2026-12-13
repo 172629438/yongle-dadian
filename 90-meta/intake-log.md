@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 192 | 2026-12-13（补录后 + stats.py） |
-| md | 156 | 2026-12-13（补录后） |
+| 文件总数 | 193 | 2026-12-13（补录后 + stats.py） |
+| md | 157 | 2026-12-13（补录后） |
 | py | 22 | 2026-12-13（补录后 + stats.py） |
 | tools/ 下检查器 | 20（sanitize / link / deadref / selfcheck / run_all / verify_remote / compare_source / compare_company / fix_counts / check_cutlist / build_cut_index / sample_audit / build_provenance / import_source / diff_by_text / retitle / fix_guide / drop_backfill / desensitize_pass2 / stats）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-13（补录后 + stats.py） |
 
-当前实测：156 个 md / 192 文件 / 22 个 py / 21 个检查器。
+当前实测：157 个 md / 193 文件 / 22 个 py / 21 个检查器。
+
+**变更留痕（2026-12-13·sync_counts）**：新增 00-START.md 动作入口（七类任务判定表 + 执行步骤），并把它接入 README/INDEX/QUICKSTART 三个入口。改前值 192 文件 / 156 md；实测值 193 文件 / 157 md / 22 py / 21 检查器。
 
 **变更留痕（2026-12-13·sync_counts）**：口径修正：py 字段取 tools/ 口径（与历史 20/21 一致），并非全库 py 数。改前值 192 文件 / 156 md；实测值 192 文件 / 156 md / 22 py / 21 检查器。
 
