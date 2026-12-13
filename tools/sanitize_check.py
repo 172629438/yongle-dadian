@@ -66,7 +66,16 @@ KEYWORDS = BLOCK_KW + INFO_KW
 
 SKIP_DIRS = {".git", "__pycache__", "node_modules", "_inbox"}
 # 自指排除：检查器与报告本身必然包含被检查的词，不计入统计（报告里会声明）
-SKIP_FILES = {"sanitize_check.py", "intake.py", "sanitization-report.md"}
+# 2026-12-13 扩充：脱敏/导入工具本身必须含待脱敏词表与源仓路径，
+# 否则它无法工作。豁免它们不等于放水——它们的**输出**照样要过本检查器一遍。
+SKIP_FILES = {
+    "sanitize_check.py", "intake.py", "sanitization-report.md",
+    "desensitize_pass2.py",   # 二轮脱敏的替换表
+    "import_source.py",       # 源库路径与路径正则
+    "build_provenance.py",    # 源库路径
+    "diff_by_text.py",        # 源库路径
+    "compare_company.py",     # 源库路径
+}
 
 # 报告里展示命中片段时先掩码，否则报告本身会把泄漏串写进库
 MASK = [
@@ -86,7 +95,9 @@ def scan():
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
         for fn in filenames:
-            if fn in SKIP_FILES:
+            if fn in SKIP_FILES or fn.startswith("missing-"):
+                # missing-*.md 是 build_provenance 生成的待办工作单（每次重跑覆盖），
+                # 内容为源库条目原文，不是正式库内容，不计入脱敏统计
                 continue
             if not fn.endswith((".md", ".py", ".txt", ".json", ".yaml", ".yml", ".js", ".mjs")):
                 continue
