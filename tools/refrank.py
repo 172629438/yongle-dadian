@@ -34,6 +34,21 @@ COUNT_LAYERS = ("00-START.md", "README.md", "INDEX.md", "QUICKSTART.md",
                 "01-core", "10-skills", "20-experience", "30-tools",
                 "40-methods", "50-cases", "60-patterns", "70-external", "90-meta")
 
+# 不把下列文件当「引用源」：它们要么是生成物（会大量列出文件名），要么是台账/记录
+# （自然会把全库名字拖一遍）。 2026-12-13 实测：`工具与运行时` 被引 198 次，
+# 其中 142 次来自 `cut-index.md`（生成物）、34 次来自 `动作索引.md`（生成物）——
+# **不去掉它们，排行榜把人指正相反的方向：被生成物引得多 ≠ 被当权威。**
+EXCLUDE_AS_SOURCE = {
+    "90-meta/cut-index.md",
+    "90-meta/provenance-map.tsv",
+    "90-meta/sanitization-report.md",
+    "90-meta/intake-log.md",
+    "90-meta/验证记录.md",
+    "90-meta/精读记录-20261213.md",
+    "20-experience/动作索引.md",
+    "50-cases/案例-资产库可执行性改造.md",
+}
+
 
 def iter_md():
     for dp, dn, fn in os.walk(ROOT):
@@ -74,6 +89,8 @@ def main():
     by = defaultdict(list)   # 被引篇 → [(引用者, 次数)]
 
     for rel, p in files:
+        if rel.replace("\\", "/") in EXCLUDE_AS_SOURCE:
+            continue
         try:
             text = io.open(p, encoding="utf-8").read()
         except Exception:
