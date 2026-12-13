@@ -56,24 +56,17 @@ DISPATCH-RULES / JUDGMENTS / SKIP-LOG / WORKSPACE-AGENTS）本库一个都没有
 
 ---
 
-## 三、移植符号表（**换机器必读**）
+## 三、移植：换机器必读 `90-meta/通用性说明.md`
 
-这 22 条是原仓原文，**里面写的是那台机器的路径和工具名**。
-换一个宿主，照抄会撞墙。下表是逐符号替换规则：
+这 22 条是原仓原文，里面写的是那台机器的路径和工具名。
+**完整的符号对照、平台术语对照、逐文件改写清单，都在 `90-meta/通用性说明.md`**——那里是权威，本节不再维护第二份表（单一事实源）。
 
-| 原文里出现 | 换成 | 说明 |
-|---|---|---|
-| `%AGENT_HOME%` | 你的 agent 数据根 | 该宿主存放记忆/技能/配置的目录 |
-| `%WORKBENCH%` | 你的工作目录 | 放交付物的目录 |
-| `verify_claim.py` | **本库 `30-tools/verify_claim.py`** | 本库自带，可直接跑 |
-| `verify_write.py` | **本库 `30-tools/verify_write.py`** | 本库自带，可直接跑 |
-| `skill_index.py` / `stale_skill_ref.py` / `check_routing_refs.py` / `playbook_check.py` / `skill_frontmatter_check.py` | **本库不含** | 属实现层，按你宿主自己的工具替代；没有就跳过这条里的命令部分，保留判据 |
-| `TOOLS-INDEX.md` / `HANAKO-OUTPUT-MAP.md` / `PLAYBOOK.md` / `mistakes/checklist.md` | **本库不含** | 同上。**没有这些文件不等于这条规则无效**——它的判据仍然成立 |
-| `config.yaml` 的 `skills.enabled` | 你的技能启用配置 | 键名各家不同 |
-| `show_card` / `rules-injector_option_card` | 你宿主的卡片/提问能力 | 没有卡片能力就用正文列出选项 |
-| `recall_experience` / `subagent` / `todo_write` | 你宿主对应工具 | 没有就降级为文件笔记 |
+**本节只补两件那份没写、但 22 条特有的：**
 
-**判据：一条规则里「命令部分」跑不了，不代表「判据部分」也无效。**
+1. **两个可直接用的**：`verify_claim.py` / `verify_write.py` 已收进本库 `30-tools/`，照 `30-tools/README.md` 直接跑，不用自己写。
+2. **其余宿主脚本一律视为「不存在」**：`skill_index.py`、`stale_skill_ref.py`、`check_routing_refs.py`、`playbook_check.py`、`skill_frontmatter_check.py`、`build_*_index.py`——这些本库都不含，属那台机器的实现层。
+
+**判据（这一条比符号表重要）**：一条规则里「命令部分」跑不了，不代表「判据部分」也无效。
 保留判据，把命令换成你能跑的；换不了就写「本机无此工具，本规则只保留判据」。
 
 ---
@@ -106,4 +99,4 @@ DISPATCH-RULES / JUDGMENTS / SKIP-LOG / WORKSPACE-AGENTS）本库一个都没有
 |---|---|
 | 本目录规则文件 | 22 条（编号 01–22）+ 本 README |
 | 其中被改写过的 | 2 条：`16-经验召回.md`（原文两个指针跨机器即断）、`20-资产仓库写权限边界.md`（原文授权与当前相反） |
-| 依赖宿主专有路径的 | **20 条**。这是已知缺陷，不掩盖——第三节的符号表是补偿手段，不是根治 |
+| 依赖宿主专有路径的 | **20 条**。这是已知缺陷，不掩盖——`90-meta/通用性说明.md` 第四节是补偿手段，不是根治 |
