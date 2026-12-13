@@ -128,12 +128,12 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 150 | 2026-12-13 |
-| md | 130 | 2026-12-13 |
+| 文件总数 | 153 | 2026-12-13 |
+| md | 133 | 2026-12-13 |
 | py | 9 | 2026-12-13 |
 | tools/ 下检查器 | 6（sanitize / link / deadref / selfcheck / run_all / verify_remote） | 2026-12-13 |
 
-当前实测：130 个 md / 150 文件 / 6 个检查器。
+当前实测：133 个 md / 153 文件 / 6 个检查器。
 
 **变更留痕（黄区改台账数字必写）**：2026-12-13 md 130→126、检查器 3→6、文件数 137→145。因 12-11 后陆续新增（含本轮自治机制文件），本轮独立复核指出台账与实测不符。改前值 130 / 3 / 137，实测值 126 / 6 / 145。
 
@@ -144,6 +144,9 @@ python tools/verify_remote.py
 | 2026-12-13 经验层补厚 | Hana-home `agents/hanako/experience/输出质量与验证.md` | 71 条 | **40 条** | 31 条（含 1 条保留作反例） | `20-experience/输出质量与验证.md` |
 | 2026-12-13 经验层补厚 | Hana-home `agents/hanako/experience/代码审查.md` | 149 条 | **50 条** | 99 条（含合并同类项 12 处） | `20-experience/代码审查.md` |
 | 2026-12-13 经验层补厚 | Hana-home `agents/hanako/experience/工具与运行时.md` | 194 条 | **55 条** | 139 条（含合并同类项 8 处） | `20-experience/工具与运行时.md` |
+| 2026-12-13 经验层补厚 | Hana-home `agents/hanako/experience/语言与框架陷阱.md` | 39 条 | **22 条** | 17 条 | `20-experience/语言与框架陷阱.md` |
+| 2026-12-13 经验层补厚 | Hana-home `agents/hanako/experience/模型协作.md` | 20 条 | **8 条** | 12 条 | `20-experience/模型协作.md` |
+| 2026-12-13 经验层补厚 | Hana-home `agents/hanako/experience/工作流与协作.md` | 17 条 | **17 条** | 0 条 | `20-experience/工作流与协作.md` |
 
 - **筛选判据**：可迁移（不绑定单机/单客户）+ 有判据（能判定真假）+ 不与已有重复。
 - **脱敏**：客户名 → 泛化；本机绝对路径 → 符号；业务数据 → 剔除。sanitize 三重检查 path 0 / secret 0 / block_kw 0。
