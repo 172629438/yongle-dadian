@@ -20,6 +20,7 @@
   python tools/reading_ledger.py next -n 20           # 给出下一批该读的文件
   python tools/reading_ledger.py next -n 20 --level 1 # 只给 L1
   python tools/reading_ledger.py mark <相对路径> [--note "一句话总结"]
+  python tools/reading_ledger.py mark-batch < batch.txt   # 每行：路径 或 路径<TAB>一句话总结
   python tools/reading_ledger.py verify               # 交付前判据：L1 全读完才算过
 
 判据：
@@ -168,25 +169,43 @@ def cmd_mark(args):
 
 
 def cmd_mark_batch(args):
-    """一次标记一批（从 stdin 读路径，一行一个）——批量读时用。
+    """一次标记一批（从 stdin 读，一行一条：`路径` 或 `路径<TAB>一句话总结`）。
 
-    已知问题（2026-12-14 实测）：**会静默漏掉第一行**。
-    实跑标的 10 个只成功 9 个，漏的正是首行 `00-START.md`；单条 mark 则正常。
-    未定位到根因（PowerShell 管道首行的 BOM / 编码 / 行缓冲三选一）。
-    规避：标完必须 `stat` 对数，或改用单条 mark。
+    2026-12-14 修两处静默失败（第一轮实跑撞出来的）：
+      1. 首行带 UTF-8 BOM 时 strip() 去不掉，行首多一个 \ufeff 对不上账本键 → 首行被静默跳过。
+         现在按 utf-8-sig 读 stdin 并再剥一次 BOM。
+      2. 对不上账本的路径原来直接跳过不吭声 → 现在逐条列出并返回 1。
+    教训：批量处理第一件要核的不是「处理了多少」，是「第一个有没有被处理」。
     """
     d = load()
     if not d:
         return 2
-    n = 0
+    try:
+        sys.stdin.reconfigure(encoding="utf-8-sig", errors="replace")
+    except Exception:
+        pass
+    n, missing = 0, []
     for line in sys.stdin:
-        rel = line.strip().replace("\\", "/")
-        if rel and rel in d["files"]:
+        line = line.rstrip("\r\n").lstrip("\ufeff")
+        if not line.strip():
+            continue
+        rel, _, note = line.partition("\t")
+        rel = rel.strip().replace("\\", "/")
+        if rel in d["files"]:
             d["files"][rel]["done"] = True
             d["files"][rel]["ts"] = datetime.now().isoformat(timespec="seconds")
+            if note.strip():
+                d["files"][rel]["note"] = note.strip()
             n += 1
+        else:
+            missing.append(rel)
     save(d)
     print(f"已标记 {n} 个")
+    if missing:
+        print(f"有 {len(missing)} 条不在账本里（未标记）：", file=sys.stderr)
+        for rel in missing:
+            print("   ", rel, file=sys.stderr)
+        return 1
     return 0
 
 
