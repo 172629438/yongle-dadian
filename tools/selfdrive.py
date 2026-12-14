@@ -20,8 +20,10 @@
 
 用法（在一个任务目录里）：
   python tools/selfdrive.py init --goal "读完全库 L1" \\
+      --ambition "读完 178 篇之后能说出跨篇冲突/重复/最薄层，不是只 mark 完" \\
       --done-when "L1 178/178 且抽 3 篇能复述核心判据" \\
       --accept "L1 全部 mark" --accept "抽 3 篇复述通过" --accept "账本 stat 贴进报告"
+  # --ambition（升维目标 / 满分线）可选：把用户目标沿同一根评价轴推到极致的那句话（v2.11 升维线）
 
   python tools/selfdrive.py plan add "读 01-core 全层（28 篇）"
   python tools/selfdrive.py plan add "读 40-methods（41 篇）"
@@ -34,13 +36,14 @@
       --limitation "第 2 篇需要重读"
 
   python tools/selfdrive.py status
-  python tools/selfdrive.py finish
+  python tools/selfdrive.py finish --ambition-result 达成
 
 判据：
-  finish 只有在这三条全满足时才输出「可以收工」——
+  finish 只有在这几条全满足时才输出「可以收工」——
     ① 所有验收项都有 verdict（没有空着的）
     ② 没有 failed
     ③ 计划里没有未完成的步骤（或被显式标为 skip）
+    ④ 立了升维目标（--ambition）的，必须交代 --ambition-result：达成 / 部分达成 / 未达成
   否则列出缺口，退出码 1。
 """
 import argparse
@@ -70,6 +73,7 @@ def save(d, path=STATE_NAME):
 def cmd_init(a):
     d = {
         "goal": a.goal,
+        "ambition": getattr(a, "ambition", "") or "",
         "done_when": a.done_when or "",
         "created": now(),
         "rounds_budget": a.rounds,
@@ -82,6 +86,8 @@ def cmd_init(a):
     save(d)
     print(f"自驱已武装：{len(d['acceptance'])} 项验收")
     print(f"目标：{d['goal']}")
+    if d["ambition"]:
+        print(f"升维目标（满分线）：{d['ambition']}")
     if d["done_when"]:
         print(f"完成判据：{d['done_when']}")
     print("\n下一步：python tools/selfdrive.py plan add \"第一步做什么\"")
@@ -179,6 +185,8 @@ def cmd_status(a):
     if not d:
         return 2
     print(f"目标：{d['goal']}")
+    if d.get("ambition"):
+        print(f"升维目标（满分线）：{d['ambition']}")
     if d["done_when"]:
         print(f"完成判据：{d['done_when']}")
     done = sum(1 for p in d["plan"] if p["status"] in ("done", "skip"))
@@ -197,6 +205,8 @@ def cmd_status(a):
             nxt = todo[0]
             print(f"第 {nxt['step']} 步：{nxt['text']}")
             print("做完后：python tools/selfdrive.py done %d --note \"做了什么的简短记录\"" % nxt["step"])
+            if d.get("ambition"):
+                print("【升维线】这一步：60 分的做法是交差，100 分的做法是什么？——" + d["ambition"])
         else:
             miss = [i for i in d["acceptance"] if not i["verdict"]]
             if miss:
@@ -228,6 +238,11 @@ def cmd_finish(a):
     if unclosed:
         problems.append(f"{len(unclosed)} 步未完成（做完或标 skip）：" +
                         "、".join(str(p["step"]) for p in unclosed))
+    amb_res = getattr(a, "ambition_result", None)
+    if d.get("ambition") and not amb_res:
+        problems.append("立了升维目标（ambition）——收工必须交代 --ambition-result：达成 / 部分达成 / 未达成")
+    if amb_res:
+        d["ambition_result"] = amb_res
 
     print("=== 收口核对 ===")
     print(f"计划：{sum(1 for p in d['plan'] if p['status'] in ('done','skip'))}/{len(d['plan'])}")
@@ -242,7 +257,11 @@ def cmd_finish(a):
             print("  - " + p)
         return 1
 
+    if amb_res:
+        save(d)
     print("\n可以收工。四项都齐：目标 / 清单全闭 / 验收全有结论 / 无 failed。")
+    if d.get("ambition"):
+        print(f"升维：{d['ambition_result']}")
     print("把上面的验收行连同 evidence 一起贴进交付正文——那是这次任务的凭据。")
     return 0
 
@@ -253,6 +272,7 @@ def main():
 
     p = sub.add_parser("init")
     p.add_argument("--goal", required=True)
+    p.add_argument("--ambition", default="")
     p.add_argument("--done-when", default="")
     p.add_argument("--accept", action="append")
     p.add_argument("--rounds", type=int, default=30)
@@ -274,7 +294,9 @@ def main():
     p.add_argument("--limitation", default="")
 
     p = sub.add_parser("status"); p.add_argument("--next", action="store_true")
-    sub.add_parser("finish")
+    p = sub.add_parser("finish")
+    p.add_argument("--ambition-result", dest="ambition_result",
+                   choices=["达成", "部分达成", "未达成"], default=None)
 
     args = ap.parse_args()
     fn = {"init": cmd_init, "plan": cmd_plan, "start": cmd_start, "done": cmd_done,
