@@ -112,6 +112,37 @@ def cmd_init(args):
     return 0
 
 
+def cmd_rescan(args):
+    """把账本与当前磁盘对齐：**保留已读进度**，补新增文件、去掉已不存在的。
+
+    为什么需要：`init` 是全量重建，会把 done 全部清零——不能拿它做「库变了」的例行操作。
+    但库每天在加文件（2026-12-14 实测：账本建完之后又加了 6 篇 L1、删了 1 篇 L3），
+    不重扫的话新文件永远不会出现在 next 里，等于「不在账本 = 永不必读」。
+
+    判据：重扫后账本条数 == len(scan())；对不上就是 bug。
+    """
+    d = load()
+    if not d:
+        return 2
+    cur = dict(scan())
+    old = d["files"]
+    added = [k for k in cur if k not in old]
+    gone = [k for k in old if k not in cur]
+    for k in added:
+        old[k] = {"level": cur[k], "done": False, "ts": None, "note": ""}
+    for k in gone:
+        del old[k]
+    d["files"] = dict(sorted(old.items()))
+    d["rescanned"] = datetime.now().isoformat(timespec="seconds")
+    save(d)
+    print(f"重扫：补入 {len(added)} 条，移除 {len(gone)} 条，账本 {len(d['files'])} 条")
+    for k in added[:50]:
+        print(f"  + L{cur[k]}  {k}")
+    for k in gone[:50]:
+        print(f"  - {k}")
+    return 0
+
+
 def cmd_stat(args):
     d = load()
     if not d:
@@ -239,6 +270,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd")
 
     sub.add_parser("init")
+    sub.add_parser("rescan")
     sub.add_parser("stat")
     p = sub.add_parser("next"); p.add_argument("-n", type=int, default=20); p.add_argument("--level", type=int)
     p = sub.add_parser("mark"); p.add_argument("path"); p.add_argument("--note", default="")
@@ -246,7 +278,7 @@ def main():
     sub.add_parser("verify")
 
     args = ap.parse_args()
-    fn = {"init": cmd_init, "stat": cmd_stat, "next": cmd_next,
+    fn = {"init": cmd_init, "rescan": cmd_rescan, "stat": cmd_stat, "next": cmd_next,
           "mark": cmd_mark, "mark-batch": cmd_mark_batch, "verify": cmd_verify}.get(args.cmd)
     if not fn:
         ap.print_help()
