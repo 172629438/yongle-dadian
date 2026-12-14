@@ -34,3 +34,6 @@ _*.txt
 !10-skills/技能库/_deps.json
 # 技能自带的小量位图素材（全库共 2 个，3.4 MB）
 !10-skills/技能库/**/*.png
+
+# 自驱任务状态：每个人一份，是个人进度不是库内容
+.selfdrive.json
