@@ -31,6 +31,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 
 ```
 2026-12-14 | 🟢 | 同步自驱系统到 task-driver v2.13：长任务自驱系统.md 补 §19/版本号/行号，README 行数与版本，融合文档后续注，selfdrive.py 加 --ambition 升维线 | 5 文件 | run_all 四件全绿 exit=0；selfdrive 临时目录实测 rc 0/1/0 | commit 23f0af5a
+2026-12-14 | 🟢 | L2 读库：994 技能 2006 篇全读（79 批 workflow，merge 0 问题）→ 90-meta/读库报告-L2-20261214.md | 4 文件 | run_all 四件全绿 exit=0；reading_ledger verify PASS（L2 2006/2006）；sync_counts 237 文件/183 md | commit fa9cd1ce
 ```
 
 ## 2026-12-13
