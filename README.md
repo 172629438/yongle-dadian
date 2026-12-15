@@ -31,7 +31,7 @@ https://github.com/172629438/yongle-dadian
 
 ### B · 已部署、已有自己资产的 agent（融合升级）
 
-把下面三行原样发给它：
+把下面两行原样发给它：
 
 ```
 https://github.com/172629438/yongle-dadian

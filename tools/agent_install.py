@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 LIB = os.path.join(ROOT, "10-skills", "技能库")
 SKIP_DIRS = {"_variants"}
-NEED_FILES = ("SKILL.md", "DEPENDENCIES.md")
+NEED_FILES = ("SKILL.md",)
 
 
 def skill_names():
@@ -31,14 +31,8 @@ def skill_names():
 
 
 def missing_in(tgt, names):
-    """目标里缺文件（缺 SKILL.md 或 DEPENDENCIES.md）的技能。"""
-    out = []
-    for n in names:
-        for f in NEED_FILES:
-            if not os.path.isfile(os.path.join(tgt, n, f)):
-                out.append(n)
-                break
-    return out
+    """目标里缺 SKILL.md 的技能。"""
+    return [n for n in names if not os.path.isfile(os.path.join(tgt, n, "SKILL.md"))]
 
 
 def overlaps(a, b):
@@ -67,7 +61,10 @@ def main():
                 print("   MISSING " + n)
             print("VERIFY: FAIL —— 先跑 agent_install.py 把缺的装上（或加 --force 重装）")
             return 1
-        print(f"VERIFY: OK —— {len(names)}/{len(names)} 个技能都在（SKILL.md + DEPENDENCIES.md 都在）")
+        print(f"VERIFY: OK —— {len(names)}/{len(names)} 个技能都在（SKILL.md 都在）")
+        nodeps = [n for n in names if not os.path.isfile(os.path.join(tgt, n, "DEPENDENCIES.md"))]
+        if nodeps:
+            print(f"  提示：{len(nodeps)} 个同名本地技能没有 DEPENDENCIES.md（本地自有版可以没有，不阻止 VERIFY OK）")
         return 0
 
     if not os.path.isdir(tgt):
@@ -84,8 +81,7 @@ def main():
     todo, skipped = [], 0
     for n in names:
         dst = os.path.join(tgt, n)
-        healthy = os.path.isfile(os.path.join(dst, "SKILL.md"))
-        if healthy and not a.force:
+        if os.path.exists(dst) and not a.force:
             skipped += 1
         else:
             todo.append(n)
