@@ -93,7 +93,7 @@ def load():
 
 
 def save(d):
-    json.dump(d, open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(d, open(LEDGER, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 
 
 def cmd_init(args):

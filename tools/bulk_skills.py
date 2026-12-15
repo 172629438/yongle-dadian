@@ -212,7 +212,7 @@ def main():
             for m in mains
         ],
     }
-    with open(os.path.join(DST, "_manifest.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(DST, "_manifest.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1)
 
     print(f"完成：{len(mains)} 主份 + {len(variants)} 变体，复制 {copied} 文件")

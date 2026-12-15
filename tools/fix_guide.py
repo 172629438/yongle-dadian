@@ -37,7 +37,7 @@ def main():
         if n:
             print("%-24s 替换 %d 处" % (name, n))
             if write:
-                open(path, "w", encoding="utf-8").write(new)
+                open(path, "w", encoding="utf-8", newline="\n").write(new)
     print("\n%s" % ("已写入" if write else "预览模式，加 --write"))
     return 0
 

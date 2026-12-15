@@ -94,7 +94,7 @@ def main():
     man["summary"]["mains"] = len([e for e in man["entries"]])
     man["summary"]["variants"] = sum(len(e.get("variants", [])) for e in man["entries"])
 
-    with open(mp, "w", encoding="utf-8") as f:
+    with open(mp, "w", encoding="utf-8", newline="\n") as f:
         json.dump(man, f, ensure_ascii=False, indent=1)
 
     print(f"复制 {copied} 文件；manifest 追加 {added} 条，现有 {len(man['entries'])} 个主份")

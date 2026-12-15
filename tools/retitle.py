@@ -72,7 +72,7 @@ def main():
         changed = txt != orig
         print("%-24s 条数 %3d  %s" % (name, n, "有改动" if changed else "无改动"))
         if changed and write:
-            open(path, "w", encoding="utf-8").write(txt)
+            open(path, "w", encoding="utf-8", newline="\n").write(txt)
     print("\n%s" % ("已写入" if write else "预览模式，加 --write 写入"))
     return 0
 

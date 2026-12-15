@@ -38,7 +38,7 @@
 | `experience-verification.md` | 经验怎么验证：「不可验证」不是 0 个，是四类 |
 | `audit-log.md` | 提交动作的流水账 |
 | `external-sources.md` | 外部检索总账：收录 4 / 作索引 6 / 剔除 11 |
-| `crosscheck-AGENT-CORE-12-DSHhome.md` | 12 条内核与另一个仓的逐条交叉核对 |
+| `crosscheck-AGENT-CORE-12-DSH-home.md` | 12 条内核与另一个仓的逐条交叉核对 |
 | `sanitization-appendix.md` | 脱敏附录（收录范围、不收什么、复算命令） |
 | `diagnosis-弱模型可执行性-20261213.md` | 本轮的诊断报告：三个 P0 缺口 + 五条改造路线 + 已落地清单 |
 | `missing-C*.md`（11 份） | 11 个经验域「被剔了什么」的缺口清单 |

@@ -206,6 +206,16 @@ def check_numbers():
         for mm in re.finditer(r"当前：\s*(\d+)\s*个\s*md", txt):
             targets.append(("INDEX.md 末尾『当前 N 个 md』", None, int(mm.group(1))))
 
+    # 2026-12-15：QUICKSTART 也有一句「**N 个文件（M 份 md）**」——之前 sync_counts 改它、没人验
+    p = os.path.join(ROOT, "QUICKSTART.md")
+    if os.path.isfile(p):
+        txt = read(p)
+        m = re.search(r"\*\*(\d+)\s*个文件（\s*(\d+)\s*份\s*md）", txt)
+        if m:
+            targets.append(("QUICKSTART.md 文件/md 声明", int(m.group(1)), int(m.group(2))))
+        else:
+            F("QUICKSTART.md 找不到『**N 个文件（M 份 md）**』声明——数字无锚点")
+
     p = os.path.join(ROOT, "90-meta", "intake-log.md")
     if os.path.isfile(p):
         txt = read(p)

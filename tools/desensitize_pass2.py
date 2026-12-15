@@ -82,7 +82,7 @@ def main():
             total += n
             print("%-24s 替换 %d 处" % (name, n))
             if write and txt != orig:
-                open(path, "w", encoding="utf-8").write(txt)
+                open(path, "w", encoding="utf-8", newline="\n").write(txt)
     print("\n合计 %d 处  %s" % (total, "已写入" if write else "预览模式，加 --write"))
     return 0
 

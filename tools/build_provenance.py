@@ -170,7 +170,7 @@ def main():
 
         # 真漏清单
         mf = os.path.join(META, "missing-%s.md" % dom)
-        with open(mf, "w", encoding="utf-8") as f:
+        with open(mf, "w", encoding="utf-8", newline="\n") as f:
             f.write("# %s 未收录源条目（%d 条）\n\n" % (dom, len(missing)))
             f.write("> **本文件为生成物**，由 tools/build_provenance.py 每次重跑覆盖，"
                     "不要手工编辑；要改判据请改生成器。\n")
@@ -193,7 +193,7 @@ def main():
         for line in open(pf, encoding="utf-8").read().splitlines()[1:]:
             if line.strip() and line.split("\t")[0] != only:
                 old_rows.append(line)
-    with open(pf, "w", encoding="utf-8") as f:
+    with open(pf, "w", encoding="utf-8", newline="\n") as f:
         f.write("域\t源编号\t库内编号\t相似度\n")
         for line in old_rows:
             f.write(line + "\n")

@@ -161,7 +161,7 @@ def main():
     for sid, txt in live:
         lines.append("- **%s**：%s" % (sid, txt))
     lines.append("")
-    open(vpath, "w", encoding="utf-8").write("\n".join(lines))
+    open(vpath, "w", encoding="utf-8", newline="\n").write("\n".join(lines))
     print("\n已写入 %s：%d 条" % (vname, len(live)))
     return 0
 

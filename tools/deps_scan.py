@@ -401,7 +401,7 @@ def main():
             print(f"  ... {i}/{len(names)}", file=sys.stderr)
 
     if not a.stat:
-        with open(OUT, "w", encoding="utf-8") as f:
+        with open(OUT, "w", encoding="utf-8", newline="\n") as f:
             json.dump(result, f, ensure_ascii=False, indent=1, default=list)
 
     from collections import Counter

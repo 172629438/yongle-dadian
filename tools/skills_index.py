@@ -102,7 +102,7 @@ def main():
     for name, desc, lvl in rows:
         lines.append(f"| **{name}** | {desc} | {lvl} |")
 
-    with open(OUT, "w", encoding="utf-8") as f:
+    with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     print(f"写出 {len(rows)} 行 → {OUT}")
     return 0

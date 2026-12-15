@@ -69,7 +69,7 @@ def load(path=STATE_NAME):
 
 
 def save(d, path=STATE_NAME):
-    json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(d, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 
 
 def cmd_init(a):

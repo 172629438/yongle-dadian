@@ -267,7 +267,7 @@ def main():
             print(f"[skip] 目录不存在: {name}")
             continue
         out = os.path.join(skill_dir, "DEPENDENCIES.md")
-        with open(out, "w", encoding="utf-8") as f:
+        with open(out, "w", encoding="utf-8", newline="\n") as f:
             f.write(gen_one(name, d))
         n += 1
     print(f"生成 {n} 份 DEPENDENCIES.md")

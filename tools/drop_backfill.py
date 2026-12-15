@@ -39,7 +39,7 @@ def main():
         total += n
         print("%-24s 删除补录段 %d 行 / %d 条" % (name, removed.count("\n"), n))
         if write:
-            open(path, "w", encoding="utf-8").write(txt[:cut].rstrip() + "\n")
+            open(path, "w", encoding="utf-8", newline="\n").write(txt[:cut].rstrip() + "\n")
     print("\n合计 %d 条  %s" % (total, "已删除" if write else "预览模式，加 --write"))
     return 0
 
