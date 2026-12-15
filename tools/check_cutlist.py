@@ -111,6 +111,9 @@ def kept_ids(txt):
 
 
 def main():
+    if not os.path.isdir(SRC):
+        print(f"源目录不存在：{SRC}（用 HANA_SRC 指过去）—— 不跑，避免假绿。")
+        return 2
     total_gap = 0
     for vname, sname in PAIRS:
         vp = os.path.join(VAULT, vname)

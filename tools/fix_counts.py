@@ -40,6 +40,9 @@ def src_ids(path):
 
 
 def main():
+    if not os.path.isdir(SRC):
+        print(f"源目录不存在：{SRC}（用 HANA_SRC 指过去）—— 不跑，避免假绿。")
+        return 2
     changed = 0
     for name in FILES:
         p = os.path.join(VAULT, name + ".md")

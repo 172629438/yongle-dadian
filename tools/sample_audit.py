@@ -44,6 +44,9 @@ def norm(s):
 
 
 def main():
+    if not os.path.isdir(SRC):
+        print(f"源目录不存在：{SRC}（用 HANA_SRC 指过去）—— 不跑，避免假绿。")
+        return 2
     top = int(sys.argv[1]) if len(sys.argv) > 1 else 15
     pool = []
     for vname, sname in PAIRS:
