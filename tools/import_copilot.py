@@ -82,7 +82,7 @@ def main():
         man["entries"].append({
             "name": c, "source": SOURCE_TAG, "files": files, "bytes": size,
             "skill_md_sha256": "", "also_at": [],
-            "variants": [SOURCE_TAG] if c in dup else [],
+            "variants": [],   # 2026-12-15：new 与 dup 互斥，原条件恒假；dup 的在下面循环统一加
         })
         added += 1
     for c in dup:

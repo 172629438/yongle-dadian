@@ -259,9 +259,16 @@ def cmd_verify(args):
         print("下一步：随机抽 3 个 mark 过的文件，用自己的话复述要点，复述不出就是作假。")
         return 0
     miss1 = [r for r, v in d["files"].items() if v["level"] == 1 and not v["done"]]
-    print(f"VERIFY: FAIL —— L1 还差 {len(miss1)} 个")
-    for r in miss1[:10]:
-        print("   ", r)
+    if miss1:
+        print(f"VERIFY: FAIL —— L1 还差 {len(miss1)} 个")
+        for r in miss1[:10]:
+            print("   ", r)
+    else:
+        # 2026-12-15：L1 齐但 L2 不到 90% 时，旧版只印「L1 还差 0 个」一误导
+        need = -(-int(tot.get(2, 0) * 90) // 100)
+        print(f"VERIFY: FAIL —— L1 已齐；L2 还差 {max(0, need - done.get(2, 0))} 篇"
+              f"（当前 {done.get(2, 0)}/{tot.get(2, 0)}，要到 {need}）")
+    print("（提示：verify 不重扫磁盘；库文件有增删先跑 rescan 再 verify）")
     return 1
 
 

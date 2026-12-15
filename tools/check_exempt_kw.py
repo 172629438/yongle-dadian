@@ -6,7 +6,7 @@ check_exempt_kw.py · 手工过一遍被脱敏检查器豁免的文件
 **本库原创。** 不来自任何来源仓。
 
 为什么需要它（2026-12-13 实测撞出来的）：
-`sanitize_check.py` 的 `SKIP_FILES` 豁免了 7 个文件（脱敏/导入工具本身），理由正当——
+`sanitize_check.py` 的 `SKIP_FILES` 豁免了 9 个文件（脱敏/导入工具本身），理由正当——
 它们必须包含待脱敏词表与源库路径，否则无法工作。
 
 **但豁免期间没人看它们的内容。** 实测结果：`build_provenance.py` / `import_source.py` /
@@ -29,7 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXEMPT = [
     "sanitize_check.py", "intake.py", "sanitization-report.md",
     "desensitize_pass2.py", "import_source.py", "build_provenance.py",
-    "diff_by_text.py", "compare_company.py",
+    "check_exempt_kw.py", "_yd_roots.json", "_reading_ledger.json",
 ]
 
 # 与 sanitize_check.py 的 BLOCK_KW 一致（那边改了这里要跟）

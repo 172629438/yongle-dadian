@@ -684,7 +684,12 @@
    "files": 1,
    "bytes": 7294,
    "skill_md_sha256": "8ca61c8d347d2134",
-   "also_at": [],
+   "also_at": [
+    {
+     "source": "awesome-copilot",
+     "same_hash": false
+    }
+   ],
    "variants": [
     "awesome-copilot"
    ]
@@ -3753,7 +3758,12 @@
    "files": 1,
    "bytes": 11660,
    "skill_md_sha256": "303bc686133ccb56",
-   "also_at": [],
+   "also_at": [
+    {
+     "source": "awesome-copilot",
+     "same_hash": false
+    }
+   ],
    "variants": [
     "awesome-copilot"
    ]
@@ -6614,7 +6624,12 @@
    "files": 1,
    "bytes": 6809,
    "skill_md_sha256": "f21e163edd7f0301",
-   "also_at": [],
+   "also_at": [
+    {
+     "source": "awesome-copilot",
+     "same_hash": false
+    }
+   ],
    "variants": [
     "awesome-copilot"
    ]

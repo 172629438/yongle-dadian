@@ -78,7 +78,6 @@ def cmd_init(a):
         "ambition": getattr(a, "ambition", "") or "",
         "done_when": a.done_when or "",
         "created": now(),
-        "rounds_budget": a.rounds,
         "plan": [],
         "acceptance": [{"n": i + 1, "text": t, "verdict": None,
                         "evidence": "", "limitation": ""}
@@ -225,6 +224,8 @@ def cmd_finish(a):
     if not d:
         return 2
     problems = []
+    if not d["acceptance"]:
+        problems.append("没有验收清单——init 时至少给一个 --accept（空验收不能让收工真空通过）")
     no_verdict = [i for i in d["acceptance"] if not i["verdict"]]
     if no_verdict:
         problems.append(f"{len(no_verdict)} 项验收没有结论：" +
@@ -277,7 +278,6 @@ def main():
     p.add_argument("--ambition", default="")
     p.add_argument("--done-when", default="")
     p.add_argument("--accept", action="append")
-    p.add_argument("--rounds", type=int, default=30)
 
     p = sub.add_parser("plan")
     p.add_argument("action", choices=["add", "list"])

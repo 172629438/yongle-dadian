@@ -10,7 +10,6 @@
 
 用法：
   python tools/run_all.py           # 全跑
-  python tools/run_all.py --quick   # 跳过 verify_remote 之外的慢项（当前无慢项，预留）
 
 退出码：0 = 四件全绿；1 = 至少一件不通过
 """

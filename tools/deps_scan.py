@@ -106,9 +106,9 @@ PY_PACKAGES = {
 
 # 这些包名本身就是普通英文词（markdown 格式、requests 请求、click 点击），
 # 只有出现「import X / pip install X / from X」语境时才算依赖。
-AMBIGUOUS_PKGS = {"markdown", "requests", "click", "rich", "toml", "toml", "fitz",
+AMBIGUOUS_PKGS = {"markdown", "requests", "click", "rich", "toml", "fitz",
                   "PIL", "yaml", "docx", "pptx", "imageio", "pandas", "numpy", "scipy",
-                  "toml", "transformers", "diffusers", "pulp"}
+                  "transformers", "diffusers", "pulp"}
 
 HARDWARE_HINTS = [r"CUDA", r"nvidia-smi", r"需要.{0,6}GPU", r"GPU.{0,6}(必需|必须|要求)", r"显存.{0,4}\d+\s*GB", r"VRAM"]
 
@@ -131,7 +131,10 @@ INSTALL_PIP = re.compile(r"\bpip(?:3)?\s+install\s+([^\n`）)]+)")
 INSTALL_NPM = re.compile(r"\b(?:npm|pnpm|yarn)\s+(?:i|install|add)\s+(?:-g\s+)?([^\n`）)]+)")
 BACKTICK_CMD = re.compile(r"`([a-z][a-z0-9_.\-]{1,24})(?:\s+[^`]{0,120})?`")
 
-STD = set(sys.stdlib_module_names)
+try:
+    STD = set(sys.stdlib_module_names)   # Python 3.10+
+except AttributeError:                 # 3.8/3.9 没有它
+    STD = set(sys.builtin_module_names)
 
 
 def py_third_party(skill_dir):
@@ -381,6 +384,9 @@ def main():
 
     if a.skill:
         d = os.path.join(SKILL_LIB, a.skill)
+        if not os.path.isdir(d):
+            print(f"没有这个技能目录：{a.skill}")
+            return 2
         r = apply_override(a.skill, scan_skill(d), load_overrides())
         print(json.dumps(r, ensure_ascii=False, indent=1, default=list))
         return 0

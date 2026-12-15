@@ -44,7 +44,6 @@ TOOL = {
     "kubectl": ("K8s 客户端", "winget install Kubernetes.kubectl", "brew install kubectl", "sudo snap install kubectl --classic"),
     "podman": ("容器（无守护进程）", "winget install RedHat.Podman", "brew install podman", "sudo apt install podman"),
     "gh": ("GitHub CLI", "winget install GitHub.cli", "brew install gh", "sudo apt install gh"),
-    "gh": ("GitHub CLI", "winget install GitHub.cli", "brew install gh", "sudo apt install gh"),
     "playwright": ("浏览器自动化", "pip install playwright && playwright install chromium", "pip install playwright && playwright install chromium", "pip install playwright && playwright install chromium"),
     "chromium": ("通常由 playwright 装，不必单独装", "由 playwright 装", "由 playwright 装", "由 playwright 装"),
     "puppeteer": ("Node 浏览器自动化", "npm i puppeteer（自带 Chromium）", "同左", "同左"),
@@ -254,6 +253,9 @@ def main():
     a = ap.parse_args()
 
     deps = json.load(open(DEPS, encoding="utf-8"))
+    if a.skill and a.skill not in deps:
+        print(f"技能库里没有这个技能：{a.skill}")
+        return 2
     targets = [a.skill] if a.skill else sorted(deps.keys())
 
     n = 0
