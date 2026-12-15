@@ -93,6 +93,9 @@ def main():
         lines += ["## SAME（同名同内容）→ 跳过", ""] + [f"- {x}" for x in same] + [""]
         if broken:
             lines += ["## 同名目录但缺 SKILL.md", ""] + [f"- {x}" for x in broken] + [""]
+        od = os.path.dirname(os.path.abspath(a.out))
+        if od:
+            os.makedirs(od, exist_ok=True)
         with open(a.out, "w", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(lines) + "\n")
         print(f"已写对账表：{a.out}")

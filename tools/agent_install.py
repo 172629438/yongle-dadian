@@ -45,7 +45,7 @@ def main():
     ap = argparse.ArgumentParser(description="把永乐大典的 994 个技能装进你宿主的技能目录")
     ap.add_argument("--skills-dir", required=True, help="你宿主的技能目录（宿主设置里能查到）")
     ap.add_argument("--dry-run", action="store_true", help="只报会装什么，不写盘")
-    ap.add_argument("--verify", action="store_true", help="只验：目标里 994 个技能的 SKILL.md/DEPENDENCIES.md 在不在")
+    ap.add_argument("--verify", action="store_true", help="只验：目标里 994 个技能的 SKILL.md 在不在")
     ap.add_argument("--force", action="store_true", help="目标已有同名技能时覆盖")
     a = ap.parse_args()
 
