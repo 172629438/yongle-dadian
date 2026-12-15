@@ -14,14 +14,16 @@ https://github.com/172629438/yongle-dadian
 请全面深度学习该仓库
 ```
 
+> 前提：仓库现在是**私有库**——要能 clone 它（有权限的账号 / 本机 `gh` 凭据）。
+
 它读完这一页就会照 **`00-一键学习.md`** 走完 6 步：
 
 1. `git clone` + `python tools/run_all.py` —— 四件全绿才动手
-2. 读 `00-必修课.md`，挂读库账本，L1 181 篇全读（`reading_ledger.py verify` → PASS）
-3. `python tools/agent_install.py --skills-dir <你的技能目录>` —— 994 个技能装进自己
-4. `python tools/agent_route_check.py --skills-dir <你的技能目录>` —— 路由引擎点名的技能逐个核到位
-5. 把 `01-core/12条常驻内核.md` 摘进自己的规则
-6. 总验收（verify + install --verify + route_check）→ 给用户回三段话
+2. 读 `00-必修课.md` + `00-START.md` 四条铁律
+3. 挂账本：读 L1 181 篇 + L2 ≥90%（`reading_ledger.py verify` → PASS）
+4. `python tools/agent_install.py --skills-dir <你的技能目录>` —— 994 个技能装进自己
+5. `python tools/agent_route_check.py --skills-dir <你的技能目录>` —— 路由引擎点名的技能逐个核到位
+6. 摘 `01-core/12条常驻内核.md` 进自己的规则 + 总验收 → 给用户回三段话
 
 走完它就有：账本 `VERIFY: PASS` · 技能目录里 994 个技能 · `ROUTE: OK`。**一句话就够——步骤已经写成这一页和 `00-一键学习.md`。**
 

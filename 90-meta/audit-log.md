@@ -34,6 +34,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 2026-12-15 | 🟡 | 32 处零依赖误判改判：新增 _deps_overrides.json + deps_scan 读入覆盖；重生成 32 份 DEPENDENCIES.md、技能总表、依赖与环境（零依赖 699→667 等） | 40 文件 | deps_scan --stat 667/74/26/168/5/54；run_all 四件全绿 exit=0 | commit 16b1c28d + 修正；依据 读库报告-L2 §四 37 处（5 条不改；复核后回退 2 条 baseline 工具）
 2026-12-15 | 🟢 | 旧数字对齐 10253→10254、178→179（00-START / 00-必修课 / 给审查agent的启动指令 / reviews README）+ 读库报告-L2 按新 deps 分布同步 + 验证记录第十一节 | 10 文件 | run_all 四件全绿 exit=0；sync_counts 238 文件/184 md | 本次提交
 2026-12-15 | 🟡 | 一键学习入口：新增 00-一键学习.md（6 步）+ tools/agent_install.py + tools/agent_route_check.py；README 顶部加「给 agent 的提示词」；reading_ledger L1_ROOT 加 00-一键学习.md；数字 179→181、10254→10256（rescan 补提案+一键学习 2 篇 L1 + 已 mark） | 22 文件 | run_all 四件全绿 exit=0；agent_install 实测 994/994（8.7s）；route_check ROUTE: OK（点名 348 个） | 库主人当日指令「一句提示词就一键学完」
+2026-12-15 | 🟢 | 按复核修一键学习：verify 判据文案（L1 100% 且 L2≥90%）、agent_install 加 overlaps 安全闸、route_check [2][4] 收紧、旧断言「不收技能正文」4 处加编者注、INDEX py 35→37 / intake-log 31→36、重编为 6 步、私库前提 | 12 文件 | run_all 四件全绿 exit=0；重测 install 994/994；指向本库被拒 exit=2；ROUTE: OK | 复核 subagent-1797338564299-3323jj
 ```
 
 ## 2026-12-14

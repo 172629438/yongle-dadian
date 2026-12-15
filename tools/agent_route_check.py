@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""agent_route_check.py · 路由自检（00-一键学习 第 4 步）
+"""agent_route_check.py · 路由自检（00-一键学习 第 5 步）
 
 **本文件为原创 · 2026-12-15。不来自任何来源仓。**
 
 核四件事（全过 → ROUTE: OK）：
   1. 994 个技能在 --skills-dir 里、都有 SKILL.md
   2. 路由引擎 skill-orchestrator 在位（SKILL.md + references）
-  3. 路由引擎点名的技能，全部在目标里
-  4. 994 个 SKILL.md 的 frontmatter 有 name + description
+  3. 路由引擎正文里点到的技能名，全部在目标里
+  4. 994 个 SKILL.md 的 frontmatter（首个 --- 块）有非空的 name + description
 
 用法：
   python tools/agent_route_check.py --skills-dir <你的技能目录>
@@ -32,7 +32,7 @@ def manifest_names():
 def orchestrator_text(tgt):
     """读目标里装好的 skill-orchestrator 的 SKILL.md + references/*.md。"""
     od = os.path.join(tgt, "skill-orchestrator")
-    if not os.path.isdir(od):
+    if not os.path.isfile(os.path.join(od, "SKILL.md")):
         return None, 0
     parts, n = [], 0
     for dp, _dn, fn in os.walk(od):
@@ -42,6 +42,22 @@ def orchestrator_text(tgt):
                     parts.append(fh.read())
                 n += 1
     return "\n".join(parts), n
+
+
+def fm_ok(path):
+    """首个 --- 块里 name: 与 description: 都有非空值。"""
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        s = fh.read(3000)
+    if not s.startswith("---"):
+        return False
+    lines = s.split("\n")
+    try:
+        end = lines.index("---", 1)
+    except ValueError:
+        return False
+    has_name = any(l.startswith("name:") and l.split(":", 1)[1].strip() for l in lines[1:end])
+    has_desc = any(l.startswith("description:") and l.split(":", 1)[1].strip() for l in lines[1:end])
+    return has_name and has_desc
 
 
 def main():
@@ -61,9 +77,12 @@ def main():
 
     text, nref = orchestrator_text(tgt)
     if text is None:
-        print("[2] 路由引擎 skill-orchestrator：不在位")
+        print("[2] 路由引擎 skill-orchestrator：不在位（缺 SKILL.md）")
         ok = False
         text = ""
+    elif nref < 2:
+        print(f"[2] 路由引擎 skill-orchestrator：只有 {nref} 份 md —— references 没装全")
+        ok = False
     else:
         print(f"[2] 路由引擎 skill-orchestrator：在位（{nref} 份 md：SKILL.md + references）")
 
@@ -73,7 +92,7 @@ def main():
     )
     miss_set = set(miss)
     miss_route = [n for n in mentioned if n in miss_set]
-    print(f"[3] 路由引擎点名 {len(mentioned)} 个技能 · 目标里缺 {len(miss_route)} 个")
+    print(f"[3] 路由引擎正文点到的技能 {len(mentioned)} 个 · 目标里缺 {len(miss_route)} 个")
     if miss_route:
         ok = False
         print("    MISSING: " + ", ".join(miss_route[:20]))
@@ -81,19 +100,15 @@ def main():
     bad_fm = []
     for n in names:
         p = os.path.join(tgt, n, "SKILL.md")
-        if not os.path.isfile(p):
-            continue
-        with open(p, encoding="utf-8", errors="replace") as fh:
-            head = fh.read(3000)
-        if not (re.search(r"^name:\s*\S", head, re.M) and re.search(r"^description:", head, re.M)):
+        if os.path.isfile(p) and not fm_ok(p):
             bad_fm.append(n)
-    print(f"[4] frontmatter（name + description）：{len(names) - len(bad_fm)}/{len(names)} 过")
+    print(f"[4] frontmatter（首个 --- 块 · name + description 非空）：{len(names) - len(bad_fm)}/{len(names)} 过")
     if bad_fm:
         ok = False
         print("    BAD: " + ", ".join(bad_fm[:20]))
 
     if ok:
-        print(f"ROUTE: OK —— 路由引擎在位 + 点名的 {len(mentioned)} 个技能都在 + {len(names)} 技能都有 frontmatter")
+        print(f"ROUTE: OK —— 路由引擎在位 + 点到的 {len(mentioned)} 个技能都在 + {len(names)} 技能都有 frontmatter")
         return 0
     print("ROUTE: FAIL —— 看上面的缺口（多半是没装完，或 --skills-dir 指错了）")
     return 1
