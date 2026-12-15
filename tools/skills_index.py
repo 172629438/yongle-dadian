@@ -70,11 +70,11 @@ def main():
     c = Counter(r[2] for r in rows)
 
     lines = [
-        "<!-- 本文件为生成物 · 2026-12-14。由 tools/skills_index.py 从各技能 SKILL.md 的 frontmatter 生成，不手改。 -->",
+        "<!-- 本文件为生成物 · 2026-12-15。由 tools/skills_index.py 从各技能 SKILL.md 的 frontmatter 生成，不手改。 -->",
         "",
         f"# 技能总表 · {len(rows)} 个",
         "",
-        f"> 生成时间：2026-12-14 · 全部 {len(rows)} 个技能 · 一句话取自各 SKILL.md 的 description",
+        f"> 生成时间：2026-12-15 · 全部 {len(rows)} 个技能 · 一句话取自各 SKILL.md 的 description",
         ">",
         "> **怎么用这张表**：不要通读。用编辑器的搜索（Ctrl+F）搜你关心的词——「PDF」「鸿蒙」「渗透」「储能」都能搜到。",
         "> 找到名字后，进那个目录读 `SKILL.md`；要装什么看同目录的 `DEPENDENCIES.md`。",

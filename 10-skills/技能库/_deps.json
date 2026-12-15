@@ -45,17 +45,13 @@
   "evidence": []
  },
  "acquire-codebase-knowledge": {
-  "level": "system",
+  "level": "zero",
   "python": [],
   "node": [],
-  "system": [
-   "git (版本管理)"
-  ],
+  "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "读库复核 2026-12-15：技能内 scan.py 需 Python 3.8+ 与 git（原判 zero 漏）"
-  ]
+  "evidence": []
  },
  "acreadiness-assess": {
   "level": "node",
@@ -7622,17 +7618,13 @@
   "evidence": []
  },
  "power-platform-alm-review": {
-  "level": "system",
+  "level": "zero",
   "python": [],
   "node": [],
-  "system": [
-   "python (运行时)"
-  ],
+  "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": [
-   "读库复核 2026-12-15：自带只读 Python 标准库扫描脚本，需装 Python 才跑得动"
-  ]
+  "evidence": []
  },
  "power-platform-architect": {
   "level": "zero",

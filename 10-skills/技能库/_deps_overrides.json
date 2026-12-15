@@ -1,10 +1,5 @@
 {
- "_note": "2026-12-15 读库复核（L2）修正：deps_scan 判 zero、但 SKILL.md 正文明确要环境（或凭据）的 34 个技能。deps_scan.py 扫描后按本表覆盖 level 与对应类目。原始 37 条粗筛里另有 3 条不改：banner-design（依赖外部技能非环境）、draw-io-diagram-generator（校验脚本可选项）、tldr-prompt（只是要能读文件）。",
- "acquire-codebase-knowledge": {
-  "level": "system",
-  "system": ["git (版本管理)"],
-  "evidence": "读库复核 2026-12-15：技能内 scan.py 需 Python 3.8+ 与 git（原判 zero 漏）"
- },
+ "_note": "2026-12-15 读库复核（L2）修正：deps_scan 判 zero、但 SKILL.md 正文明确要环境（或凭据）的 32 个技能。deps_scan.py 扫描后按本表覆盖 level 与对应类目。原始 37 条粗筛里有 5 条不改：banner-design（依赖外部技能非环境）、draw-io-diagram-generator（校验脚本可选项）、tldr-prompt（只是要能读文件），以及 acquire-codebase-knowledge / power-platform-alm-review（只要 git / python 基线工具，按 deps_scan 的 BASELINE_TOOLS 不算技能专属依赖 → 仍 zero）。",
  "acreadiness-assess": {
   "level": "node",
   "node": ["@microsoft/agentrc"],
@@ -139,11 +134,6 @@
   "level": "system",
   "system": ["ponder (CLI)"],
   "evidence": "读库复核 2026-12-15：需另装 ponder 命令行（克隆仓库跑 install.sh）"
- },
- "power-platform-alm-review": {
-  "level": "system",
-  "system": ["python (运行时)"],
-  "evidence": "读库复核 2026-12-15：自带只读 Python 标准库扫描脚本，需装 Python 才跑得动"
  },
  "powerbi-modeling": {
   "level": "system",
