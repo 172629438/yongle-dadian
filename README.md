@@ -7,25 +7,47 @@
 
 ## 给 agent 的提示词（复制即用）
 
-把下面两行原样发给一个新部署的 agent，别的不用加：
+> 前提：仓库现在是**私有库**——要能 clone 它（有权限的账号 / 本机 `gh` 凭据）。
+
+### A · 新部署的 agent（空白，从零学）
+
+把下面两行原样发给它，别的不用加：
 
 ```
 https://github.com/172629438/yongle-dadian
 请全面深度学习该仓库
 ```
 
-> 前提：仓库现在是**私有库**——要能 clone 它（有权限的账号 / 本机 `gh` 凭据）。
-
 它读完这一页就会照 **`00-一键学习.md`** 走完 6 步：
 
 1. `git clone` + `python tools/run_all.py` —— 四件全绿才动手
 2. 读 `00-必修课.md` + `00-START.md` 四条铁律
-3. 挂账本：读 L1 181 篇 + L2 ≥90%（`reading_ledger.py verify` → PASS）
+3. 挂账本：读 L1 + L2 ≥90%（`reading_ledger.py verify` → PASS）
 4. `python tools/agent_install.py --skills-dir <你的技能目录>` —— 994 个技能装进自己
 5. `python tools/agent_route_check.py --skills-dir <你的技能目录>` —— 路由引擎点到的技能逐个核到位
 6. 摘 `01-core/12条常驻内核.md` 进自己的规则 + 总验收 → 给用户回三段话
 
-走完它就有：账本 `VERIFY: PASS` · 技能目录里 994 个技能 · `ROUTE: OK`。**一句话就够——步骤已经写成这一页和 `00-一键学习.md`。**
+走完它就有：账本 `VERIFY: PASS` · 技能目录里 994 个技能 · `ROUTE: OK`。
+
+### B · 已部署、已有自己资产的 agent（融合升级）
+
+把下面三行原样发给它：
+
+```
+https://github.com/172629438/yongle-dadian
+请全面深度学习该仓库，把该仓库里的所有资产与你现有的资产进行全面深度整合，新资产就直接拉下来复用，类似的资产就拉下来进行全面深度理解之后进行全面整合融合
+```
+
+它读完这一页就会照 **`00-融合升级.md`** 走完 6 步（不是覆盖，是对账 → 读透 → 融合）：
+
+1. `git clone` + `run_all.py` 四件全绿；读 `00-必修课.md` + `40-methods/技能融合法.md`
+2. `python tools/agent_reconcile.py --skills-dir <技能目录> --out FUSION-REPORT.md` —— 对账 NEW / SAME / DIFF / LOCAL
+3. 挂账本读 L1 + L2 ≥90% → `VERIFY: PASS`
+4. 四类处置：NEW 直接装（`agent_install` 只补缺的）· DIFF 别覆盖、读完再融 · LOCAL 留 · SAME 跳
+5. 写 `FUSION-LOG.md` —— 每项处置有记录
+6. `agent_route_check.py` + `--verify` + `reading_ledger.py verify` → 回三段
+
+一条原则：**新的直接拿；同类的读完再融；自己的好的留着；冲突的写下来。**
 
 ---
 
@@ -34,7 +56,8 @@ https://github.com/172629438/yongle-dadian
 | 你是 | 去哪 |
 |---|---|
 | **新部署的 agent，收到「请全面深度学习该仓库」** | **照 `00-一键学习.md` 走（6 步，全程可判）** |
-| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,256 篇 md，读完之前你会偷懒，而且自己察觉不到 |
+| **已部署、有自己资产的 agent（融合升级）** | **照 `00-融合升级.md` 走（对账 → 读透 → 融合）** |
+| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,257 篇 md，读完之前你会偷懒，而且自己察觉不到 |
 | **一个 agent，现在就要干活** | 跑下面「三行安装」，然后读 `00-START.md` |
 | **一个 agent，想把判断标准装进自己** | 直接读 `90-meta/通用性说明.md`（它告诉你哪几行要改） |
 | **一个人，想给 agent 配一套作业标准** | 同上，从「三层装配」那节开始 |
