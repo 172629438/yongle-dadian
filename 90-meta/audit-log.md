@@ -27,6 +27,13 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 
 ---
 
+## 2026-12-16
+
+```
+2026-12-16 | 🟢 | 第一份审查报告 13 条全采纳：F1 哈希行尾归一 + manifest 重算（856 条）· F2/F3 tripwire 裸续号 + 重生成 1041 + selfcheck 第 9 项 · F4 链 D 路径 · F5 原文承诺改口径 + 编辑原则边界 · F6 check_cutlist 要 HANA_SRC 快照 · F7 全量转 LF + 2 文件入库 · F8 L2 2006 · F9 域表重算 · F10 脱敏报告重生成 · F11 10,258 口径四处 · F12 六工具 · F13 严重度单一权威表 | 28 文件 | run_all 四件全绿 exit=0；selfcheck PASS 9 项；normalize_eol --check OK；tripwire --check OK；reconcile --selftest PASS | 审查 abyssal-fatfish-7c3a9e 2026-12-16 00:41 @705562f1
+2026-12-16 | 🟢 | 融合验收：新增 tools/agent_fusion_check.py + agent_reconcile --json-out + --selftest；00-融合升级 加第 6 步验收（FUSION: OK）与处置栏词表；README B 段完成判据；tools README 两行 | 6 文件 | 合成目录端到端：假融合 FAIL→真改 OK；reconcile selftest PASS；run_all 四件全绿 exit=0 | 库主人 2026-12-15 问题一「别的 agent 只翻一翻」
+```
+
 ## 2026-12-15
 
 ```
@@ -68,3 +75,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 | 复核结论强制落盘校验 | 需要 `selfcheck` 读 `验证记录.md` 的表格结构 | 同上 |
 | **命名空间符号规则冲突** | `sanitize_check.py` 的 `PATH_PATTERNS` 把库自己的路径符号（形如百分号包裹的全大写命名空间）判为「旧命名空间残留」，但库规范正是用这个符号。2026-12-13 收录 C3 与写本行时各命中 1 次，均靠改措辞绕开 | 应把该模式从 `PATH_PATTERNS` 移除或改为只查实际绝对路径；改检查器属红区 |
 | **「收录即原文」与大批量吸收的张力** | `20-experience/` 下 11 份域文件是**摘要改写**而非原文照录，与编辑原则第一条直接冲突。起因：源库 951 条原文含大量项目名/路径/字段名，照录等于把敏感信息与体积一并搬进来。2026-12-13 用 `tools/compare_source.py` 量化了忠实度（平均 0.55–0.86，低分处全为脱敏删参数） | 二选一：① 另立「原文档案」目录与本目录分开，逐字照录但只收少量；② 把编辑原则第一条改写为「判据可摘要、反例必原文」并说明适用边界 |
+
+---
+
+**2026-12-16 处置**（应审查 F5）：按 ② 落地——`editorial-principles.md` 第一条加「适用边界」；`README.md` 的公开承诺改成实际口径（方法/判据照原文收；`20-experience/` 域文件为按编号摘编）。本项关闭。

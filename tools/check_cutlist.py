@@ -14,15 +14,20 @@
 
 只读，不改任何文件。
 
-用法：python tools/check_cutlist.py
+**基线前提（2026-12-16 补，应审查 F6）**：本检查只在「HANA_SRC 指向**收录当时**的源快照」时有效。
+源库会漂移（编号改系、条目重写）——当源与库的编号重合率 < 50% 时，它报的是
+「基线不匹配」，退出码 2，而不是「未归类」；此时别把数当漏账。
+
+用法：
+  HANA_SRC=<收录当时的源目录> python tools/check_cutlist.py
+（不设 HANA_SRC → 退出码 2：实时的经验库会漂移，不能当基线）
 """
 import os
 import re
 import sys
 
 VAULT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "20-experience")
-SRC = os.environ.get("HANA_SRC") or os.path.expanduser(
-    os.path.join("~", ".hanako", "agents", "hanako", "experience"))
+SRC = os.environ.get("HANA_SRC", "")  # 必填：收录当时的源快照（默认不再隐式指向实时经验库）
 
 PAIRS = [
     ("输出质量与验证.md", "输出质量与验证.md"),
@@ -111,10 +116,14 @@ def kept_ids(txt):
 
 
 def main():
+    if not SRC:
+        print("需要 HANA_SRC 指向【收录当时的源快照】（实时经验库会漂移，不能当基线）——不跑，避免假红/假绿。")
+        return 2
     if not os.path.isdir(SRC):
-        print(f"源目录不存在：{SRC}（用 HANA_SRC 指过去）—— 不跑，避免假绿。")
+        print(f"源目录不存在：{SRC} —— 不跑，避免假绿。")
         return 2
     total_gap = 0
+    drift = []
     for vname, sname in PAIRS:
         vp = os.path.join(VAULT, vname)
         sp = os.path.join(SRC, sname)
@@ -134,6 +143,13 @@ def main():
                     continue
                 cut |= expand(cells[0])
         src = src_ids(sp)
+        univ = kept | cut
+        ratio = (len(src & univ) / len(src)) if src else 1.0
+        if src and ratio < 0.5:
+            drift.append((vname, len(src), len(src & univ)))
+            print("%-20s 源=%3d 收=%3d 剔表=%3d 基线不匹配（重合 %d/%d）——需收录当时的 HANA_SRC 快照" %
+                  (vname.replace(".md", ""), len(src), len(kept), len(cut), len(src & univ), len(src)))
+            continue
         missing = src - kept - cut
         overlap = kept & cut
         note = ""
@@ -149,6 +165,9 @@ def main():
             print("      未归类：%s" % ", ".join(sorted(missing)))
 
     print("\n合计未归类：%d 条" % total_gap)
+    if drift:
+        print("基线不匹配 %d 份——源目录已漂移，不能用它判漏账；设 HANA_SRC 指向收录当时快照再跑" % len(drift))
+        return 2
     return 0 if total_gap == 0 else 1
 
 

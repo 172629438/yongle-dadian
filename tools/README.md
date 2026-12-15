@@ -28,7 +28,7 @@ python tools/run_all.py      # 一条命令跑完下面四件，任一失败整�
 | `verify_remote.py` | **远方自证**：clone 远端逐文件比 SHA-256 | 每次推送后（**依赖网络，失败先看是不是 SSL/代理问题，别急着认定内容不符**） |
 | `compare_source.py` | **反向校验**：库内每条经验回源库比对，逐条算相似度并列出偏离最大的条目 | 大批量收录后（验证是原文照录还是摘要改写） |
 | `fix_counts.py` | **数字校准**：按实际编号数重算各域文件的「收录/剔除」数字，保持「原文 = 收录 + 剔除」自洽 | 新增或删减条目后（数字行禁止手写） |
-| `check_cutlist.py` | **漏账校验**：展开剔除表里的范围写法，列出「既没收也没在表里」的编号 | 每次收录后（应报 0 条未归类） |
+| `check_cutlist.py` | **漏账校验**：展开剔除表里的范围写法，列出「既没收也没在表里」的编号 | 每次收录后（应报 0 条未归类）。**基线前提**：`HANA_SRC` 必须指向收录当时的源快照；源库漂移时它退出码 2 报「基线不匹配」，不是漏账 |
 | `build_cut_index.py` | **逐条索引**：把 500+ 条剔除项拆成一行一条，注明理由在哪份文件的哪一行 | 剔除表变动后（生成 `90-meta/cut-index.md`） |
 | `sample_audit.py` | **抽样人工审**：把相似度最低的一批条目与源文并排打出，逐条看是「改写」还是「失真」 | 大批量收录后（脚本只能算相似度，失真得人判） |
 
@@ -83,6 +83,7 @@ python tools/verify_remote.py
 |---|---|---|
 | `agent_install.py` | 把 `10-skills/技能库/` 的 994 个技能拷进 `--skills-dir`（宿主技能目录）；`--verify` 只验、`--dry-run` 只看、`--force` 覆盖 | 新 agent 一键学习第 4 步（`00-一键学习.md`） |
 | `agent_route_check.py` | 路由自检：994 技能到位 + `skill-orchestrator` 在位 + 它点到的 348 个都在 + frontmatter 完好 | 一键学习第 5 步；装完技能后 |
-| `agent_reconcile.py` | 已有资产的 agent 的对账表：你的技能目录 × 994 技能 → NEW / SAME / DIFF / LOCAL（`--out` 写报告） | 融合升级第 2 步（`00-融合升级.md`） |
+| `agent_reconcile.py` | 已有资产的 agent 的对账表：你的技能目录 × 994 技能 → NEW / SAME / DIFF / LOCAL（`--out` 写 md，`--json-out` 写验收要读的快照，`--selftest` 自检；哈希先行尾归一） | 融合升级第 2 步（`00-融合升级.md`） |
+| `agent_fusion_check.py` | 融合验收：读 FUSION-REPORT.json + FUSION-LOG.md，核 NEW 真装了 / DIFF 有账且写了融合就真的改过文件 / LOCAL 还在 → `FUSION: OK` | 融合升级第 6 步（没它 = 没融完） |
 | `selfdrive.py` | 不依赖平台的任务自驱内核（init / plan / start / done / check / status / finish） | `00-自驱系统.md`；没有 task-driver 的宿主用它 |
 | `reading_ledger.py` | 读库账本（init / rescan / stat / next / mark / mark-batch / verify） | `00-必修课.md` 第二件；读库必用 |

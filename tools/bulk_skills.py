@@ -50,11 +50,9 @@ SKIP_DIRS = {".git", "__pycache__", ".pytest_cache", "node_modules", ".venv"}
 SKIP_FILES = {".DS_Store", "Thumbs.db"}
 
 def sha256_file(p):
-    h = hashlib.sha256()
     with open(p, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+        data = f.read()
+    return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()  # 行尾归一：LF / CRLF 检出同哈希
 
 
 def scan():

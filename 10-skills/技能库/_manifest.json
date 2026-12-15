@@ -41,7 +41,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 17535,
-   "skill_md_sha256": "03ae1d67b35820b3",
+   "skill_md_sha256": "d8e9f822fee3d57a",
    "also_at": [],
    "variants": []
   },
@@ -50,7 +50,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3855,
-   "skill_md_sha256": "6b38ddc0febcc046",
+   "skill_md_sha256": "4084e8379dd6ca3a",
    "also_at": [],
    "variants": []
   },
@@ -59,7 +59,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12838,
-   "skill_md_sha256": "6b03e79a43c3af76",
+   "skill_md_sha256": "47e2db7d90f78352",
    "also_at": [],
    "variants": []
   },
@@ -68,7 +68,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 12274,
-   "skill_md_sha256": "aa93e4fb37357526",
+   "skill_md_sha256": "ce86dc59af71708f",
    "also_at": [],
    "variants": []
   },
@@ -77,7 +77,7 @@
    "source": "awesome-copilot",
    "files": 11,
    "bytes": 52068,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a86527533d2ee4df",
    "also_at": [],
    "variants": []
   },
@@ -86,7 +86,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 15210,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e632ae0d57b87acc",
    "also_at": [],
    "variants": []
   },
@@ -95,7 +95,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8450,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b0f4f82099fbfdcd",
    "also_at": [],
    "variants": []
   },
@@ -104,7 +104,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3788,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e563c5e334e1dac2",
    "also_at": [],
    "variants": []
   },
@@ -122,7 +122,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3870,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ab918074bca2cb92",
    "also_at": [],
    "variants": []
   },
@@ -131,7 +131,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13907,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "18e64d4c41c70e76",
    "also_at": [],
    "variants": []
   },
@@ -140,7 +140,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2848,
-   "skill_md_sha256": "cf03cb71265413cc",
+   "skill_md_sha256": "44431415300c1256",
    "also_at": [],
    "variants": []
   },
@@ -149,7 +149,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6235,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5273774d9b6628dc",
    "also_at": [],
    "variants": []
   },
@@ -158,7 +158,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 38375,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b77b6d36044df06c",
    "also_at": [],
    "variants": []
   },
@@ -167,7 +167,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 38006,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "82a7915ee176fe38",
    "also_at": [],
    "variants": []
   },
@@ -176,7 +176,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 40711,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "479c264f14b1be05",
    "also_at": [],
    "variants": []
   },
@@ -185,7 +185,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 43655,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6a3b601bb3d7ae8a",
    "also_at": [],
    "variants": []
   },
@@ -194,7 +194,7 @@
    "source": "hana-home",
    "files": 6,
    "bytes": 62821,
-   "skill_md_sha256": "ad835fe71e02bf6f",
+   "skill_md_sha256": "4005cba4d742a705",
    "also_at": [],
    "variants": []
   },
@@ -203,7 +203,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 41685,
-   "skill_md_sha256": "72eabbf450f1e144",
+   "skill_md_sha256": "833c31b5641b9323",
    "also_at": [],
    "variants": []
   },
@@ -221,7 +221,7 @@
    "source": "awesome-copilot",
    "files": 16,
    "bytes": 168445,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "914b3d476f06017a",
    "also_at": [],
    "variants": []
   },
@@ -230,7 +230,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 2323,
-   "skill_md_sha256": "0e30d4769660f288",
+   "skill_md_sha256": "2e7ae7aaa3dcdd5a",
    "also_at": [],
    "variants": []
   },
@@ -239,7 +239,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 9423,
-   "skill_md_sha256": "206dd7b303fc8636",
+   "skill_md_sha256": "af1e1ca65d51321b",
    "also_at": [],
    "variants": []
   },
@@ -248,7 +248,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 18543,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "efc0abaa0dff7d55",
    "also_at": [],
    "variants": []
   },
@@ -257,7 +257,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 25757,
-   "skill_md_sha256": "ff258c525bb195e6",
+   "skill_md_sha256": "168f7a513e1c63bd",
    "also_at": [],
    "variants": []
   },
@@ -266,7 +266,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 16561,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6c00589b05bdd15b",
    "also_at": [],
    "variants": []
   },
@@ -275,7 +275,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 10689,
-   "skill_md_sha256": "3adf77890f70e47c",
+   "skill_md_sha256": "a23c87408e432bfe",
    "also_at": [],
    "variants": []
   },
@@ -284,7 +284,7 @@
    "source": "awesome-copilot",
    "files": 11,
    "bytes": 68142,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d75ed95177dab5dd",
    "also_at": [],
    "variants": []
   },
@@ -293,7 +293,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10732,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5b678338dca40c92",
    "also_at": [],
    "variants": []
   },
@@ -302,7 +302,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 15727,
-   "skill_md_sha256": "2d2ea9371b1193f7",
+   "skill_md_sha256": "6f3594b3a814adac",
    "also_at": [],
    "variants": []
   },
@@ -311,7 +311,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5940,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "fb198a5c9b12e746",
    "also_at": [],
    "variants": []
   },
@@ -320,7 +320,7 @@
    "source": "hana-home",
    "files": 18,
    "bytes": 11124027,
-   "skill_md_sha256": "7fb8c2ea6a88c27d",
+   "skill_md_sha256": "0bf3a13b5e70f19f",
    "also_at": [],
    "variants": []
   },
@@ -329,7 +329,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5674,
-   "skill_md_sha256": "90c6f825c3526407",
+   "skill_md_sha256": "d0789af61768725b",
    "also_at": [],
    "variants": []
   },
@@ -338,7 +338,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10167,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8ff9d227e96fb336",
    "also_at": [],
    "variants": []
   },
@@ -347,7 +347,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1457,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "eafb73ade36a0c3c",
    "also_at": [],
    "variants": []
   },
@@ -356,7 +356,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 60077,
-   "skill_md_sha256": "de0efa4923ab389a",
+   "skill_md_sha256": "abd07940a2e9cc20",
    "also_at": [
     {
      "source": "archive",
@@ -372,7 +372,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 4230,
-   "skill_md_sha256": "c8a8b8bc952e18a0",
+   "skill_md_sha256": "53fa44d5fd58036e",
    "also_at": [],
    "variants": []
   },
@@ -381,7 +381,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 21701,
-   "skill_md_sha256": "ec44469608f8a704",
+   "skill_md_sha256": "035af4a252eca283",
    "also_at": [],
    "variants": []
   },
@@ -399,7 +399,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2479,
-   "skill_md_sha256": "e884501353376435",
+   "skill_md_sha256": "50d042e7fa275bb0",
    "also_at": [
     {
      "source": "dsh-home",
@@ -415,7 +415,7 @@
    "source": "awesome-copilot",
    "files": 14,
    "bytes": 24978,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "38beaf0002458958",
    "also_at": [],
    "variants": []
   },
@@ -424,7 +424,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3574,
-   "skill_md_sha256": "fc2fa3bc17bb5c2f",
+   "skill_md_sha256": "a35fd11ed46ce249",
    "also_at": [
     {
      "source": "dsh-home",
@@ -449,7 +449,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6741,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1fcd27dcb533c23b",
    "also_at": [],
    "variants": []
   },
@@ -458,7 +458,7 @@
    "source": "awesome-copilot",
    "files": 8,
    "bytes": 11755,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "15d281900b1fa0d7",
    "also_at": [],
    "variants": []
   },
@@ -467,7 +467,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14375,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "09cb2403169f3789",
    "also_at": [],
    "variants": []
   },
@@ -476,7 +476,7 @@
    "source": "hana-home",
    "files": 130,
    "bytes": 1263495,
-   "skill_md_sha256": "8ed4f9d15cc43f04",
+   "skill_md_sha256": "44bbd140cab6976e",
    "also_at": [],
    "variants": []
   },
@@ -485,7 +485,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 84558,
-   "skill_md_sha256": "f6fbbdfe2e556959",
+   "skill_md_sha256": "3a800a514cd34557",
    "also_at": [],
    "variants": []
   },
@@ -494,7 +494,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3951,
-   "skill_md_sha256": "af6e814560789747",
+   "skill_md_sha256": "a2547ea33e0bd015",
    "also_at": [],
    "variants": []
   },
@@ -503,7 +503,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 930,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4ee4e77a8b3a1d74",
    "also_at": [],
    "variants": []
   },
@@ -512,7 +512,7 @@
    "source": "hana-home",
    "files": 217,
    "bytes": 8336472,
-   "skill_md_sha256": "75401ee153d8c53b",
+   "skill_md_sha256": "1b2a5534936abe5d",
    "also_at": [],
    "variants": []
   },
@@ -521,7 +521,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13358,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a6a6f7a3b7a8210a",
    "also_at": [],
    "variants": []
   },
@@ -530,7 +530,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 8418,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9fd2385748f4bbc0",
    "also_at": [],
    "variants": []
   },
@@ -539,7 +539,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 16568,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c1fe70e2c0bd7950",
    "also_at": [],
    "variants": []
   },
@@ -548,7 +548,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 16941,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7c8370632bfb017a",
    "also_at": [],
    "variants": []
   },
@@ -557,7 +557,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 21579,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "29a40d67885277ff",
    "also_at": [],
    "variants": []
   },
@@ -566,7 +566,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 38464,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "00dda4378a6b8ab1",
    "also_at": [],
    "variants": []
   },
@@ -575,7 +575,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 24765,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "388c2ed4e5ca253e",
    "also_at": [],
    "variants": []
   },
@@ -584,7 +584,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 29557,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9f591abcf628b13e",
    "also_at": [],
    "variants": []
   },
@@ -593,7 +593,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 6576,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e7ca578678df826f",
    "also_at": [],
    "variants": []
   },
@@ -602,7 +602,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 25342,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c46bfbea3014681c",
    "also_at": [],
    "variants": []
   },
@@ -611,7 +611,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 29634,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "24deaee5ea952bb3",
    "also_at": [],
    "variants": []
   },
@@ -620,7 +620,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2645,
-   "skill_md_sha256": "99efaa5fc7d1bae3",
+   "skill_md_sha256": "481ff88b1433315c",
    "also_at": [],
    "variants": []
   },
@@ -629,7 +629,7 @@
    "source": "awesome-copilot",
    "files": 10,
    "bytes": 82318,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f4cb7a6c3d437edd",
    "also_at": [],
    "variants": []
   },
@@ -638,7 +638,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1754,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "16e632ce8cb514d4",
    "also_at": [],
    "variants": []
   },
@@ -647,7 +647,7 @@
    "source": "awesome-copilot",
    "files": 8,
    "bytes": 18514,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f2aa1a0cce91cfca",
    "also_at": [],
    "variants": []
   },
@@ -656,7 +656,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 8039,
-   "skill_md_sha256": "8ec4bcfd1d46ea7c",
+   "skill_md_sha256": "c3c77ebab933333c",
    "also_at": [],
    "variants": []
   },
@@ -665,7 +665,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 37821,
-   "skill_md_sha256": "b3930b9aa394ed40",
+   "skill_md_sha256": "7b5b0bba8dfb1746",
    "also_at": [],
    "variants": []
   },
@@ -674,7 +674,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12463,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4f45d8a3ce3e8c0e",
    "also_at": [],
    "variants": []
   },
@@ -699,7 +699,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2621,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ffc9ecadc84bdeaf",
    "also_at": [],
    "variants": []
   },
@@ -708,7 +708,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10587,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e278e755854bb81b",
    "also_at": [],
    "variants": []
   },
@@ -717,7 +717,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8256,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e289482d22755877",
    "also_at": [],
    "variants": []
   },
@@ -726,7 +726,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7014,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "80bb83b79e74c7f4",
    "also_at": [],
    "variants": []
   },
@@ -735,7 +735,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 22097,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bf92899618f707b0",
    "also_at": [],
    "variants": []
   },
@@ -744,7 +744,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7622,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bc37c276c66c3305",
    "also_at": [],
    "variants": []
   },
@@ -753,7 +753,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12974,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d27f8311b57d02de",
    "also_at": [],
    "variants": []
   },
@@ -762,7 +762,7 @@
    "source": "awesome-copilot",
    "files": 18,
    "bytes": 2994470,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5306e06c35079bcb",
    "also_at": [],
    "variants": []
   },
@@ -771,7 +771,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 32532,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cf157968751712d8",
    "also_at": [],
    "variants": []
   },
@@ -780,7 +780,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 32227,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "dab815a49ff9fda7",
    "also_at": [],
    "variants": []
   },
@@ -789,7 +789,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 31942,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a8fd747555cc310c",
    "also_at": [],
    "variants": []
   },
@@ -798,7 +798,7 @@
    "source": "awesome-copilot",
    "files": 9,
    "bytes": 60027,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d8793962e4bf0a90",
    "also_at": [],
    "variants": []
   },
@@ -807,7 +807,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 79135,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8b46051f19a5f73f",
    "also_at": [],
    "variants": []
   },
@@ -816,7 +816,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 25409,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "905bd90f658435e9",
    "also_at": [],
    "variants": []
   },
@@ -825,7 +825,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11501,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b23ce684d839475f",
    "also_at": [],
    "variants": []
   },
@@ -834,7 +834,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 11820,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c22324fcf556d444",
    "also_at": [],
    "variants": []
   },
@@ -843,7 +843,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 2061,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b4de898de0d72f25",
    "also_at": [],
    "variants": []
   },
@@ -852,7 +852,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 6812,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "eeb05e3e2288af37",
    "also_at": [],
    "variants": []
   },
@@ -861,7 +861,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9499,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "01540172e164a281",
    "also_at": [],
    "variants": []
   },
@@ -870,7 +870,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10158,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bac39e11c6f91cba",
    "also_at": [],
    "variants": []
   },
@@ -879,7 +879,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9495,
-   "skill_md_sha256": "bbba0a5e964a4420",
+   "skill_md_sha256": "1c8c5393a04b1a72",
    "also_at": [],
    "variants": []
   },
@@ -888,7 +888,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 3633,
-   "skill_md_sha256": "941508b765f83300",
+   "skill_md_sha256": "8ec3929fa4b173fa",
    "also_at": [],
    "variants": []
   },
@@ -906,7 +906,7 @@
    "source": "awesome-copilot",
    "files": 10,
    "bytes": 214841,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "64915b51fab7af21",
    "also_at": [],
    "variants": []
   },
@@ -915,7 +915,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 32403,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3ca5d448539a2dfe",
    "also_at": [],
    "variants": []
   },
@@ -924,7 +924,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 67540,
-   "skill_md_sha256": "6b252ae4d5900296",
+   "skill_md_sha256": "13899d4ced077f26",
    "also_at": [],
    "variants": []
   },
@@ -933,7 +933,7 @@
    "source": "hana-home",
    "files": 6,
    "bytes": 21266,
-   "skill_md_sha256": "ab3fc563aea04b76",
+   "skill_md_sha256": "1da0c54311dc74e6",
    "also_at": [],
    "variants": []
   },
@@ -942,7 +942,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3234,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "58ba2acfa6fb9909",
    "also_at": [],
    "variants": []
   },
@@ -951,7 +951,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5003,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9dca6a922c1fc759",
    "also_at": [],
    "variants": []
   },
@@ -960,7 +960,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 14764,
-   "skill_md_sha256": "f205be268236df78",
+   "skill_md_sha256": "9040cfb6d51306eb",
    "also_at": [],
    "variants": []
   },
@@ -969,7 +969,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1413,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e8302572e9f47fd8",
    "also_at": [],
    "variants": []
   },
@@ -978,7 +978,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11976,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b7c9b04c81fdedbb",
    "also_at": [],
    "variants": []
   },
@@ -987,7 +987,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 10550,
-   "skill_md_sha256": "0b9e433d7cb9a813",
+   "skill_md_sha256": "2e0ca6e3f395e042",
    "also_at": [],
    "variants": []
   },
@@ -1005,7 +1005,7 @@
    "source": "hana-home",
    "files": 11,
    "bytes": 53857,
-   "skill_md_sha256": "d4c792dcb294cbb2",
+   "skill_md_sha256": "e9bfc20b782c09b7",
    "also_at": [],
    "variants": []
   },
@@ -1014,7 +1014,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 33718,
-   "skill_md_sha256": "841297fe7e9e9286",
+   "skill_md_sha256": "9bda1ac66a9d0d9a",
    "also_at": [],
    "variants": []
   },
@@ -1023,7 +1023,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 20125,
-   "skill_md_sha256": "fd43a9daa4c1ec36",
+   "skill_md_sha256": "ff50ac6d09ffb7c5",
    "also_at": [],
    "variants": []
   },
@@ -1032,7 +1032,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 33728,
-   "skill_md_sha256": "f8c83b95e36db0dc",
+   "skill_md_sha256": "48ac977825a116b9",
    "also_at": [],
    "variants": []
   },
@@ -1041,7 +1041,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2846,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "27d126ec1ab88dd6",
    "also_at": [],
    "variants": []
   },
@@ -1050,7 +1050,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2297,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0818b54601c15a03",
    "also_at": [],
    "variants": []
   },
@@ -1059,7 +1059,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4837,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9565e55d80889f5b",
    "also_at": [],
    "variants": []
   },
@@ -1068,7 +1068,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2479,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "68cfda19baafdea7",
    "also_at": [],
    "variants": []
   },
@@ -1077,7 +1077,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15050,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ce46dc0485b0ee3e",
    "also_at": [],
    "variants": []
   },
@@ -1086,7 +1086,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14962,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "83727ec30a986686",
    "also_at": [],
    "variants": []
   },
@@ -1104,7 +1104,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4155,
-   "skill_md_sha256": "d6cf47a1f0ba9a7c",
+   "skill_md_sha256": "d6ec777d9ddb9dad",
    "also_at": [],
    "variants": []
   },
@@ -1122,7 +1122,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 18281,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8d3803c8b10504a1",
    "also_at": [],
    "variants": []
   },
@@ -1131,7 +1131,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2958,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "522ad2948c498f6d",
    "also_at": [],
    "variants": []
   },
@@ -1140,7 +1140,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 31302,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "fb104196d94a0530",
    "also_at": [],
    "variants": []
   },
@@ -1149,7 +1149,7 @@
    "source": "hana-home",
    "files": 25,
    "bytes": 325978,
-   "skill_md_sha256": "94a1a2885ec72bf4",
+   "skill_md_sha256": "f5dbb44d0f73cb73",
    "also_at": [
     {
      "source": "archive",
@@ -1174,7 +1174,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8394,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bfeb304c8de9f756",
    "also_at": [],
    "variants": []
   },
@@ -1183,7 +1183,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 959,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5e8772f91cee723a",
    "also_at": [],
    "variants": []
   },
@@ -1201,7 +1201,7 @@
    "source": "hana-home",
    "files": 13,
    "bytes": 179556,
-   "skill_md_sha256": "91e79c16df78085f",
+   "skill_md_sha256": "de4f8c0375c33688",
    "also_at": [],
    "variants": []
   },
@@ -1210,7 +1210,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4145,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e85ec55f68317923",
    "also_at": [],
    "variants": []
   },
@@ -1219,7 +1219,7 @@
    "source": "hana-home",
    "files": 24,
    "bytes": 125361,
-   "skill_md_sha256": "8745ecea5ced4fe1",
+   "skill_md_sha256": "e9efdf7392923fa5",
    "also_at": [],
    "variants": []
   },
@@ -1228,7 +1228,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2239,
-   "skill_md_sha256": "001d6267b2699b21",
+   "skill_md_sha256": "58465d0d12b5e04b",
    "also_at": [],
    "variants": []
   },
@@ -1246,7 +1246,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 4590,
-   "skill_md_sha256": "14bdbd968686044c",
+   "skill_md_sha256": "0c29dca23bba6ce3",
    "also_at": [],
    "variants": []
   },
@@ -1255,7 +1255,7 @@
    "source": "awesome-copilot",
    "files": 11,
    "bytes": 18641,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d3e4194d69f973aa",
    "also_at": [],
    "variants": []
   },
@@ -1264,7 +1264,7 @@
    "source": "awesome-copilot",
    "files": 10,
    "bytes": 35030,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "69b0e14a0011137f",
    "also_at": [],
    "variants": []
   },
@@ -1273,7 +1273,7 @@
    "source": "hana-home",
    "files": 7,
    "bytes": 46874,
-   "skill_md_sha256": "603d8892a7779c66",
+   "skill_md_sha256": "4baa1ac40ebc9f6a",
    "also_at": [],
    "variants": []
   },
@@ -1300,7 +1300,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6710,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "005a023337c8c7ed",
    "also_at": [],
    "variants": []
   },
@@ -1318,7 +1318,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 19218,
-   "skill_md_sha256": "24950d064df118fb",
+   "skill_md_sha256": "f6974b110e0e05ed",
    "also_at": [],
    "variants": []
   },
@@ -1327,7 +1327,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 6734,
-   "skill_md_sha256": "32a3f4d9e7ae04fd",
+   "skill_md_sha256": "71f68709fec11505",
    "also_at": [],
    "variants": []
   },
@@ -1345,7 +1345,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 59482,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "365f0d06c564e6bb",
    "also_at": [],
    "variants": []
   },
@@ -1354,7 +1354,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 12866,
-   "skill_md_sha256": "40f511d0925c639f",
+   "skill_md_sha256": "5a7e66711c4a28ae",
    "also_at": [],
    "variants": []
   },
@@ -1363,7 +1363,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7107,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "22f4353575ba2753",
    "also_at": [],
    "variants": []
   },
@@ -1381,7 +1381,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 65486,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "81503394c7c05957",
    "also_at": [],
    "variants": []
   },
@@ -1390,7 +1390,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6464,
-   "skill_md_sha256": "d4accddc9cc3528e",
+   "skill_md_sha256": "08451715f178d81b",
    "also_at": [],
    "variants": []
   },
@@ -1408,7 +1408,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1389,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "eb6189f814806729",
    "also_at": [],
    "variants": []
   },
@@ -1417,7 +1417,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 9370,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a8c2f35089f1fbaf",
    "also_at": [],
    "variants": []
   },
@@ -1435,7 +1435,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13046,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d5720ec13f5eba3f",
    "also_at": [],
    "variants": []
   },
@@ -1453,7 +1453,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4405,
-   "skill_md_sha256": "73568472a524b640",
+   "skill_md_sha256": "c0b6c4efc6c3daa9",
    "also_at": [],
    "variants": []
   },
@@ -1462,7 +1462,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 20825,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ba98c33a7b4fdb06",
    "also_at": [],
    "variants": []
   },
@@ -1471,7 +1471,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15970,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ad4057ce6e1cca41",
    "also_at": [],
    "variants": []
   },
@@ -1480,7 +1480,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 8610,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "919c83458a358435",
    "also_at": [],
    "variants": []
   },
@@ -1489,7 +1489,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 60397,
-   "skill_md_sha256": "1f94f80d99d7cfdc",
+   "skill_md_sha256": "2314b57b752c1e95",
    "also_at": [],
    "variants": []
   },
@@ -1498,7 +1498,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 52793,
-   "skill_md_sha256": "3731fbb385dd0e42",
+   "skill_md_sha256": "5e7742bab0d975fc",
    "also_at": [],
    "variants": []
   },
@@ -1507,7 +1507,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 11378,
-   "skill_md_sha256": "6d61740d370be821",
+   "skill_md_sha256": "fb893683ac0fa6a9",
    "also_at": [],
    "variants": []
   },
@@ -1516,7 +1516,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 44069,
-   "skill_md_sha256": "08448328ec752ac9",
+   "skill_md_sha256": "5993960b1ab5af6b",
    "also_at": [],
    "variants": []
   },
@@ -1525,7 +1525,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1146,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "af0037b06a0b56a5",
    "also_at": [],
    "variants": []
   },
@@ -1534,7 +1534,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 45786,
-   "skill_md_sha256": "333ac6c2ddf29628",
+   "skill_md_sha256": "273dfb7d1c8fb808",
    "also_at": [],
    "variants": []
   },
@@ -1543,7 +1543,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5418,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f96662c6fafb93e7",
    "also_at": [],
    "variants": []
   },
@@ -1552,7 +1552,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2648,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "250235f71b8c501a",
    "also_at": [],
    "variants": []
   },
@@ -1561,7 +1561,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 23663,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f392579af2e4f3f7",
    "also_at": [],
    "variants": []
   },
@@ -1570,7 +1570,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 21158,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "adadaec52cb7bda8",
    "also_at": [],
    "variants": []
   },
@@ -1579,7 +1579,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11400,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e349f990ac578a6c",
    "also_at": [],
    "variants": []
   },
@@ -1588,7 +1588,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 19654,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "dde993754e47ebcc",
    "also_at": [],
    "variants": []
   },
@@ -1597,7 +1597,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 29776,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a7de35da1454e085",
    "also_at": [],
    "variants": []
   },
@@ -1606,7 +1606,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14783,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e53409119442128e",
    "also_at": [],
    "variants": []
   },
@@ -1615,7 +1615,7 @@
    "source": "awesome-copilot",
    "files": 24,
    "bytes": 143283,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ef7c5be457339930",
    "also_at": [],
    "variants": []
   },
@@ -1624,7 +1624,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 25732,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c1cba5a60e56edcd",
    "also_at": [],
    "variants": []
   },
@@ -1633,7 +1633,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8726,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6069534e09f04fef",
    "also_at": [],
    "variants": []
   },
@@ -1642,7 +1642,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 565615,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "16b16e7eee0bcf0c",
    "also_at": [],
    "variants": []
   },
@@ -1651,7 +1651,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 5051,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5ebe9cf0fd07a9be",
    "also_at": [],
    "variants": []
   },
@@ -1660,7 +1660,7 @@
    "source": "hana-home",
    "files": 14,
    "bytes": 101884,
-   "skill_md_sha256": "1e6461963aa6a236",
+   "skill_md_sha256": "4a8060774598e37f",
    "also_at": [
     {
      "source": "dsh-home",
@@ -1676,7 +1676,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 47868,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d68d169870b9d2cc",
    "also_at": [],
    "variants": []
   },
@@ -1685,7 +1685,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7859,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "97b71d3f7c5e30e9",
    "also_at": [],
    "variants": []
   },
@@ -1694,7 +1694,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3061,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c11af0c34fa034e3",
    "also_at": [],
    "variants": []
   },
@@ -1703,7 +1703,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7660,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "25b57a8e4ed35e2e",
    "also_at": [],
    "variants": []
   },
@@ -1712,7 +1712,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 912,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8398e075cb4a89da",
    "also_at": [],
    "variants": []
   },
@@ -1721,7 +1721,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 945,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6cc82a68a65904fe",
    "also_at": [],
    "variants": []
   },
@@ -1730,7 +1730,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1275,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "403939f1a02b5d08",
    "also_at": [],
    "variants": []
   },
@@ -1739,7 +1739,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8366,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "11caba1048cbdbfc",
    "also_at": [],
    "variants": []
   },
@@ -1748,7 +1748,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7323,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "713aff883a2c8b2b",
    "also_at": [],
    "variants": []
   },
@@ -1757,7 +1757,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 11439,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "91be9b0c947bf8c7",
    "also_at": [],
    "variants": []
   },
@@ -1766,7 +1766,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1331,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a93f9161bef324e3",
    "also_at": [],
    "variants": []
   },
@@ -1775,7 +1775,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5510,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0de8583934fbcb7a",
    "also_at": [],
    "variants": []
   },
@@ -1784,7 +1784,7 @@
    "source": "awesome-copilot",
    "files": 13,
    "bytes": 32723,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b4b65b9346868546",
    "also_at": [],
    "variants": []
   },
@@ -1793,7 +1793,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4180,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "75722e39c0294d6f",
    "also_at": [],
    "variants": []
   },
@@ -1802,7 +1802,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6578,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2caccb0ba3b9851b",
    "also_at": [],
    "variants": []
   },
@@ -1811,7 +1811,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6331,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "84f5de3042628b19",
    "also_at": [],
    "variants": []
   },
@@ -1820,7 +1820,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3457,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9823f18ce72deb57",
    "also_at": [],
    "variants": []
   },
@@ -1829,7 +1829,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 4724,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "993ffe2426a60038",
    "also_at": [],
    "variants": []
   },
@@ -1838,7 +1838,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4318,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4bb8ae9ca9d67426",
    "also_at": [],
    "variants": []
   },
@@ -1847,7 +1847,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 22259,
-   "skill_md_sha256": "b497095c10de7242",
+   "skill_md_sha256": "f613bcfd5f57326b",
    "also_at": [],
    "variants": []
   },
@@ -1856,7 +1856,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 25380,
-   "skill_md_sha256": "126f3c33908f214f",
+   "skill_md_sha256": "32d7a94e08573a6f",
    "also_at": [],
    "variants": []
   },
@@ -1865,7 +1865,7 @@
    "source": "archive",
    "files": 4,
    "bytes": 5426,
-   "skill_md_sha256": "551edec22c1e32fb",
+   "skill_md_sha256": "098184262f89251a",
    "also_at": [],
    "variants": []
   },
@@ -1874,7 +1874,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1862,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d52c0812a3e4325a",
    "also_at": [],
    "variants": []
   },
@@ -1883,7 +1883,7 @@
    "source": "hana-home",
    "files": 6,
    "bytes": 61055,
-   "skill_md_sha256": "0fce50b80e633b6c",
+   "skill_md_sha256": "cc323d94aadd7889",
    "also_at": [],
    "variants": []
   },
@@ -1892,7 +1892,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4082,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ddcc59c5f0320af0",
    "also_at": [],
    "variants": []
   },
@@ -1901,7 +1901,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13856,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "325e70e82f3edecb",
    "also_at": [],
    "variants": []
   },
@@ -1910,7 +1910,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2843,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f03540e3fc328ca1",
    "also_at": [],
    "variants": []
   },
@@ -1919,7 +1919,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5145,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "60bda4de96d73461",
    "also_at": [],
    "variants": []
   },
@@ -1928,7 +1928,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2707,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7a2d020e24a5788c",
    "also_at": [],
    "variants": []
   },
@@ -1937,7 +1937,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 73620,
-   "skill_md_sha256": "b0a67112d09dce8e",
+   "skill_md_sha256": "0227d5b37c06abed",
    "also_at": [
     {
      "source": "dsh-home",
@@ -1953,7 +1953,7 @@
    "source": "hana-home",
    "files": 20,
    "bytes": 610488,
-   "skill_md_sha256": "ecde6cc49cf6e12c",
+   "skill_md_sha256": "116240f266e6c846",
    "also_at": [
     {
      "source": "dsh-home",
@@ -1969,7 +1969,7 @@
    "source": "hana-home",
    "files": 15,
    "bytes": 357354,
-   "skill_md_sha256": "895516bbbc7c69be",
+   "skill_md_sha256": "36d9744d7ed4aff5",
    "also_at": [
     {
      "source": "dsh-home",
@@ -1985,7 +1985,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 47853,
-   "skill_md_sha256": "f72fb99c503bbcd8",
+   "skill_md_sha256": "848b1a43840d2747",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2001,7 +2001,7 @@
    "source": "hana-home",
    "files": 14,
    "bytes": 273762,
-   "skill_md_sha256": "d043fc074d0a3d18",
+   "skill_md_sha256": "b2f8471db06f8c68",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2017,7 +2017,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 67938,
-   "skill_md_sha256": "2e7024e3c5d38c6e",
+   "skill_md_sha256": "9c748aa4e64f769f",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2033,7 +2033,7 @@
    "source": "hana-home",
    "files": 71,
    "bytes": 1170615,
-   "skill_md_sha256": "16ab41ba1d94cccd",
+   "skill_md_sha256": "2929e70d8d62798b",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2049,7 +2049,7 @@
    "source": "hana-home",
    "files": 23,
    "bytes": 533879,
-   "skill_md_sha256": "346597e2aeacfae4",
+   "skill_md_sha256": "c69d5e03d46bcac2",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2065,7 +2065,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 14239,
-   "skill_md_sha256": "a8b0edbdeac384ba",
+   "skill_md_sha256": "a1032f495e30b2ef",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2081,7 +2081,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 19236,
-   "skill_md_sha256": "4b79e9f5a2817fc6",
+   "skill_md_sha256": "f4e8f84ff910c6ae",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2097,7 +2097,7 @@
    "source": "hana-home",
    "files": 25,
    "bytes": 589191,
-   "skill_md_sha256": "5a754c6aafc0534e",
+   "skill_md_sha256": "d836cb4aadc95a4e",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2113,7 +2113,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4986,
-   "skill_md_sha256": "c030853dc2f7fdb4",
+   "skill_md_sha256": "2e02c2c78f7561f9",
    "also_at": [
     {
      "source": "dsh-home",
@@ -2129,7 +2129,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 49474,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bbcc3720a59fcb3b",
    "also_at": [],
    "variants": []
   },
@@ -2138,7 +2138,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 35004,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "02081f3e9a4f41fe",
    "also_at": [],
    "variants": []
   },
@@ -2147,7 +2147,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 114683,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d3a224475e52de04",
    "also_at": [],
    "variants": []
   },
@@ -2156,7 +2156,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8626,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ea2800856b936cb8",
    "also_at": [],
    "variants": []
   },
@@ -2174,7 +2174,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4116,
-   "skill_md_sha256": "666127822c7b8d52",
+   "skill_md_sha256": "3115e76d5786233e",
    "also_at": [],
    "variants": []
   },
@@ -2192,7 +2192,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 85873,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d61d7e6036a67fa2",
    "also_at": [],
    "variants": []
   },
@@ -2201,7 +2201,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3579,
-   "skill_md_sha256": "af988b77dbdc4e0f",
+   "skill_md_sha256": "33c23886d6136334",
    "also_at": [],
    "variants": []
   },
@@ -2210,7 +2210,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 1452,
-   "skill_md_sha256": "e46342f54eedcff7",
+   "skill_md_sha256": "3d601570bd26cb63",
    "also_at": [],
    "variants": []
   },
@@ -2228,7 +2228,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 86604,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c54807b18fa6118c",
    "also_at": [],
    "variants": []
   },
@@ -2246,7 +2246,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1177,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b46a0947c9683dff",
    "also_at": [],
    "variants": []
   },
@@ -2255,7 +2255,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3670,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ca94ff0124379fa1",
    "also_at": [],
    "variants": []
   },
@@ -2264,7 +2264,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 652,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f8553b9dc0effb7e",
    "also_at": [],
    "variants": []
   },
@@ -2273,7 +2273,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6753,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ce508ea0fc88dd38",
    "also_at": [],
    "variants": []
   },
@@ -2282,7 +2282,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 961,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "75ed743f38626620",
    "also_at": [],
    "variants": []
   },
@@ -2291,7 +2291,7 @@
    "source": "hana-home",
    "files": 52,
    "bytes": 15782777,
-   "skill_md_sha256": "f109e13cd02bf4b0",
+   "skill_md_sha256": "bb8a50ffe7653208",
    "also_at": [],
    "variants": []
   },
@@ -2300,7 +2300,7 @@
    "source": "hana-home",
    "files": 34,
    "bytes": 215606,
-   "skill_md_sha256": "1bb1fbd81e003629",
+   "skill_md_sha256": "7bcd803312799dfb",
    "also_at": [],
    "variants": []
   },
@@ -2309,7 +2309,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4710,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7a0913860f4478f8",
    "also_at": [],
    "variants": []
   },
@@ -2318,7 +2318,7 @@
    "source": "archive",
    "files": 2,
    "bytes": 7610,
-   "skill_md_sha256": "5492e9414f8bfc48",
+   "skill_md_sha256": "8dc75145a500f005",
    "also_at": [],
    "variants": []
   },
@@ -2345,7 +2345,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 17403,
-   "skill_md_sha256": "ecd6f6ce6555f4bc",
+   "skill_md_sha256": "83bbf38c490c3a64",
    "also_at": [],
    "variants": []
   },
@@ -2354,7 +2354,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6482,
-   "skill_md_sha256": "d021221ea77f6b52",
+   "skill_md_sha256": "0ec5dc6619effdb4",
    "also_at": [],
    "variants": []
   },
@@ -2363,7 +2363,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 36143,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "82ed5de6cf667e52",
    "also_at": [],
    "variants": []
   },
@@ -2372,7 +2372,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4969,
-   "skill_md_sha256": "0e7f253d5e5b9079",
+   "skill_md_sha256": "eb285677903a8348",
    "also_at": [],
    "variants": []
   },
@@ -2399,7 +2399,7 @@
    "source": "hana-home",
    "files": 1480,
    "bytes": 9582507,
-   "skill_md_sha256": "83647e51cbab9220",
+   "skill_md_sha256": "95348fdac1ea0e6e",
    "also_at": [],
    "variants": []
   },
@@ -2408,7 +2408,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2583,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9f77ccf84cc36fb0",
    "also_at": [],
    "variants": []
   },
@@ -2417,7 +2417,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3547,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "88f900ca71463676",
    "also_at": [],
    "variants": []
   },
@@ -2426,7 +2426,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3544,
-   "skill_md_sha256": "40c2d7428457c61c",
+   "skill_md_sha256": "7fe0e1a6e2c5fbb0",
    "also_at": [],
    "variants": []
   },
@@ -2435,7 +2435,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3994,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4895d403e08e9ea4",
    "also_at": [],
    "variants": []
   },
@@ -2444,7 +2444,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 25517,
-   "skill_md_sha256": "937cc091d122b17a",
+   "skill_md_sha256": "431e250245f8bedd",
    "also_at": [],
    "variants": []
   },
@@ -2453,7 +2453,7 @@
    "source": "hana-home",
    "files": 7,
    "bytes": 74522,
-   "skill_md_sha256": "a64fc8d56a2789ac",
+   "skill_md_sha256": "baa33feeaef0dda4",
    "also_at": [],
    "variants": []
   },
@@ -2462,7 +2462,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4442,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "48e2d7e9b9123dc0",
    "also_at": [],
    "variants": []
   },
@@ -2471,7 +2471,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 15573,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3f4b18bbd9c47b93",
    "also_at": [],
    "variants": []
   },
@@ -2480,7 +2480,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 10003,
-   "skill_md_sha256": "94e95002e174e298",
+   "skill_md_sha256": "f62da74ea13d560b",
    "also_at": [],
    "variants": []
   },
@@ -2489,7 +2489,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 9042,
-   "skill_md_sha256": "20fd449be11b74f7",
+   "skill_md_sha256": "e561555da37a10c0",
    "also_at": [],
    "variants": []
   },
@@ -2525,7 +2525,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 71980,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a1b5ff3752fa95d1",
    "also_at": [],
    "variants": []
   },
@@ -2534,7 +2534,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2294,
-   "skill_md_sha256": "4c36dae64ca29598",
+   "skill_md_sha256": "9b88281205eb9608",
    "also_at": [],
    "variants": []
   },
@@ -2543,7 +2543,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3346,
-   "skill_md_sha256": "fb0efc2f9e597333",
+   "skill_md_sha256": "0a0419d284b1e7b9",
    "also_at": [],
    "variants": []
   },
@@ -2552,7 +2552,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 37451,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c21b20dcc59ac434",
    "also_at": [],
    "variants": []
   },
@@ -2561,7 +2561,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9024,
-   "skill_md_sha256": "927a09c2c8810888",
+   "skill_md_sha256": "775373f2d67ffb06",
    "also_at": [],
    "variants": []
   },
@@ -2570,7 +2570,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2748,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7e8244988c9f4eb6",
    "also_at": [],
    "variants": []
   },
@@ -2579,7 +2579,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 8980,
-   "skill_md_sha256": "b0280bab60edda14",
+   "skill_md_sha256": "e35d20936f0cd88a",
    "also_at": [],
    "variants": []
   },
@@ -2588,7 +2588,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3230,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3181f44dfc866313",
    "also_at": [],
    "variants": []
   },
@@ -2597,7 +2597,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3284,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e94f172c8e6cb96d",
    "also_at": [],
    "variants": []
   },
@@ -2606,7 +2606,7 @@
    "source": "awesome-copilot",
    "files": 14,
    "bytes": 94638,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7860696a124e61fc",
    "also_at": [],
    "variants": []
   },
@@ -2615,7 +2615,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 12840,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9514bd6f6e227171",
    "also_at": [],
    "variants": []
   },
@@ -2624,7 +2624,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7074,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9e3e789579cc3339",
    "also_at": [],
    "variants": []
   },
@@ -2633,7 +2633,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 18617,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ea16d7eb9d144a1f",
    "also_at": [],
    "variants": []
   },
@@ -2642,7 +2642,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 17602,
-   "skill_md_sha256": "0b76ce3ed148dcb5",
+   "skill_md_sha256": "6e544533ccfdd4b5",
    "also_at": [],
    "variants": []
   },
@@ -2651,7 +2651,7 @@
    "source": "awesome-copilot",
    "files": 13,
    "bytes": 136174,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0d5d86c1fe7dc596",
    "also_at": [],
    "variants": []
   },
@@ -2660,7 +2660,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 15424,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b7ea3e77d64adb6a",
    "also_at": [],
    "variants": []
   },
@@ -2687,7 +2687,7 @@
    "source": "archive",
    "files": 7,
    "bytes": 102088,
-   "skill_md_sha256": "7ce0b771982a3073",
+   "skill_md_sha256": "7948c100f2ea5893",
    "also_at": [],
    "variants": []
   },
@@ -2696,7 +2696,7 @@
    "source": "hana-home",
    "files": 108,
    "bytes": 1465108,
-   "skill_md_sha256": "efd893ec01b29fe9",
+   "skill_md_sha256": "88a39efba029b47a",
    "also_at": [],
    "variants": []
   },
@@ -2705,7 +2705,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 24397,
-   "skill_md_sha256": "95f4a3fbe38fc36b",
+   "skill_md_sha256": "52490b5910aebded",
    "also_at": [],
    "variants": []
   },
@@ -2714,7 +2714,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4169,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f8968d1e11837f31",
    "also_at": [],
    "variants": []
   },
@@ -2732,7 +2732,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2677,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bd7f6824d9b7bad1",
    "also_at": [],
    "variants": []
   },
@@ -2741,7 +2741,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 12489,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e0689c25df306906",
    "also_at": [],
    "variants": []
   },
@@ -2750,7 +2750,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9668,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "66051fa6011af5eb",
    "also_at": [],
    "variants": []
   },
@@ -2759,7 +2759,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4603,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c3324d26f899149e",
    "also_at": [],
    "variants": []
   },
@@ -2768,7 +2768,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 17468,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c763f4bb1c239861",
    "also_at": [],
    "variants": []
   },
@@ -2786,7 +2786,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 4726,
-   "skill_md_sha256": "d6fdf8ae3e4dd014",
+   "skill_md_sha256": "06d7b59ea07c701f",
    "also_at": [],
    "variants": []
   },
@@ -2795,7 +2795,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 15534,
-   "skill_md_sha256": "1f4f6dd7ba07a8bb",
+   "skill_md_sha256": "388c34ca8c975011",
    "also_at": [
     {
      "source": "archive",
@@ -2811,7 +2811,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9306,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1d36474ce96eb53b",
    "also_at": [],
    "variants": []
   },
@@ -2820,7 +2820,7 @@
    "source": "hana-home",
    "files": 6,
    "bytes": 48169,
-   "skill_md_sha256": "8c99b85857a0a263",
+   "skill_md_sha256": "6b6076ac320496de",
    "also_at": [],
    "variants": []
   },
@@ -2829,7 +2829,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 14681,
-   "skill_md_sha256": "9b76acc64fc9c738",
+   "skill_md_sha256": "6ee1792c3608ef61",
    "also_at": [],
    "variants": []
   },
@@ -2838,7 +2838,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12867,
-   "skill_md_sha256": "4da00b7b26a62db0",
+   "skill_md_sha256": "c6b764adba1ce9d0",
    "also_at": [],
    "variants": []
   },
@@ -2847,7 +2847,7 @@
    "source": "awesome-copilot",
    "files": 19,
    "bytes": 169241,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "dbaac08a46bdd0ae",
    "also_at": [],
    "variants": []
   },
@@ -2856,7 +2856,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 49689,
-   "skill_md_sha256": "2c1532645ab9c0d8",
+   "skill_md_sha256": "518c1c51fd771cd8",
    "also_at": [],
    "variants": []
   },
@@ -2865,7 +2865,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3954,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c3551239018434cb",
    "also_at": [],
    "variants": []
   },
@@ -2874,7 +2874,7 @@
    "source": "awesome-copilot",
    "files": 16,
    "bytes": 144659,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3716375aca4ef46a",
    "also_at": [],
    "variants": []
   },
@@ -2892,7 +2892,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 35041,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4f9d6460e4a68ef7",
    "also_at": [],
    "variants": []
   },
@@ -2901,7 +2901,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 11400,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "987b1c1e29a6d52c",
    "also_at": [],
    "variants": []
   },
@@ -2910,7 +2910,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 45456,
-   "skill_md_sha256": "860c3d4541c85643",
+   "skill_md_sha256": "1c2984ea565acbd8",
    "also_at": [],
    "variants": []
   },
@@ -2919,7 +2919,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 920,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5d615da84432e0b2",
    "also_at": [],
    "variants": []
   },
@@ -2928,7 +2928,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 50445,
-   "skill_md_sha256": "af45ba25ec704748",
+   "skill_md_sha256": "64dba76c82a7311c",
    "also_at": [],
    "variants": []
   },
@@ -2937,7 +2937,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 897,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4b9b7f83671ea199",
    "also_at": [],
    "variants": []
   },
@@ -2946,7 +2946,7 @@
    "source": "archive",
    "files": 3,
    "bytes": 29947,
-   "skill_md_sha256": "f44f1833a80c95be",
+   "skill_md_sha256": "561022288a20342d",
    "also_at": [],
    "variants": []
   },
@@ -2955,7 +2955,7 @@
    "source": "hana-home",
    "files": 17,
    "bytes": 97411,
-   "skill_md_sha256": "fe99d420c84712eb",
+   "skill_md_sha256": "fcd272ee050dc944",
    "also_at": [],
    "variants": []
   },
@@ -2973,7 +2973,7 @@
    "source": "hana-home",
    "files": 73,
    "bytes": 1341259,
-   "skill_md_sha256": "e2c0ad42876920dc",
+   "skill_md_sha256": "ec8bd10b4a457c65",
    "also_at": [],
    "variants": []
   },
@@ -2991,7 +2991,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 24521,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a21c9d7e4fb7a6a1",
    "also_at": [],
    "variants": []
   },
@@ -3000,7 +3000,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1576,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cb38b8e48917ba6e",
    "also_at": [],
    "variants": []
   },
@@ -3009,7 +3009,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 29666,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "01d965b7e95f6f2a",
    "also_at": [],
    "variants": []
   },
@@ -3018,7 +3018,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12798,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3426520c9c127901",
    "also_at": [],
    "variants": []
   },
@@ -3027,7 +3027,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14253,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "814ed927ef19d7fa",
    "also_at": [],
    "variants": []
   },
@@ -3036,7 +3036,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 23424,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a1a4ff18e62a89c1",
    "also_at": [],
    "variants": []
   },
@@ -3045,7 +3045,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 88678,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d0e66a04124487a4",
    "also_at": [],
    "variants": []
   },
@@ -3054,7 +3054,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 38879,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e25c61a77c8742ae",
    "also_at": [],
    "variants": []
   },
@@ -3063,7 +3063,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15895,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "46df7938e4383fb7",
    "also_at": [],
    "variants": []
   },
@@ -3072,7 +3072,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 68895,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b0ec1e2788f99e28",
    "also_at": [],
    "variants": []
   },
@@ -3081,7 +3081,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14698,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "914376dc17db4e5a",
    "also_at": [],
    "variants": []
   },
@@ -3090,7 +3090,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 25702,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d23fbc5dfb9a1580",
    "also_at": [],
    "variants": []
   },
@@ -3108,7 +3108,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13880,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6e0c362502ea65b3",
    "also_at": [],
    "variants": []
   },
@@ -3117,7 +3117,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8422,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "462c67ae7d4a389f",
    "also_at": [],
    "variants": []
   },
@@ -3126,7 +3126,7 @@
    "source": "awesome-copilot",
    "files": 55,
    "bytes": 361041,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cd256d90b53f3b06",
    "also_at": [],
    "variants": []
   },
@@ -3135,7 +3135,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 45020,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "63fef867b096178e",
    "also_at": [],
    "variants": []
   },
@@ -3144,7 +3144,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 68459,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d7cf141375e743f9",
    "also_at": [],
    "variants": []
   },
@@ -3153,7 +3153,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3896,
-   "skill_md_sha256": "0a78617e64b7c53a",
+   "skill_md_sha256": "03e5f960dd65cdfc",
    "also_at": [],
    "variants": []
   },
@@ -3162,7 +3162,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3995,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "304c3e6616c8987d",
    "also_at": [],
    "variants": []
   },
@@ -3171,7 +3171,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2778,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9ac3500bc9972af2",
    "also_at": [],
    "variants": []
   },
@@ -3180,7 +3180,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3592,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4ec9c5ca8eed89a9",
    "also_at": [],
    "variants": []
   },
@@ -3189,7 +3189,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3921,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0778321d844cfcd2",
    "also_at": [],
    "variants": []
   },
@@ -3198,7 +3198,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17031,
-   "skill_md_sha256": "15484ddacd439b8d",
+   "skill_md_sha256": "fcc23a16efa24327",
    "also_at": [
     {
      "source": "archive",
@@ -3214,7 +3214,7 @@
    "source": "hana-home",
    "files": 44,
    "bytes": 269898,
-   "skill_md_sha256": "fc65a4059e6a3d58",
+   "skill_md_sha256": "442fdfb43d85fff5",
    "also_at": [],
    "variants": []
   },
@@ -3223,7 +3223,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6320,
-   "skill_md_sha256": "72dbc4fd41c63b83",
+   "skill_md_sha256": "42bc63be4f0afee5",
    "also_at": [],
    "variants": []
   },
@@ -3232,7 +3232,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 35871,
-   "skill_md_sha256": "62c4234644fb2b2f",
+   "skill_md_sha256": "3a14faac17544022",
    "also_at": [],
    "variants": []
   },
@@ -3241,7 +3241,7 @@
    "source": "awesome-copilot",
    "files": 15,
    "bytes": 359961,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "af6d0628e806be43",
    "also_at": [],
    "variants": []
   },
@@ -3250,7 +3250,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 10931,
-   "skill_md_sha256": "c48d2e3fe7c2249b",
+   "skill_md_sha256": "11536fc0d23a9112",
    "also_at": [],
    "variants": []
   },
@@ -3259,7 +3259,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 30320,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "667200808265209a",
    "also_at": [],
    "variants": []
   },
@@ -3268,7 +3268,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4687,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "823e923053b7575b",
    "also_at": [],
    "variants": []
   },
@@ -3277,7 +3277,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5870,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "800a30f8ef762833",
    "also_at": [],
    "variants": []
   },
@@ -3286,7 +3286,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8670,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b0be02c9acdbffae",
    "also_at": [],
    "variants": []
   },
@@ -3295,7 +3295,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3849,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "95e604ccc07f7c81",
    "also_at": [],
    "variants": []
   },
@@ -3304,7 +3304,7 @@
    "source": "awesome-copilot",
    "files": 8,
    "bytes": 527902,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "60ba0fc27995b7de",
    "also_at": [],
    "variants": []
   },
@@ -3313,7 +3313,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2115,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a639b7a4d82d9b65",
    "also_at": [],
    "variants": []
   },
@@ -3322,7 +3322,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8575,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a95bb7e996516a1c",
    "also_at": [],
    "variants": []
   },
@@ -3331,7 +3331,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10417,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7674b5753d7d72e6",
    "also_at": [],
    "variants": []
   },
@@ -3349,7 +3349,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 11107,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9c41e860468e5c88",
    "also_at": [],
    "variants": []
   },
@@ -3358,7 +3358,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 23885,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "31a8e7483d978e62",
    "also_at": [],
    "variants": []
   },
@@ -3367,7 +3367,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2887,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b964b4609e9b7ca8",
    "also_at": [],
    "variants": []
   },
@@ -3376,7 +3376,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 7277,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "933339dc228208ba",
    "also_at": [],
    "variants": []
   },
@@ -3385,7 +3385,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15773,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7288f9613ffd1bcc",
    "also_at": [],
    "variants": []
   },
@@ -3394,7 +3394,7 @@
    "source": "awesome-copilot",
    "files": 11,
    "bytes": 54153,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c7859f993a8c8cfb",
    "also_at": [],
    "variants": []
   },
@@ -3403,7 +3403,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 20211,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7ef644b19c8f87b0",
    "also_at": [],
    "variants": []
   },
@@ -3412,7 +3412,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 8255,
-   "skill_md_sha256": "d352f870ea95d6a6",
+   "skill_md_sha256": "6e58d291a17f375f",
    "also_at": [],
    "variants": []
   },
@@ -3421,7 +3421,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 11953,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2ac146eec71a7ffd",
    "also_at": [],
    "variants": []
   },
@@ -3430,7 +3430,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3902,
-   "skill_md_sha256": "b22cfe28022037cc",
+   "skill_md_sha256": "5568ccaacb067f32",
    "also_at": [],
    "variants": []
   },
@@ -3439,7 +3439,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 69790,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "162843d05055803c",
    "also_at": [],
    "variants": []
   },
@@ -3448,7 +3448,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7115,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "70d1f1f45ab175da",
    "also_at": [],
    "variants": []
   },
@@ -3457,7 +3457,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2752,
-   "skill_md_sha256": "5c74327dd1de33b2",
+   "skill_md_sha256": "4ba30bb179a22a74",
    "also_at": [],
    "variants": []
   },
@@ -3484,7 +3484,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 2136,
-   "skill_md_sha256": "fe6f49dcff87d94e",
+   "skill_md_sha256": "44ae0ea2a0ecd31e",
    "also_at": [],
    "variants": []
   },
@@ -3493,7 +3493,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7608,
-   "skill_md_sha256": "8f3a59c343eedf20",
+   "skill_md_sha256": "481f7647bdfb2540",
    "also_at": [],
    "variants": []
   },
@@ -3502,7 +3502,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7310,
-   "skill_md_sha256": "6225e584e06200b1",
+   "skill_md_sha256": "860bbd6b64852a88",
    "also_at": [],
    "variants": []
   },
@@ -3511,7 +3511,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 42753,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1ae197bfe22da3f5",
    "also_at": [],
    "variants": []
   },
@@ -3538,7 +3538,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12885,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3a919ad65a5537d8",
    "also_at": [],
    "variants": []
   },
@@ -3547,7 +3547,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 21378,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "eddccd76f45054b5",
    "also_at": [],
    "variants": []
   },
@@ -3556,7 +3556,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 18769,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6db3e16149c2c08f",
    "also_at": [],
    "variants": []
   },
@@ -3565,7 +3565,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9307,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "52dfe739ae185d89",
    "also_at": [],
    "variants": []
   },
@@ -3574,7 +3574,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15783,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "92441114f77b1dd7",
    "also_at": [],
    "variants": []
   },
@@ -3583,7 +3583,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14423,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d70746655ff049c6",
    "also_at": [],
    "variants": []
   },
@@ -3592,7 +3592,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 16147,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "59deb368b2474c81",
    "also_at": [],
    "variants": []
   },
@@ -3601,7 +3601,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15975,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d7dab398f7ce5c16",
    "also_at": [],
    "variants": []
   },
@@ -3610,7 +3610,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14272,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "332c1426936c92ff",
    "also_at": [],
    "variants": []
   },
@@ -3619,7 +3619,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12688,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c938e886e38cd6d6",
    "also_at": [],
    "variants": []
   },
@@ -3628,7 +3628,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13108,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "afb71bdbcbc0bfe8",
    "also_at": [],
    "variants": []
   },
@@ -3637,7 +3637,7 @@
    "source": "hana-home",
    "files": 24,
    "bytes": 712690,
-   "skill_md_sha256": "645b51ddf963ce45",
+   "skill_md_sha256": "c85ccbace0fb81db",
    "also_at": [
     {
      "source": "archive",
@@ -3653,7 +3653,7 @@
    "source": "hana-home",
    "files": 14,
    "bytes": 531791,
-   "skill_md_sha256": "14f6b02bde376888",
+   "skill_md_sha256": "71493d62e3cbaf54",
    "also_at": [],
    "variants": []
   },
@@ -3662,7 +3662,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 76969,
-   "skill_md_sha256": "c188938bdf066479",
+   "skill_md_sha256": "8edd37897738f9ce",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3678,7 +3678,7 @@
    "source": "hana-home",
    "files": 24,
    "bytes": 145347,
-   "skill_md_sha256": "6eea84392484bca1",
+   "skill_md_sha256": "c6068a0a4bb556eb",
    "also_at": [],
    "variants": []
   },
@@ -3687,7 +3687,7 @@
    "source": "hana-home",
    "files": 31,
    "bytes": 61840,
-   "skill_md_sha256": "8edba93480ea41c7",
+   "skill_md_sha256": "d86c350ffa5e687e",
    "also_at": [],
    "variants": []
   },
@@ -3705,7 +3705,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 43912,
-   "skill_md_sha256": "738c251063c40f1d",
+   "skill_md_sha256": "21fb729c9e7bc798",
    "also_at": [],
    "variants": []
   },
@@ -3714,7 +3714,7 @@
    "source": "hana-home",
    "files": 4275,
    "bytes": 65842975,
-   "skill_md_sha256": "6aba973e4cffe309",
+   "skill_md_sha256": "62e74a994b8a8351",
    "also_at": [
     {
      "source": "archive",
@@ -3739,7 +3739,7 @@
    "source": "hana-home",
    "files": 40,
    "bytes": 168079,
-   "skill_md_sha256": "f2b861cbb5c6955b",
+   "skill_md_sha256": "5cc7502dd5b39838",
    "also_at": [],
    "variants": []
   },
@@ -3757,7 +3757,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 11660,
-   "skill_md_sha256": "303bc686133ccb56",
+   "skill_md_sha256": "b87ee719b4cdcf08",
    "also_at": [
     {
      "source": "awesome-copilot",
@@ -3773,7 +3773,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 58662,
-   "skill_md_sha256": "d0818c6b3dbe29e3",
+   "skill_md_sha256": "c758aed7baf1b41f",
    "also_at": [],
    "variants": []
   },
@@ -3782,7 +3782,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17579,
-   "skill_md_sha256": "b75b00337544b4b6",
+   "skill_md_sha256": "46d4483cb5e8e1cc",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3798,7 +3798,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 18698,
-   "skill_md_sha256": "1668641ca6f828b5",
+   "skill_md_sha256": "159171b6a2c6386b",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3814,7 +3814,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17832,
-   "skill_md_sha256": "cb55f4010bbdcc4a",
+   "skill_md_sha256": "52cec2580021e67c",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3830,7 +3830,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 27873,
-   "skill_md_sha256": "ec6fc2048ad6bd4f",
+   "skill_md_sha256": "449318b8581ce806",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3846,7 +3846,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 23948,
-   "skill_md_sha256": "1772b6b500ff8784",
+   "skill_md_sha256": "792aae94e2f56c2f",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3862,7 +3862,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 16758,
-   "skill_md_sha256": "6d5a6b25565aa315",
+   "skill_md_sha256": "5ef9a9426e144821",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3878,7 +3878,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 20407,
-   "skill_md_sha256": "4b91715b62ed4d67",
+   "skill_md_sha256": "2e1732522cf221e6",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3894,7 +3894,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 14268,
-   "skill_md_sha256": "cf4f2aab44223a04",
+   "skill_md_sha256": "b9b78e57cac1591d",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3910,7 +3910,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 56602,
-   "skill_md_sha256": "c76a1c4660a61998",
+   "skill_md_sha256": "ed3e1ef73708266e",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3926,7 +3926,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 15045,
-   "skill_md_sha256": "833e7c538e1835d7",
+   "skill_md_sha256": "f25c3cb77c8e5e71",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3942,7 +3942,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 28303,
-   "skill_md_sha256": "3e6909e2d53b1e0f",
+   "skill_md_sha256": "452ab3278a973fd5",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3958,7 +3958,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 11684,
-   "skill_md_sha256": "284093e6a460d003",
+   "skill_md_sha256": "29d3f706af39bcc8",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3974,7 +3974,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17222,
-   "skill_md_sha256": "8a3feb2fb0c709fd",
+   "skill_md_sha256": "a18f73e070cbe3f1",
    "also_at": [
     {
      "source": "dsh-home",
@@ -3990,7 +3990,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 16782,
-   "skill_md_sha256": "4d56e0a6a07902a1",
+   "skill_md_sha256": "414b5bc72d87c4cc",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4006,7 +4006,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17115,
-   "skill_md_sha256": "50e6d5cbe82680ea",
+   "skill_md_sha256": "f36c762bcada780f",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4022,7 +4022,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 1761,
-   "skill_md_sha256": "65d4bc85d6827d84",
+   "skill_md_sha256": "f38731b50de9e2da",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4038,7 +4038,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12636,
-   "skill_md_sha256": "338970274f213955",
+   "skill_md_sha256": "467265141594c975",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4054,7 +4054,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 15825,
-   "skill_md_sha256": "e8452fbb627ad49e",
+   "skill_md_sha256": "087425d99a8873ba",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4070,7 +4070,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5519,
-   "skill_md_sha256": "60e26b94a9bcfa1f",
+   "skill_md_sha256": "f14c713d6f189f83",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4086,7 +4086,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 19457,
-   "skill_md_sha256": "bac8336ede186503",
+   "skill_md_sha256": "1621d37c5acd41b5",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4102,7 +4102,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 18408,
-   "skill_md_sha256": "da6bf48a8014aa8c",
+   "skill_md_sha256": "df7a0277653c8925",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4118,7 +4118,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 11210,
-   "skill_md_sha256": "591f76fae59ca4f6",
+   "skill_md_sha256": "00655b077c95a149",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4134,7 +4134,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 24477,
-   "skill_md_sha256": "8bbb8d199d76a0a4",
+   "skill_md_sha256": "0f7e3bb08339eeec",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4150,7 +4150,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12247,
-   "skill_md_sha256": "37e43e4b39569be3",
+   "skill_md_sha256": "3ac4c7057b696419",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4166,7 +4166,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9767,
-   "skill_md_sha256": "8f90a37c31a99566",
+   "skill_md_sha256": "73e7e836edc4716a",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4182,7 +4182,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 19270,
-   "skill_md_sha256": "06e27d398ee0debb",
+   "skill_md_sha256": "d9e2bbf7491c0cd1",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4198,7 +4198,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 15471,
-   "skill_md_sha256": "f71149b0cc7fd864",
+   "skill_md_sha256": "8efb6d0ca31d7562",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4214,7 +4214,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 19612,
-   "skill_md_sha256": "2d39a43ec540b282",
+   "skill_md_sha256": "7c9f5d1098427f99",
    "also_at": [
     {
      "source": "dsh-home",
@@ -4230,7 +4230,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 41379,
-   "skill_md_sha256": "b3e1e27940cbaf7a",
+   "skill_md_sha256": "e94230edcc4c4b05",
    "also_at": [],
    "variants": []
   },
@@ -4248,7 +4248,7 @@
    "source": "archive",
    "files": 7,
    "bytes": 41467,
-   "skill_md_sha256": "be558e373509a737",
+   "skill_md_sha256": "03e2adc49b6013a2",
    "also_at": [],
    "variants": []
   },
@@ -4257,7 +4257,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 3462,
-   "skill_md_sha256": "68729aa4b0a1852d",
+   "skill_md_sha256": "7db41f3f071bdf3e",
    "also_at": [],
    "variants": []
   },
@@ -4266,7 +4266,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 16448,
-   "skill_md_sha256": "43cdcb643b930462",
+   "skill_md_sha256": "03d0796c637da4bd",
    "also_at": [],
    "variants": []
   },
@@ -4275,7 +4275,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 23906,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "741579d05e56a373",
    "also_at": [],
    "variants": []
   },
@@ -4284,7 +4284,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6963,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "fba25bd07b134f45",
    "also_at": [],
    "variants": []
   },
@@ -4293,7 +4293,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 15025,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "dd6c9adda40b9737",
    "also_at": [],
    "variants": []
   },
@@ -4302,7 +4302,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 18742,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "66f2e1461aa2ec14",
    "also_at": [],
    "variants": []
   },
@@ -4311,7 +4311,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 12319,
-   "skill_md_sha256": "e2b614c30df117fc",
+   "skill_md_sha256": "76f33bba96e1d91e",
    "also_at": [],
    "variants": []
   },
@@ -4320,7 +4320,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 17519,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9f5f3da1d92ff4e7",
    "also_at": [],
    "variants": []
   },
@@ -4329,7 +4329,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9234,
-   "skill_md_sha256": "ae3457791cfaa890",
+   "skill_md_sha256": "573a0fec699077e0",
    "also_at": [],
    "variants": []
   },
@@ -4338,7 +4338,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 7429,
-   "skill_md_sha256": "6537574e4542f1f8",
+   "skill_md_sha256": "f62466849b86263f",
    "also_at": [],
    "variants": []
   },
@@ -4347,7 +4347,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 27853,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "fb66c8a49a097260",
    "also_at": [],
    "variants": []
   },
@@ -4365,7 +4365,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6311,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1251b1a1afebe0c8",
    "also_at": [],
    "variants": []
   },
@@ -4374,7 +4374,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 18188,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "45c56e9be433b87e",
    "also_at": [],
    "variants": []
   },
@@ -4383,7 +4383,7 @@
    "source": "archive",
    "files": 5,
    "bytes": 51195,
-   "skill_md_sha256": "4e0ec87bc37d8cbe",
+   "skill_md_sha256": "6cb6219e74d87290",
    "also_at": [],
    "variants": []
   },
@@ -4410,7 +4410,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 33249,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a1538bbbb18f528f",
    "also_at": [],
    "variants": []
   },
@@ -4419,7 +4419,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 31986,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3b1c1d655636e371",
    "also_at": [],
    "variants": []
   },
@@ -4428,7 +4428,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 10188,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8e560a340a759da9",
    "also_at": [],
    "variants": []
   },
@@ -4437,7 +4437,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 27667,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "80a0915669a4df7a",
    "also_at": [],
    "variants": []
   },
@@ -4446,7 +4446,7 @@
    "source": "awesome-copilot",
    "files": 9,
    "bytes": 26016,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "fd663676fb1d5fd8",
    "also_at": [],
    "variants": []
   },
@@ -4455,7 +4455,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2087,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "efc6ef95b4af71c8",
    "also_at": [],
    "variants": []
   },
@@ -4464,7 +4464,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 18124,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d4891e0e448c7184",
    "also_at": [],
    "variants": []
   },
@@ -4473,7 +4473,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 43404,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "249c9480cc235bfd",
    "also_at": [],
    "variants": []
   },
@@ -4482,7 +4482,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 20859,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "836790283679a14b",
    "also_at": [],
    "variants": []
   },
@@ -4491,7 +4491,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 21098,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e03e82404a0e5d7f",
    "also_at": [],
    "variants": []
   },
@@ -4500,7 +4500,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4891,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "21e2c483f9db4151",
    "also_at": [],
    "variants": []
   },
@@ -4509,7 +4509,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4594,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f54d80e7e32e8cba",
    "also_at": [],
    "variants": []
   },
@@ -4518,7 +4518,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 37632,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c54d94da498251d7",
    "also_at": [],
    "variants": []
   },
@@ -4527,7 +4527,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 18218,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "24c1122661b2b040",
    "also_at": [],
    "variants": []
   },
@@ -4536,7 +4536,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 53251,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c443266cc8c77dde",
    "also_at": [],
    "variants": []
   },
@@ -4545,7 +4545,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2235,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cb9a552dfe63cae4",
    "also_at": [],
    "variants": []
   },
@@ -4554,7 +4554,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4875,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "668d621d85b622ae",
    "also_at": [],
    "variants": []
   },
@@ -4563,7 +4563,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4187,
-   "skill_md_sha256": "e5910078c19efb9a",
+   "skill_md_sha256": "10c5fb572e494215",
    "also_at": [],
    "variants": []
   },
@@ -4572,7 +4572,7 @@
    "source": "hana-home",
    "files": 309,
    "bytes": 1365658,
-   "skill_md_sha256": "c50a365cd1431073",
+   "skill_md_sha256": "414abafad2ce7d43",
    "also_at": [],
    "variants": []
   },
@@ -4581,7 +4581,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3966,
-   "skill_md_sha256": "ec4f308be9124884",
+   "skill_md_sha256": "bcd485c77f047b40",
    "also_at": [],
    "variants": []
   },
@@ -4590,7 +4590,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10848,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4bedcbc52a3f47f8",
    "also_at": [],
    "variants": []
   },
@@ -4599,7 +4599,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4406,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0ddd1ab19b608348",
    "also_at": [],
    "variants": []
   },
@@ -4608,7 +4608,7 @@
    "source": "archive",
    "files": 3,
    "bytes": 21210,
-   "skill_md_sha256": "905fae5a561ce5e8",
+   "skill_md_sha256": "4ec460fbc0063209",
    "also_at": [],
    "variants": []
   },
@@ -4617,7 +4617,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7379,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "84f68e6bd95188db",
    "also_at": [],
    "variants": []
   },
@@ -4644,7 +4644,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 23776,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "65d6fb69e6f74f55",
    "also_at": [],
    "variants": []
   },
@@ -4653,7 +4653,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 16058,
-   "skill_md_sha256": "362405161a7fd81d",
+   "skill_md_sha256": "a382c9d016c5441c",
    "also_at": [],
    "variants": []
   },
@@ -4662,7 +4662,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6021,
-   "skill_md_sha256": "2f287f371843aa32",
+   "skill_md_sha256": "453b1ef67844c9e1",
    "also_at": [],
    "variants": []
   },
@@ -4671,7 +4671,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 21330,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bf10076ba6db8f1f",
    "also_at": [],
    "variants": []
   },
@@ -4680,7 +4680,7 @@
    "source": "awesome-copilot",
    "files": 21,
    "bytes": 149149,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2087521d62e0f99d",
    "also_at": [],
    "variants": []
   },
@@ -4689,7 +4689,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 31813,
-   "skill_md_sha256": "781500a26443ebbb",
+   "skill_md_sha256": "e6675f6ae9c422fb",
    "also_at": [],
    "variants": []
   },
@@ -4698,7 +4698,7 @@
    "source": "awesome-copilot",
    "files": 11,
    "bytes": 101133,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "12c170372a9e3d80",
    "also_at": [],
    "variants": []
   },
@@ -4707,7 +4707,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 8672,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "10fbdf86b0e01ea5",
    "also_at": [],
    "variants": []
   },
@@ -4734,7 +4734,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 29948,
-   "skill_md_sha256": "5d9a7951bd62195b",
+   "skill_md_sha256": "f534a3568ddb1214",
    "also_at": [
     {
      "source": "archive",
@@ -4750,7 +4750,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 31576,
-   "skill_md_sha256": "7ed86f867ad6735c",
+   "skill_md_sha256": "90dc8850c77b9b4c",
    "also_at": [],
    "variants": []
   },
@@ -4759,7 +4759,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3986,
-   "skill_md_sha256": "63eb6beb4712ee4f",
+   "skill_md_sha256": "632752072f94a845",
    "also_at": [],
    "variants": []
   },
@@ -4768,7 +4768,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 98046,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "02329da3d1626753",
    "also_at": [],
    "variants": []
   },
@@ -4777,7 +4777,7 @@
    "source": "hana-home",
    "files": 7,
    "bytes": 256580,
-   "skill_md_sha256": "0d6173e70d04136b",
+   "skill_md_sha256": "210e88436f510930",
    "also_at": [],
    "variants": []
   },
@@ -4786,7 +4786,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 47787,
-   "skill_md_sha256": "7c94e31e8bb85241",
+   "skill_md_sha256": "7beca1cf940767db",
    "also_at": [],
    "variants": []
   },
@@ -4795,7 +4795,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 64919,
-   "skill_md_sha256": "9880aef707a4a40b",
+   "skill_md_sha256": "76447cbc9ff461a6",
    "also_at": [],
    "variants": []
   },
@@ -4813,7 +4813,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 14881,
-   "skill_md_sha256": "6031c4ea16fc2388",
+   "skill_md_sha256": "a6991dde608bb4ae",
    "also_at": [],
    "variants": []
   },
@@ -4822,7 +4822,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 16187,
-   "skill_md_sha256": "65dc1a1aef5c2079",
+   "skill_md_sha256": "e8c65530768ed1a6",
    "also_at": [],
    "variants": []
   },
@@ -4831,7 +4831,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 18586,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f905990ab13b4d23",
    "also_at": [],
    "variants": []
   },
@@ -4840,7 +4840,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 160701,
-   "skill_md_sha256": "9edf08721a14687a",
+   "skill_md_sha256": "e7dc15b68183a2f6",
    "also_at": [],
    "variants": []
   },
@@ -4849,7 +4849,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 39244,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "677c4bc36b638bff",
    "also_at": [],
    "variants": []
   },
@@ -4858,7 +4858,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 37203,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "471093b0a65e68a9",
    "also_at": [],
    "variants": []
   },
@@ -4867,7 +4867,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 8097,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8452ae255064604f",
    "also_at": [],
    "variants": []
   },
@@ -4876,7 +4876,7 @@
    "source": "awesome-copilot",
    "files": 16,
    "bytes": 115700,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a51376b7c8e88e00",
    "also_at": [],
    "variants": []
   },
@@ -4885,7 +4885,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 64741,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7ba5945dc2487fca",
    "also_at": [],
    "variants": []
   },
@@ -4894,7 +4894,7 @@
    "source": "archive",
    "files": 4,
    "bytes": 5181,
-   "skill_md_sha256": "8021f8522636e860",
+   "skill_md_sha256": "701a36fd4039f026",
    "also_at": [],
    "variants": []
   },
@@ -4903,7 +4903,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 8419,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2507cf60784ac781",
    "also_at": [],
    "variants": []
   },
@@ -4921,7 +4921,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5450,
-   "skill_md_sha256": "95ef48f91c7dfba1",
+   "skill_md_sha256": "b0e663f7279d1020",
    "also_at": [],
    "variants": []
   },
@@ -4930,7 +4930,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 158144,
-   "skill_md_sha256": "ffb00f2cbe1f2dde",
+   "skill_md_sha256": "b12079b5424c33c3",
    "also_at": [
     {
      "source": "archive",
@@ -4946,7 +4946,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2539,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "54081db970e9333d",
    "also_at": [],
    "variants": []
   },
@@ -4955,7 +4955,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4258,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "55a4523e7480cc4f",
    "also_at": [],
    "variants": []
   },
@@ -4964,7 +4964,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12541,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e0fd8c15020fbdb4",
    "also_at": [],
    "variants": []
   },
@@ -4973,7 +4973,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8144,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8aa6694de0da94ea",
    "also_at": [],
    "variants": []
   },
@@ -4982,7 +4982,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9883,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9da69b1360ab1e8c",
    "also_at": [],
    "variants": []
   },
@@ -4991,7 +4991,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 20873,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8974ffc89746dd2b",
    "also_at": [],
    "variants": []
   },
@@ -5000,7 +5000,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7186,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "36b5a18d8dde6e3e",
    "also_at": [],
    "variants": []
   },
@@ -5009,7 +5009,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14694,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "51b57a7da27b41d0",
    "also_at": [],
    "variants": []
   },
@@ -5018,7 +5018,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 17666,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2f47a261fac80805",
    "also_at": [],
    "variants": []
   },
@@ -5027,7 +5027,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7894,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "69420bbe78b2f6c8",
    "also_at": [],
    "variants": []
   },
@@ -5045,7 +5045,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3889,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a98f9bbd157755bf",
    "also_at": [],
    "variants": []
   },
@@ -5054,7 +5054,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 57376,
-   "skill_md_sha256": "5e30a76f021425db",
+   "skill_md_sha256": "223eeb8da0092715",
    "also_at": [],
    "variants": []
   },
@@ -5063,7 +5063,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14060,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "09bc1b382bc94670",
    "also_at": [],
    "variants": []
   },
@@ -5072,7 +5072,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2734,
-   "skill_md_sha256": "5a96b0f406d40df3",
+   "skill_md_sha256": "199f1d7b6d42931d",
    "also_at": [],
    "variants": []
   },
@@ -5081,7 +5081,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 9124,
-   "skill_md_sha256": "332c21adf7e24cc4",
+   "skill_md_sha256": "3d10b71a2e6599a1",
    "also_at": [],
    "variants": []
   },
@@ -5090,7 +5090,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 5922,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7724dce33f8904f4",
    "also_at": [],
    "variants": []
   },
@@ -5099,7 +5099,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4203,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "19f13822dd8674ac",
    "also_at": [],
    "variants": []
   },
@@ -5108,7 +5108,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5710,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2c2e0b361eab0d0f",
    "also_at": [],
    "variants": []
   },
@@ -5117,7 +5117,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 16421,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2b1e9f91f7088d8a",
    "also_at": [],
    "variants": []
   },
@@ -5126,7 +5126,7 @@
    "source": "awesome-copilot",
    "files": 13,
    "bytes": 94470,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5e59b0b34dfacd7d",
    "also_at": [],
    "variants": []
   },
@@ -5135,7 +5135,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8089,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c748c08f3c665b81",
    "also_at": [],
    "variants": []
   },
@@ -5144,7 +5144,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3151,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9e4b7233a4ec43e0",
    "also_at": [],
    "variants": []
   },
@@ -5153,7 +5153,7 @@
    "source": "awesome-copilot",
    "files": 9,
    "bytes": 52130,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "49cae402f5313d85",
    "also_at": [],
    "variants": []
   },
@@ -5162,7 +5162,7 @@
    "source": "awesome-copilot",
    "files": 15,
    "bytes": 75618,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "53faa986896b13ef",
    "also_at": [],
    "variants": []
   },
@@ -5171,7 +5171,7 @@
    "source": "hana-home",
    "files": 64,
    "bytes": 1436444,
-   "skill_md_sha256": "d5d96a8721a8d247",
+   "skill_md_sha256": "0584ccd62111155c",
    "also_at": [],
    "variants": []
   },
@@ -5216,7 +5216,7 @@
    "source": "hana-home",
    "files": 18,
    "bytes": 253133,
-   "skill_md_sha256": "40d1f5132b078163",
+   "skill_md_sha256": "79ce6df8a38616f8",
    "also_at": [],
    "variants": []
   },
@@ -5225,7 +5225,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4301,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ff506b38ec44f8cd",
    "also_at": [],
    "variants": []
   },
@@ -5234,7 +5234,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 11235,
-   "skill_md_sha256": "10a397be2d7c4727",
+   "skill_md_sha256": "5270b481c65dfbdd",
    "also_at": [],
    "variants": []
   },
@@ -5243,7 +5243,7 @@
    "source": "hana-home",
    "files": 210,
    "bytes": 2017904,
-   "skill_md_sha256": "e983de1c494fc6ca",
+   "skill_md_sha256": "022d867300febb59",
    "also_at": [],
    "variants": []
   },
@@ -5252,7 +5252,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 31058,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cafac367eb3fdc99",
    "also_at": [],
    "variants": []
   },
@@ -5261,7 +5261,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 16293,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "21e91394eba73ae1",
    "also_at": [],
    "variants": []
   },
@@ -5270,7 +5270,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 53553,
-   "skill_md_sha256": "9157a324e0a48adc",
+   "skill_md_sha256": "2b46c0b549bc0fb1",
    "also_at": [],
    "variants": []
   },
@@ -5288,7 +5288,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2314,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7dfea7d31f374493",
    "also_at": [],
    "variants": []
   },
@@ -5297,7 +5297,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 51619,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "25fc1d882a92163b",
    "also_at": [],
    "variants": []
   },
@@ -5306,7 +5306,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 17553,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1cb004175f6c732d",
    "also_at": [],
    "variants": []
   },
@@ -5315,7 +5315,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 15900,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "05fe9691a670b8d5",
    "also_at": [],
    "variants": []
   },
@@ -5324,7 +5324,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 42287,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5023cc6052e48e32",
    "also_at": [],
    "variants": []
   },
@@ -5333,7 +5333,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 9767,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3e0ce50fe4b76ad1",
    "also_at": [],
    "variants": []
   },
@@ -5342,7 +5342,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 106783,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "45fc6f01b56002b9",
    "also_at": [],
    "variants": []
   },
@@ -5351,7 +5351,7 @@
    "source": "archive",
    "files": 3,
    "bytes": 10037,
-   "skill_md_sha256": "424d2a32e30a16e1",
+   "skill_md_sha256": "ef0fafde1dc1f46c",
    "also_at": [],
    "variants": []
   },
@@ -5360,7 +5360,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7042,
-   "skill_md_sha256": "624fd1e7bdbe7729",
+   "skill_md_sha256": "bdf96d027b9a3e44",
    "also_at": [],
    "variants": []
   },
@@ -5369,7 +5369,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 37541,
-   "skill_md_sha256": "b93481c60304e9e5",
+   "skill_md_sha256": "5fa859de7c1d8b8d",
    "also_at": [],
    "variants": []
   },
@@ -5378,7 +5378,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 10751,
-   "skill_md_sha256": "f124cb8502604b10",
+   "skill_md_sha256": "88862eaf4aa309d2",
    "also_at": [
     {
      "source": "archive",
@@ -5394,7 +5394,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 750,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "67f02613e2001e60",
    "also_at": [],
    "variants": []
   },
@@ -5403,7 +5403,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 45243,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8c9787dae002acfc",
    "also_at": [],
    "variants": []
   },
@@ -5412,7 +5412,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5220,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f28c78b18de0073f",
    "also_at": [],
    "variants": []
   },
@@ -5421,7 +5421,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3418,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0da298a7ede2c126",
    "also_at": [],
    "variants": []
   },
@@ -5446,7 +5446,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 11107,
-   "skill_md_sha256": "e453abf2a41f75af",
+   "skill_md_sha256": "b1984181f225a6a4",
    "also_at": [],
    "variants": []
   },
@@ -5455,7 +5455,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 13839,
-   "skill_md_sha256": "10ad6e999f086e54",
+   "skill_md_sha256": "249e5291ea005dc0",
    "also_at": [],
    "variants": []
   },
@@ -5464,7 +5464,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 13187,
-   "skill_md_sha256": "5b190d9f5642d952",
+   "skill_md_sha256": "172134c9a06a4184",
    "also_at": [],
    "variants": []
   },
@@ -5473,7 +5473,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 40663,
-   "skill_md_sha256": "1e5466ab42a54e0e",
+   "skill_md_sha256": "50c2d1912b5a5e2d",
    "also_at": [],
    "variants": []
   },
@@ -5482,7 +5482,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 355768,
-   "skill_md_sha256": "4e72df48b2bd12b7",
+   "skill_md_sha256": "c1f1d39d8e7e630d",
    "also_at": [],
    "variants": []
   },
@@ -5491,7 +5491,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6578,
-   "skill_md_sha256": "7cfe583f3cd6ded5",
+   "skill_md_sha256": "f2289ae0e333eb9d",
    "also_at": [],
    "variants": []
   },
@@ -5500,7 +5500,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5340,
-   "skill_md_sha256": "be3cd8fec82e417f",
+   "skill_md_sha256": "15e4dd05d2dbc73a",
    "also_at": [],
    "variants": []
   },
@@ -5518,7 +5518,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 13252,
-   "skill_md_sha256": "f62cfd89c54b1211",
+   "skill_md_sha256": "215752f219d64fc6",
    "also_at": [],
    "variants": []
   },
@@ -5527,7 +5527,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12123,
-   "skill_md_sha256": "e1cb4098ecde5503",
+   "skill_md_sha256": "d2b753c58780d83d",
    "also_at": [],
    "variants": []
   },
@@ -5536,7 +5536,7 @@
    "source": "hana-home",
    "files": 7,
    "bytes": 410764,
-   "skill_md_sha256": "e8db9539fe8e76e6",
+   "skill_md_sha256": "358dfccf1803179a",
    "also_at": [],
    "variants": []
   },
@@ -5545,7 +5545,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4571,
-   "skill_md_sha256": "4587aaa5f26bceab",
+   "skill_md_sha256": "9cfe13b51a4215ff",
    "also_at": [],
    "variants": []
   },
@@ -5554,7 +5554,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9548,
-   "skill_md_sha256": "88a6206543491fdd",
+   "skill_md_sha256": "d9e62aad623c1b4c",
    "also_at": [],
    "variants": []
   },
@@ -5563,7 +5563,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 85602,
-   "skill_md_sha256": "1599dd7975704574",
+   "skill_md_sha256": "e147edadd4b2a741",
    "also_at": [],
    "variants": []
   },
@@ -5572,7 +5572,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7964,
-   "skill_md_sha256": "bc97b79ab7ef56a4",
+   "skill_md_sha256": "07723a8ef9f4091b",
    "also_at": [],
    "variants": []
   },
@@ -5581,7 +5581,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 20797,
-   "skill_md_sha256": "15755413293ea3a9",
+   "skill_md_sha256": "0b4aef9c3c70c70e",
    "also_at": [],
    "variants": []
   },
@@ -5590,7 +5590,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 35055,
-   "skill_md_sha256": "50b9be634b6c51cd",
+   "skill_md_sha256": "2884d78e8c0df9f3",
    "also_at": [],
    "variants": []
   },
@@ -5599,7 +5599,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 24589,
-   "skill_md_sha256": "c82e780d1a4c46f1",
+   "skill_md_sha256": "6016d876a97e45ee",
    "also_at": [],
    "variants": []
   },
@@ -5608,7 +5608,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 31756,
-   "skill_md_sha256": "e72722b06ca7ec8f",
+   "skill_md_sha256": "1691134234ce5cb5",
    "also_at": [],
    "variants": []
   },
@@ -5617,7 +5617,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12341,
-   "skill_md_sha256": "cf022f79ba256a50",
+   "skill_md_sha256": "be187002c71a2bb2",
    "also_at": [],
    "variants": []
   },
@@ -5626,7 +5626,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 81919,
-   "skill_md_sha256": "97fd0fd2b069b3d9",
+   "skill_md_sha256": "a82ff55b22b7f36e",
    "also_at": [
     {
      "source": "archive",
@@ -5642,7 +5642,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 14686,
-   "skill_md_sha256": "62c1ec09c8aec2c3",
+   "skill_md_sha256": "b8e506c8c29865f9",
    "also_at": [],
    "variants": []
   },
@@ -5651,7 +5651,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 26444,
-   "skill_md_sha256": "b9d75cf859d50f7d",
+   "skill_md_sha256": "8357ce4f60f19b03",
    "also_at": [],
    "variants": []
   },
@@ -5660,7 +5660,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 67004,
-   "skill_md_sha256": "f6bedec3d0ca4cb5",
+   "skill_md_sha256": "3c00f4e3b3d8dd87",
    "also_at": [],
    "variants": []
   },
@@ -5669,7 +5669,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 13652,
-   "skill_md_sha256": "bab87222f0af7ff3",
+   "skill_md_sha256": "3ca6f0ace85ee82c",
    "also_at": [],
    "variants": []
   },
@@ -5678,7 +5678,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 10896,
-   "skill_md_sha256": "e0a4ef5ab4b5c840",
+   "skill_md_sha256": "8df727dfc5a3a92f",
    "also_at": [],
    "variants": []
   },
@@ -5687,7 +5687,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 11991,
-   "skill_md_sha256": "5455351ca51971fc",
+   "skill_md_sha256": "d1149d9fe3760e5f",
    "also_at": [],
    "variants": []
   },
@@ -5696,7 +5696,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4388,
-   "skill_md_sha256": "89ad077fedad6b16",
+   "skill_md_sha256": "64b89fd744da9593",
    "also_at": [],
    "variants": []
   },
@@ -5705,7 +5705,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6672,
-   "skill_md_sha256": "51a8fe39358aec93",
+   "skill_md_sha256": "8dfa3bf10d3a710f",
    "also_at": [],
    "variants": []
   },
@@ -5714,7 +5714,7 @@
    "source": "hana-home",
    "files": 15,
    "bytes": 60708,
-   "skill_md_sha256": "c366110ec666de41",
+   "skill_md_sha256": "3452d7901eb65650",
    "also_at": [],
    "variants": []
   },
@@ -5723,7 +5723,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 13791,
-   "skill_md_sha256": "85e25ed71c29e5d9",
+   "skill_md_sha256": "1e4714fe1e974e69",
    "also_at": [],
    "variants": []
   },
@@ -5732,7 +5732,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 15644,
-   "skill_md_sha256": "60f530497b9fe93c",
+   "skill_md_sha256": "eeb3a7b053f05049",
    "also_at": [],
    "variants": []
   },
@@ -5741,7 +5741,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 17024,
-   "skill_md_sha256": "4ae18666d4eb9317",
+   "skill_md_sha256": "7535683c932854cc",
    "also_at": [],
    "variants": []
   },
@@ -5750,7 +5750,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 22616,
-   "skill_md_sha256": "66cf204218a83bd3",
+   "skill_md_sha256": "759ac11079255b24",
    "also_at": [],
    "variants": []
   },
@@ -5759,7 +5759,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 23495,
-   "skill_md_sha256": "d9ac48f12bc01f1a",
+   "skill_md_sha256": "b163e40cc0465d14",
    "also_at": [],
    "variants": []
   },
@@ -5768,7 +5768,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 17576,
-   "skill_md_sha256": "4f7b5433bf3562b6",
+   "skill_md_sha256": "432283c0dce09f7d",
    "also_at": [],
    "variants": []
   },
@@ -5777,7 +5777,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 30472,
-   "skill_md_sha256": "d1eb5bb9f078cfe8",
+   "skill_md_sha256": "093748b988bc223a",
    "also_at": [],
    "variants": []
   },
@@ -5786,7 +5786,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 27915,
-   "skill_md_sha256": "db15c2d0cb0be7e8",
+   "skill_md_sha256": "ea8e96f3fec7b32e",
    "also_at": [],
    "variants": []
   },
@@ -5795,7 +5795,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 14318,
-   "skill_md_sha256": "045368e986455d8b",
+   "skill_md_sha256": "51b397a350884fa7",
    "also_at": [],
    "variants": []
   },
@@ -5804,7 +5804,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 22871,
-   "skill_md_sha256": "6f7914059b5dc61f",
+   "skill_md_sha256": "89752d2541b4b2b7",
    "also_at": [],
    "variants": []
   },
@@ -5813,7 +5813,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 19190,
-   "skill_md_sha256": "756908eb1efb3e9d",
+   "skill_md_sha256": "fbda5abc06c2b2ee",
    "also_at": [],
    "variants": []
   },
@@ -5822,7 +5822,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9892,
-   "skill_md_sha256": "2c364199a72a6f96",
+   "skill_md_sha256": "846951c46275f6b2",
    "also_at": [],
    "variants": []
   },
@@ -5831,7 +5831,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 26972,
-   "skill_md_sha256": "7a9446a829d3cea5",
+   "skill_md_sha256": "bfcc0e5bb81d4b58",
    "also_at": [],
    "variants": []
   },
@@ -5840,7 +5840,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 21547,
-   "skill_md_sha256": "fb9240dae3e70897",
+   "skill_md_sha256": "0929721402d801aa",
    "also_at": [],
    "variants": []
   },
@@ -5849,7 +5849,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12552,
-   "skill_md_sha256": "3173b531bcb437e6",
+   "skill_md_sha256": "84229404cbef5165",
    "also_at": [],
    "variants": []
   },
@@ -5858,7 +5858,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 97981,
-   "skill_md_sha256": "6195d67605314666",
+   "skill_md_sha256": "4e0c5e3c83c3a1e8",
    "also_at": [],
    "variants": []
   },
@@ -5867,7 +5867,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 38836,
-   "skill_md_sha256": "ea98911679693aab",
+   "skill_md_sha256": "ae033cee88cc04e6",
    "also_at": [],
    "variants": []
   },
@@ -5876,7 +5876,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 10892,
-   "skill_md_sha256": "2bc283446027704d",
+   "skill_md_sha256": "5b996ee279ae1f58",
    "also_at": [],
    "variants": []
   },
@@ -5885,7 +5885,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6762,
-   "skill_md_sha256": "f69710eaa88f2816",
+   "skill_md_sha256": "dc722fcad299f77c",
    "also_at": [],
    "variants": []
   },
@@ -5894,7 +5894,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 569145,
-   "skill_md_sha256": "ccc4ed400f92572b",
+   "skill_md_sha256": "01b7c099b4185f73",
    "also_at": [],
    "variants": []
   },
@@ -5903,7 +5903,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 532052,
-   "skill_md_sha256": "08e16d5ac6eb0d9d",
+   "skill_md_sha256": "396e3d15f06b0e7a",
    "also_at": [],
    "variants": []
   },
@@ -5912,7 +5912,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7518,
-   "skill_md_sha256": "dd30b14565970461",
+   "skill_md_sha256": "281e1c89d2c96d59",
    "also_at": [],
    "variants": []
   },
@@ -5921,7 +5921,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6161,
-   "skill_md_sha256": "a1d440eb8b526040",
+   "skill_md_sha256": "0d3d5087e17f01f0",
    "also_at": [],
    "variants": []
   },
@@ -5930,7 +5930,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6306,
-   "skill_md_sha256": "60375945b3796455",
+   "skill_md_sha256": "63735ced44be274f",
    "also_at": [],
    "variants": []
   },
@@ -5939,7 +5939,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5799,
-   "skill_md_sha256": "375a1e5260cb44b7",
+   "skill_md_sha256": "5c24fd1181138cfe",
    "also_at": [],
    "variants": []
   },
@@ -5948,7 +5948,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 25941,
-   "skill_md_sha256": "ae68cb5ccec8fcd6",
+   "skill_md_sha256": "a1d195ba04a1bc0f",
    "also_at": [],
    "variants": []
   },
@@ -5957,7 +5957,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 29729,
-   "skill_md_sha256": "a6fd8bfeb734bfa4",
+   "skill_md_sha256": "35dddc3695e0efa6",
    "also_at": [],
    "variants": []
   },
@@ -5966,7 +5966,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5293,
-   "skill_md_sha256": "d207d730aa634edf",
+   "skill_md_sha256": "216538c1a6c96ca6",
    "also_at": [],
    "variants": []
   },
@@ -5975,7 +5975,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5733,
-   "skill_md_sha256": "5936e65bf0d1b869",
+   "skill_md_sha256": "361796fd35a3159e",
    "also_at": [],
    "variants": []
   },
@@ -5984,7 +5984,7 @@
    "source": "hana-home",
    "files": 24,
    "bytes": 116365,
-   "skill_md_sha256": "d74b5786176ef764",
+   "skill_md_sha256": "4a4bfadc64620436",
    "also_at": [],
    "variants": []
   },
@@ -6002,7 +6002,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 14512,
-   "skill_md_sha256": "88c0d0cd25fae4dc",
+   "skill_md_sha256": "2aa1440a96e3fbfa",
    "also_at": [],
    "variants": []
   },
@@ -6011,7 +6011,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 24209,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "06dba32ae10fdb87",
    "also_at": [],
    "variants": []
   },
@@ -6020,7 +6020,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13517,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "db5b6ff9092017ab",
    "also_at": [],
    "variants": []
   },
@@ -6029,7 +6029,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 12247,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "27716aa29ebc98e0",
    "also_at": [],
    "variants": []
   },
@@ -6038,7 +6038,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4744,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4ac9c35e14140129",
    "also_at": [],
    "variants": []
   },
@@ -6047,7 +6047,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11167,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0ed7415ef4cca70d",
    "also_at": [],
    "variants": []
   },
@@ -6056,7 +6056,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 40652,
-   "skill_md_sha256": "b6ae1ec366071c8a",
+   "skill_md_sha256": "30941f79a252991e",
    "also_at": [],
    "variants": []
   },
@@ -6065,7 +6065,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 12518,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "536f90efa4d056fe",
    "also_at": [],
    "variants": []
   },
@@ -6074,7 +6074,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7672,
-   "skill_md_sha256": "61c4003dd0cb9b0d",
+   "skill_md_sha256": "09478841cc99ec24",
    "also_at": [],
    "variants": []
   },
@@ -6083,7 +6083,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6739,
-   "skill_md_sha256": "162a1e23cb24f61d",
+   "skill_md_sha256": "2993c45ffbd632e7",
    "also_at": [],
    "variants": []
   },
@@ -6092,7 +6092,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6489,
-   "skill_md_sha256": "ab255092d3adbc12",
+   "skill_md_sha256": "27b25ee9b5a4e432",
    "also_at": [],
    "variants": []
   },
@@ -6101,7 +6101,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3725,
-   "skill_md_sha256": "cd4dfee12c558b6e",
+   "skill_md_sha256": "693000fe6eae37e3",
    "also_at": [],
    "variants": []
   },
@@ -6119,7 +6119,7 @@
    "source": "hana-home",
    "files": 12,
    "bytes": 104446,
-   "skill_md_sha256": "54b15fbf9e5ea4ed",
+   "skill_md_sha256": "60dd18f91500f31c",
    "also_at": [],
    "variants": []
   },
@@ -6128,7 +6128,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 29189,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4fd8d834d6300064",
    "also_at": [],
    "variants": []
   },
@@ -6137,7 +6137,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 50615,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d15c5f2607fc96c2",
    "also_at": [],
    "variants": []
   },
@@ -6146,7 +6146,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5292,
-   "skill_md_sha256": "8089025b08c318e4",
+   "skill_md_sha256": "b3fe5ceb0dcb2d2b",
    "also_at": [],
    "variants": []
   },
@@ -6155,7 +6155,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8850,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0bec62e91b3698d3",
    "also_at": [],
    "variants": []
   },
@@ -6164,7 +6164,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 33946,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "eeb7c170eb8e547b",
    "also_at": [],
    "variants": []
   },
@@ -6173,7 +6173,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 17488,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d80c47ed3cda083f",
    "also_at": [],
    "variants": []
   },
@@ -6182,7 +6182,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 51823,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "dde98a935bea2f49",
    "also_at": [],
    "variants": []
   },
@@ -6191,7 +6191,7 @@
    "source": "awesome-copilot",
    "files": 35,
    "bytes": 92636,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "24bc7b6bcb6da8bd",
    "also_at": [],
    "variants": []
   },
@@ -6200,7 +6200,7 @@
    "source": "awesome-copilot",
    "files": 32,
    "bytes": 87212,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "96d7934dcce5f039",
    "also_at": [],
    "variants": []
   },
@@ -6209,7 +6209,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10897,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e4ac56da9b7bfea6",
    "also_at": [],
    "variants": []
   },
@@ -6218,7 +6218,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9669,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "31f32b56986b60ec",
    "also_at": [],
    "variants": []
   },
@@ -6227,7 +6227,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2685,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9462c7d627ab958a",
    "also_at": [],
    "variants": []
   },
@@ -6236,7 +6236,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6096,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "8bfd83efc42a70cd",
    "also_at": [],
    "variants": []
   },
@@ -6245,7 +6245,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 650,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ed10ea649ed942b2",
    "also_at": [],
    "variants": []
   },
@@ -6254,7 +6254,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 681,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1496280e250b5b79",
    "also_at": [],
    "variants": []
   },
@@ -6263,7 +6263,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 877,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "79dbb1a49fc5a650",
    "also_at": [],
    "variants": []
   },
@@ -6272,7 +6272,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 79506,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "39bd4171c0888622",
    "also_at": [],
    "variants": []
   },
@@ -6281,7 +6281,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12519,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "51e1f7f296670623",
    "also_at": [],
    "variants": []
   },
@@ -6290,7 +6290,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 139830,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e081eeac6ce4a2d2",
    "also_at": [],
    "variants": []
   },
@@ -6299,7 +6299,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6181,
-   "skill_md_sha256": "36aa123dfad0a41e",
+   "skill_md_sha256": "c0b8a51341390b27",
    "also_at": [],
    "variants": []
   },
@@ -6317,7 +6317,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 1563,
-   "skill_md_sha256": "c6f2a725c12d1f24",
+   "skill_md_sha256": "83f4757f0ce10b77",
    "also_at": [],
    "variants": []
   },
@@ -6326,7 +6326,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2800,
-   "skill_md_sha256": "2841d63b61c8e55f",
+   "skill_md_sha256": "47da78da38d4e44b",
    "also_at": [],
    "variants": []
   },
@@ -6335,7 +6335,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7439,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5c2f68120440692a",
    "also_at": [],
    "variants": []
   },
@@ -6344,7 +6344,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11758,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b4ec22dd792d3934",
    "also_at": [],
    "variants": []
   },
@@ -6353,7 +6353,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7190,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2418cc29dd18c223",
    "also_at": [],
    "variants": []
   },
@@ -6362,7 +6362,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5558,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5c94805ea59a8275",
    "also_at": [],
    "variants": []
   },
@@ -6371,7 +6371,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11348,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "bf6268e3d7544653",
    "also_at": [],
    "variants": []
   },
@@ -6380,7 +6380,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10504,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3901de5f09fff6a2",
    "also_at": [],
    "variants": []
   },
@@ -6389,7 +6389,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 11727,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0151c2ebaed4d6fd",
    "also_at": [],
    "variants": []
   },
@@ -6398,7 +6398,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 394070,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a94fb4adfda1a413",
    "also_at": [],
    "variants": []
   },
@@ -6407,7 +6407,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14436,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6297fd58c421beed",
    "also_at": [],
    "variants": []
   },
@@ -6416,7 +6416,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6383,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0b7764050e18c825",
    "also_at": [],
    "variants": []
   },
@@ -6425,7 +6425,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 28508,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0730f587a3130653",
    "also_at": [],
    "variants": []
   },
@@ -6434,7 +6434,7 @@
    "source": "archive",
    "files": 120,
    "bytes": 775196,
-   "skill_md_sha256": "a3850e85b85b0f07",
+   "skill_md_sha256": "f26d8f2d3ddf570a",
    "also_at": [],
    "variants": []
   },
@@ -6443,7 +6443,7 @@
    "source": "hana-home",
    "files": 120,
    "bytes": 798188,
-   "skill_md_sha256": "eba8bf1e6e7c8798",
+   "skill_md_sha256": "46132d05850600d1",
    "also_at": [],
    "variants": []
   },
@@ -6506,7 +6506,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10671,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ace61249f71fdb39",
    "also_at": [],
    "variants": []
   },
@@ -6515,7 +6515,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6973,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6e4284cff8db03f1",
    "also_at": [],
    "variants": []
   },
@@ -6524,7 +6524,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 27861,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1c5dfa5d5c9b0a84",
    "also_at": [],
    "variants": []
   },
@@ -6533,7 +6533,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4924,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9f385d36d5341c16",
    "also_at": [],
    "variants": []
   },
@@ -6542,7 +6542,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4307,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6772e6f0fcc7110d",
    "also_at": [],
    "variants": []
   },
@@ -6551,7 +6551,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7188,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b7edf35b33931d15",
    "also_at": [],
    "variants": []
   },
@@ -6569,7 +6569,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 15850,
-   "skill_md_sha256": "40c6f84ac92a1c95",
+   "skill_md_sha256": "04d69604ba01ba61",
    "also_at": [],
    "variants": []
   },
@@ -6578,7 +6578,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 53955,
-   "skill_md_sha256": "abc82ef790f6d715",
+   "skill_md_sha256": "ff79605c74d443c2",
    "also_at": [],
    "variants": []
   },
@@ -6587,7 +6587,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 76588,
-   "skill_md_sha256": "20e125187e36ff7d",
+   "skill_md_sha256": "2af202c0edbb73bb",
    "also_at": [],
    "variants": []
   },
@@ -6596,7 +6596,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3485,
-   "skill_md_sha256": "28e0d2a890ca40a8",
+   "skill_md_sha256": "7a58fa6d4f10162a",
    "also_at": [],
    "variants": []
   },
@@ -6605,7 +6605,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10879,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1563be31e5dd0568",
    "also_at": [],
    "variants": []
   },
@@ -6639,7 +6639,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 19149,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0897f9b79c4aaa48",
    "also_at": [],
    "variants": []
   },
@@ -6648,7 +6648,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 15730,
-   "skill_md_sha256": "5a45236e059d1fe6",
+   "skill_md_sha256": "842bc4685b1520cc",
    "also_at": [],
    "variants": []
   },
@@ -6666,7 +6666,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 26106,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0f970c26b1c167f3",
    "also_at": [],
    "variants": []
   },
@@ -6675,7 +6675,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1126,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3778add8809c5aac",
    "also_at": [],
    "variants": []
   },
@@ -6684,7 +6684,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 7839,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "51b16bbdf7271198",
    "also_at": [],
    "variants": []
   },
@@ -6693,7 +6693,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 63216,
-   "skill_md_sha256": "fc9e124a1b8a54c3",
+   "skill_md_sha256": "d844f23b182018ea",
    "also_at": [],
    "variants": []
   },
@@ -6702,7 +6702,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 11983,
-   "skill_md_sha256": "ae7ff6eef6bc0247",
+   "skill_md_sha256": "943a787d75016b60",
    "also_at": [],
    "variants": []
   },
@@ -6711,7 +6711,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3113,
-   "skill_md_sha256": "de0236acefb38c4f",
+   "skill_md_sha256": "37e9f6228397e14a",
    "also_at": [],
    "variants": []
   },
@@ -6720,7 +6720,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 8849,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d12cecc1c39ef7fb",
    "also_at": [],
    "variants": []
   },
@@ -6729,7 +6729,7 @@
    "source": "awesome-copilot",
    "files": 11,
    "bytes": 148514,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a936499b350cc292",
    "also_at": [],
    "variants": []
   },
@@ -6738,7 +6738,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3015,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "eac9386970303787",
    "also_at": [],
    "variants": []
   },
@@ -6747,7 +6747,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3097,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "31afa639420a3434",
    "also_at": [],
    "variants": []
   },
@@ -6756,7 +6756,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5514,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "811cc59e1b1f4214",
    "also_at": [],
    "variants": []
   },
@@ -6765,7 +6765,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 8024,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5264e89c01d4e02f",
    "also_at": [],
    "variants": []
   },
@@ -6774,7 +6774,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 16294,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5323301ea670baa9",
    "also_at": [],
    "variants": []
   },
@@ -6783,7 +6783,7 @@
    "source": "awesome-copilot",
    "files": 9,
    "bytes": 25988,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6dee402516b353fe",
    "also_at": [],
    "variants": []
   },
@@ -6792,7 +6792,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 12015,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3af84e9019065cd9",
    "also_at": [],
    "variants": []
   },
@@ -6801,7 +6801,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1937,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1a6722e67b24970d",
    "also_at": [],
    "variants": []
   },
@@ -6810,7 +6810,7 @@
    "source": "awesome-copilot",
    "files": 31,
    "bytes": 788171,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2b6f0e36e5427d81",
    "also_at": [],
    "variants": []
   },
@@ -6819,7 +6819,7 @@
    "source": "awesome-copilot",
    "files": 7,
    "bytes": 30212,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "16aa261f5e2d44a3",
    "also_at": [],
    "variants": []
   },
@@ -6828,7 +6828,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5086,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a7ba8792ac02ac3e",
    "also_at": [],
    "variants": []
   },
@@ -6837,7 +6837,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9374,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "93c9cd356b4c28b0",
    "also_at": [],
    "variants": []
   },
@@ -6846,7 +6846,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15641,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5bd225b43ce82a86",
    "also_at": [],
    "variants": []
   },
@@ -6864,7 +6864,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9013,
-   "skill_md_sha256": "cbaf52de541937c3",
+   "skill_md_sha256": "f70cd469d87211fe",
    "also_at": [],
    "variants": []
   },
@@ -6882,7 +6882,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 20324,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "786b14c055e6182e",
    "also_at": [],
    "variants": []
   },
@@ -6891,7 +6891,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 10736,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a9c167eeafa799ac",
    "also_at": [],
    "variants": []
   },
@@ -6909,7 +6909,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 10929,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f4bdb6d5b817c19b",
    "also_at": [],
    "variants": []
   },
@@ -6918,7 +6918,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 10441,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1578a05b72d487c3",
    "also_at": [],
    "variants": []
   },
@@ -6927,7 +6927,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 17488,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "948b578f25740476",
    "also_at": [],
    "variants": []
   },
@@ -6936,7 +6936,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 16753,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "688905b5520f59b3",
    "also_at": [],
    "variants": []
   },
@@ -6945,7 +6945,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 17303,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5d2a1220ef18d534",
    "also_at": [],
    "variants": []
   },
@@ -6954,7 +6954,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 8926,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c876a43c2aaaac67",
    "also_at": [],
    "variants": []
   },
@@ -6963,7 +6963,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 25379,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f953aa23d213b4a7",
    "also_at": [],
    "variants": []
   },
@@ -6972,7 +6972,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 13148,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cbbf1227b3f46f9b",
    "also_at": [],
    "variants": []
   },
@@ -6981,7 +6981,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3167,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c3eac6a63114127e",
    "also_at": [],
    "variants": []
   },
@@ -6990,7 +6990,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2914,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "571094038e74bd3d",
    "also_at": [],
    "variants": []
   },
@@ -6999,7 +6999,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3714,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "17e189c01c6f8d84",
    "also_at": [],
    "variants": []
   },
@@ -7017,7 +7017,7 @@
    "source": "hana-home",
    "files": 7,
    "bytes": 34054,
-   "skill_md_sha256": "2a88afbc63369aef",
+   "skill_md_sha256": "c9239805cff9834f",
    "also_at": [],
    "variants": []
   },
@@ -7026,7 +7026,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 16843,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "58a38edd230cdcdd",
    "also_at": [],
    "variants": []
   },
@@ -7035,7 +7035,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4430,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "445cc1f9afff9cb7",
    "also_at": [],
    "variants": []
   },
@@ -7044,7 +7044,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2289,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "93741df0042a15c0",
    "also_at": [],
    "variants": []
   },
@@ -7062,7 +7062,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 1704,
-   "skill_md_sha256": "a8d962564ef35aaa",
+   "skill_md_sha256": "661dd62e3c2c7912",
    "also_at": [],
    "variants": []
   },
@@ -7071,7 +7071,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6530,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5048a392120b00f8",
    "also_at": [],
    "variants": []
   },
@@ -7080,7 +7080,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 882,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9397a72a1af17c5e",
    "also_at": [],
    "variants": []
   },
@@ -7089,7 +7089,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 26731,
-   "skill_md_sha256": "a6f6fb88bf1afd19",
+   "skill_md_sha256": "d255140fb77d8ae2",
    "also_at": [],
    "variants": []
   },
@@ -7098,7 +7098,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 3691,
-   "skill_md_sha256": "96ad12d2dd47c550",
+   "skill_md_sha256": "2b18f8dfd8d439c2",
    "also_at": [],
    "variants": []
   },
@@ -7107,7 +7107,7 @@
    "source": "awesome-copilot",
    "files": 22,
    "bytes": 43763,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "048aeb0422593d9c",
    "also_at": [],
    "variants": []
   },
@@ -7116,7 +7116,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6676,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1b5e89152b3c3201",
    "also_at": [],
    "variants": []
   },
@@ -7134,7 +7134,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7020,
-   "skill_md_sha256": "b36dd334cafdb824",
+   "skill_md_sha256": "600a015702a4c849",
    "also_at": [],
    "variants": []
   },
@@ -7143,7 +7143,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 37956,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "54fd45fbb68e01be",
    "also_at": [],
    "variants": []
   },
@@ -7152,7 +7152,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4059,
-   "skill_md_sha256": "f8854209aa03c326",
+   "skill_md_sha256": "4e0b46ce491a2693",
    "also_at": [],
    "variants": []
   },
@@ -7161,7 +7161,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8881,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9d2cc68ff4cfaf92",
    "also_at": [],
    "variants": []
   },
@@ -7170,7 +7170,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2560,
-   "skill_md_sha256": "e2189f55ce9f1bce",
+   "skill_md_sha256": "fd8b85726531354f",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7186,7 +7186,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 10764,
-   "skill_md_sha256": "473adb0063dd0210",
+   "skill_md_sha256": "f6631df729ec16c3",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7202,7 +7202,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 19916,
-   "skill_md_sha256": "c1bfb4c5116772b9",
+   "skill_md_sha256": "85c4d64a9d6861ca",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7218,7 +7218,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6235,
-   "skill_md_sha256": "583fad35c5266585",
+   "skill_md_sha256": "f2348ab7587197f9",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7234,7 +7234,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7151,
-   "skill_md_sha256": "324258c73327e1a2",
+   "skill_md_sha256": "bc5425f266011fc5",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7250,7 +7250,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5686,
-   "skill_md_sha256": "39129f1bab7fb506",
+   "skill_md_sha256": "3f77690d00b6cdb7",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7266,7 +7266,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4559,
-   "skill_md_sha256": "91883aab8c90e3e5",
+   "skill_md_sha256": "2b0b07ad67908014",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7282,7 +7282,7 @@
    "source": "hana-home",
    "files": 31,
    "bytes": 310966,
-   "skill_md_sha256": "4e0c3514f5874b31",
+   "skill_md_sha256": "f5655a9c2b78f4af",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7298,7 +7298,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 770,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "95b48ed4b137777d",
    "also_at": [],
    "variants": []
   },
@@ -7307,7 +7307,7 @@
    "source": "awesome-copilot",
    "files": 16,
    "bytes": 62686,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "54a4c6b3a31797c3",
    "also_at": [],
    "variants": []
   },
@@ -7316,7 +7316,7 @@
    "source": "awesome-copilot",
    "files": 5,
    "bytes": 27661,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6618e636ac83c50a",
    "also_at": [],
    "variants": []
   },
@@ -7325,7 +7325,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7681,
-   "skill_md_sha256": "b6fa45c46baa6840",
+   "skill_md_sha256": "d590e3e44719f8b3",
    "also_at": [],
    "variants": []
   },
@@ -7334,7 +7334,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17116,
-   "skill_md_sha256": "12b88c2c00891c11",
+   "skill_md_sha256": "9ed9fb26368434f0",
    "also_at": [],
    "variants": []
   },
@@ -7343,7 +7343,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 38844,
-   "skill_md_sha256": "fe6bb520aece28d6",
+   "skill_md_sha256": "163d8e41e110a3c8",
    "also_at": [],
    "variants": []
   },
@@ -7352,7 +7352,7 @@
    "source": "hana-home",
    "files": 21,
    "bytes": 221683,
-   "skill_md_sha256": "a3cf7f2e5a61e18e",
+   "skill_md_sha256": "d0da18001e9c767c",
    "also_at": [],
    "variants": []
   },
@@ -7361,7 +7361,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 52814,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "528bebc52170ded3",
    "also_at": [],
    "variants": []
   },
@@ -7370,7 +7370,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10361,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a430c45fba6dac39",
    "also_at": [],
    "variants": []
   },
@@ -7379,7 +7379,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 19538,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c5f936c3e8a5b088",
    "also_at": [],
    "variants": []
   },
@@ -7388,7 +7388,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14824,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "32a5f6c9be171bfb",
    "also_at": [],
    "variants": []
   },
@@ -7397,7 +7397,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6193,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "92151e328fbccab6",
    "also_at": [],
    "variants": []
   },
@@ -7406,7 +7406,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12902,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7d60ebdec91be10f",
    "also_at": [],
    "variants": []
   },
@@ -7415,7 +7415,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6372,
-   "skill_md_sha256": "318102848701adf2",
+   "skill_md_sha256": "34d3400bf080f60b",
    "also_at": [],
    "variants": []
   },
@@ -7424,7 +7424,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7338,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1424428af68ba207",
    "also_at": [],
    "variants": []
   },
@@ -7433,7 +7433,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9866,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cbc52d34e7f41a12",
    "also_at": [],
    "variants": []
   },
@@ -7442,7 +7442,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7055,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "588eccf48f0ec2c8",
    "also_at": [],
    "variants": []
   },
@@ -7451,7 +7451,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 9405,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "efbad94eaadd3b42",
    "also_at": [],
    "variants": []
   },
@@ -7460,7 +7460,7 @@
    "source": "archive",
    "files": 1,
    "bytes": 3652,
-   "skill_md_sha256": "0cee94d9c29469c6",
+   "skill_md_sha256": "fa161f26df16103a",
    "also_at": [],
    "variants": []
   },
@@ -7469,7 +7469,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2762,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e0c48d45b172678f",
    "also_at": [],
    "variants": []
   },
@@ -7487,7 +7487,7 @@
    "source": "awesome-copilot",
    "files": 17,
    "bytes": 78967,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "088ceb7537f4c5a5",
    "also_at": [],
    "variants": []
   },
@@ -7496,7 +7496,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13914,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6c09a43984b05b6a",
    "also_at": [],
    "variants": []
   },
@@ -7505,7 +7505,7 @@
    "source": "hana-home",
    "files": 26,
    "bytes": 286361,
-   "skill_md_sha256": "510b4f91e7bf13f4",
+   "skill_md_sha256": "f27fc9358afe0f0c",
    "also_at": [],
    "variants": []
   },
@@ -7514,7 +7514,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8067,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "36745737c09d0763",
    "also_at": [],
    "variants": []
   },
@@ -7523,7 +7523,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 47843,
-   "skill_md_sha256": "0621b3bec182dd07",
+   "skill_md_sha256": "fd0df24aac2d2b3b",
    "also_at": [],
    "variants": []
   },
@@ -7541,7 +7541,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 28779,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ebbaf8a49777e8be",
    "also_at": [],
    "variants": []
   },
@@ -7559,7 +7559,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 960938,
-   "skill_md_sha256": "d66c931e4b8884ee",
+   "skill_md_sha256": "b1a519d17543bb7d",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7575,7 +7575,7 @@
    "source": "hana-home",
    "files": 10,
    "bytes": 43250,
-   "skill_md_sha256": "f880d4df4844164c",
+   "skill_md_sha256": "b34f3cbbfcb551df",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7591,7 +7591,7 @@
    "source": "hana-home",
    "files": 11,
    "bytes": 1251704,
-   "skill_md_sha256": "fb177ffd2bb6e853",
+   "skill_md_sha256": "a526f277a8e10e89",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7607,7 +7607,7 @@
    "source": "hana-home",
    "files": 12,
    "bytes": 59245,
-   "skill_md_sha256": "890fb7db8e9d03d4",
+   "skill_md_sha256": "51123d1cb02a5835",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7623,7 +7623,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 7655,
-   "skill_md_sha256": "420539f7de082299",
+   "skill_md_sha256": "017368380074d042",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7639,7 +7639,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 36631,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "002392d88637b89e",
    "also_at": [],
    "variants": []
   },
@@ -7648,7 +7648,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 95700,
-   "skill_md_sha256": "c38b6daa19b7ffc5",
+   "skill_md_sha256": "b55affc39b35a659",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7664,7 +7664,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 31602,
-   "skill_md_sha256": "c75969c3820d1fc9",
+   "skill_md_sha256": "caa2ec9ae2ecd99f",
    "also_at": [
     {
      "source": "dsh-home",
@@ -7689,7 +7689,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 35814,
-   "skill_md_sha256": "6d56397789adfe91",
+   "skill_md_sha256": "ecb0eb6029f83647",
    "also_at": [],
    "variants": []
   },
@@ -7698,7 +7698,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 16058,
-   "skill_md_sha256": "2f778ce483afbced",
+   "skill_md_sha256": "eb231100f05d2c42",
    "also_at": [],
    "variants": []
   },
@@ -7707,7 +7707,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 4322,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cf85400071b8b052",
    "also_at": [],
    "variants": []
   },
@@ -7716,7 +7716,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 20623,
-   "skill_md_sha256": "b3766c10d24385ab",
+   "skill_md_sha256": "f5c8edc782001e8e",
    "also_at": [
     {
      "source": "archive",
@@ -7732,7 +7732,7 @@
    "source": "hana-home",
    "files": 15,
    "bytes": 108748,
-   "skill_md_sha256": "962fe6fc9dc9e87f",
+   "skill_md_sha256": "2ab5b86ee78d1343",
    "also_at": [],
    "variants": []
   },
@@ -7741,7 +7741,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2417,
-   "skill_md_sha256": "1283674cbd08b5f4",
+   "skill_md_sha256": "68db235c315ad7ed",
    "also_at": [],
    "variants": []
   },
@@ -7750,7 +7750,7 @@
    "source": "hana-home",
    "files": 312,
    "bytes": 1918191,
-   "skill_md_sha256": "c186139752bb61d6",
+   "skill_md_sha256": "f9de402c0940ea8c",
    "also_at": [
     {
      "source": "hana-home",
@@ -7766,7 +7766,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 13239,
-   "skill_md_sha256": "ff12d80c233e4d56",
+   "skill_md_sha256": "7051834eb9fb2366",
    "also_at": [],
    "variants": []
   },
@@ -7775,7 +7775,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2196,
-   "skill_md_sha256": "b2e530053d67e542",
+   "skill_md_sha256": "acc66bbab32ad850",
    "also_at": [],
    "variants": []
   },
@@ -7784,7 +7784,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 50609,
-   "skill_md_sha256": "f32b174f243eb085",
+   "skill_md_sha256": "d792170a0b3d284c",
    "also_at": [],
    "variants": []
   },
@@ -7793,7 +7793,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 7954,
-   "skill_md_sha256": "7031544c39b6b310",
+   "skill_md_sha256": "6a739bf280e0797f",
    "also_at": [],
    "variants": []
   },
@@ -7802,7 +7802,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 10846,
-   "skill_md_sha256": "339e3ad316c7c2dc",
+   "skill_md_sha256": "721bfdcf65a649dc",
    "also_at": [],
    "variants": []
   },
@@ -7811,7 +7811,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 24259,
-   "skill_md_sha256": "cf83d4fe6571f25e",
+   "skill_md_sha256": "aff0c786c16c91e1",
    "also_at": [],
    "variants": []
   },
@@ -7820,7 +7820,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 23677,
-   "skill_md_sha256": "684e92e552c83fc0",
+   "skill_md_sha256": "8eaff20ee9ac088a",
    "also_at": [
     {
      "source": "hana-home",
@@ -7836,7 +7836,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 12953,
-   "skill_md_sha256": "24fc9deb687b9c45",
+   "skill_md_sha256": "73f4646e366624d0",
    "also_at": [],
    "variants": []
   },
@@ -7845,7 +7845,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 25536,
-   "skill_md_sha256": "5417cf62e5dd7b42",
+   "skill_md_sha256": "c56e02cc85151072",
    "also_at": [],
    "variants": []
   },
@@ -7854,7 +7854,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 8359,
-   "skill_md_sha256": "0f17c7668aa04079",
+   "skill_md_sha256": "abd82cd087022a9f",
    "also_at": [],
    "variants": []
   },
@@ -7863,7 +7863,7 @@
    "source": "hana-home",
    "files": 45,
    "bytes": 113550,
-   "skill_md_sha256": "a6eb3faf8fae735e",
+   "skill_md_sha256": "10c7b9920c69793a",
    "also_at": [],
    "variants": []
   },
@@ -7872,7 +7872,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 24839,
-   "skill_md_sha256": "6b04297c3b3f720e",
+   "skill_md_sha256": "00720b3d363f1eb2",
    "also_at": [],
    "variants": []
   },
@@ -7881,7 +7881,7 @@
    "source": "hana-home",
    "files": 16,
    "bytes": 62370,
-   "skill_md_sha256": "bb25a04fa5c6337a",
+   "skill_md_sha256": "40eca5b71b8de037",
    "also_at": [],
    "variants": []
   },
@@ -7890,7 +7890,7 @@
    "source": "hana-home",
    "files": 6,
    "bytes": 29233,
-   "skill_md_sha256": "adde6c386181b705",
+   "skill_md_sha256": "67decd82353e4b0d",
    "also_at": [],
    "variants": []
   },
@@ -7899,7 +7899,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 8881,
-   "skill_md_sha256": "8ba713da06b9780f",
+   "skill_md_sha256": "ccf69c1b85ac17c0",
    "also_at": [
     {
      "source": "hana-home",
@@ -7915,7 +7915,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 16954,
-   "skill_md_sha256": "69f4bc57f542d2c5",
+   "skill_md_sha256": "71b309b2cf7112fd",
    "also_at": [],
    "variants": []
   },
@@ -7924,7 +7924,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 17460,
-   "skill_md_sha256": "e618802852a27f60",
+   "skill_md_sha256": "60d1ddc74c5af980",
    "also_at": [],
    "variants": []
   },
@@ -7933,7 +7933,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 11953,
-   "skill_md_sha256": "3763c7cd2bd0bb14",
+   "skill_md_sha256": "b3bd5601d25a2940",
    "also_at": [],
    "variants": []
   },
@@ -7942,7 +7942,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 4195,
-   "skill_md_sha256": "7f9e39893b2de7c7",
+   "skill_md_sha256": "d65253177bb76212",
    "also_at": [],
    "variants": []
   },
@@ -7951,7 +7951,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 33744,
-   "skill_md_sha256": "cbdaf94874e7e04e",
+   "skill_md_sha256": "765211e3bc69f5f0",
    "also_at": [],
    "variants": []
   },
@@ -7960,7 +7960,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 1806,
-   "skill_md_sha256": "f6788370723ae8f7",
+   "skill_md_sha256": "a62553829be21291",
    "also_at": [],
    "variants": []
   },
@@ -7969,7 +7969,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 9245,
-   "skill_md_sha256": "305811f680b2cbcb",
+   "skill_md_sha256": "89d886aec47a2846",
    "also_at": [],
    "variants": []
   },
@@ -7978,7 +7978,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 11882,
-   "skill_md_sha256": "bcf668bd7fa20605",
+   "skill_md_sha256": "2bbfa3dfccea85ca",
    "also_at": [],
    "variants": []
   },
@@ -7987,7 +7987,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2284,
-   "skill_md_sha256": "be05a8b847d6ef15",
+   "skill_md_sha256": "4184935435017d18",
    "also_at": [],
    "variants": []
   },
@@ -7996,7 +7996,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 6376,
-   "skill_md_sha256": "bfd42c024658412b",
+   "skill_md_sha256": "c03197c08e052332",
    "also_at": [],
    "variants": []
   },
@@ -8005,7 +8005,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 37009,
-   "skill_md_sha256": "fc0492a85d11dae6",
+   "skill_md_sha256": "7c72ee9fb24e417b",
    "also_at": [],
    "variants": []
   },
@@ -8014,7 +8014,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 22802,
-   "skill_md_sha256": "141afee895d91b33",
+   "skill_md_sha256": "c623daef3212e30d",
    "also_at": [],
    "variants": []
   },
@@ -8023,7 +8023,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 1830,
-   "skill_md_sha256": "032e9b1e52ca2a92",
+   "skill_md_sha256": "17144819c75c0766",
    "also_at": [],
    "variants": []
   },
@@ -8032,7 +8032,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8170,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2b882d2e6ac0f541",
    "also_at": [],
    "variants": []
   },
@@ -8041,7 +8041,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7214,
-   "skill_md_sha256": "2c3680ee22eb376a",
+   "skill_md_sha256": "f7e08c2a2dbcfd69",
    "also_at": [],
    "variants": []
   },
@@ -8050,7 +8050,7 @@
    "source": "awesome-copilot",
    "files": 8,
    "bytes": 49071,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7ce623552822b436",
    "also_at": [],
    "variants": []
   },
@@ -8059,7 +8059,7 @@
    "source": "hana-home",
    "files": 75,
    "bytes": 1468386,
-   "skill_md_sha256": "e968cb84049d23b4",
+   "skill_md_sha256": "13bc7ef067a14c95",
    "also_at": [],
    "variants": []
   },
@@ -8068,7 +8068,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2580,
-   "skill_md_sha256": "f4e96ba7fb71db0a",
+   "skill_md_sha256": "60f3624925cda554",
    "also_at": [],
    "variants": []
   },
@@ -8077,7 +8077,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 10195,
-   "skill_md_sha256": "8c12316da8c3597c",
+   "skill_md_sha256": "b2ec92d772a2ba64",
    "also_at": [],
    "variants": []
   },
@@ -8086,7 +8086,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 16644,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c5d61f0aa670ae5a",
    "also_at": [],
    "variants": []
   },
@@ -8095,7 +8095,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4490,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "00adbbd1ab1f7e52",
    "also_at": [],
    "variants": []
   },
@@ -8104,7 +8104,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5346,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5051f2f104b1a0df",
    "also_at": [],
    "variants": []
   },
@@ -8140,7 +8140,7 @@
    "source": "awesome-copilot",
    "files": 38,
    "bytes": 592185,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "fb30a966269d38bc",
    "also_at": [],
    "variants": []
   },
@@ -8149,7 +8149,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2705,
-   "skill_md_sha256": "4370571e15b8ad88",
+   "skill_md_sha256": "d53aa96d37df1e27",
    "also_at": [],
    "variants": []
   },
@@ -8167,7 +8167,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 67764,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cab49bbddf84fbc0",
    "also_at": [],
    "variants": []
   },
@@ -8185,7 +8185,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4411,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f9fd64e6980ec201",
    "also_at": [],
    "variants": []
   },
@@ -8194,7 +8194,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 8435,
-   "skill_md_sha256": "98f743de378d0caa",
+   "skill_md_sha256": "4e442dd49fd1775e",
    "also_at": [],
    "variants": []
   },
@@ -8203,7 +8203,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 12351,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ce226849c8b0a28d",
    "also_at": [],
    "variants": []
   },
@@ -8230,7 +8230,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12179,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f150e859624fec42",
    "also_at": [],
    "variants": []
   },
@@ -8239,7 +8239,7 @@
    "source": "awesome-copilot",
    "files": 12,
    "bytes": 62159,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f4773b02825a7858",
    "also_at": [],
    "variants": []
   },
@@ -8248,7 +8248,7 @@
    "source": "awesome-copilot",
    "files": 16,
    "bytes": 81574,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ee611fc083e16ff4",
    "also_at": [],
    "variants": []
   },
@@ -8257,7 +8257,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 13739,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1bbce3437e58b111",
    "also_at": [],
    "variants": []
   },
@@ -8266,7 +8266,7 @@
    "source": "awesome-copilot",
    "files": 9,
    "bytes": 22642,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1e1fc2c56de58b83",
    "also_at": [],
    "variants": []
   },
@@ -8275,7 +8275,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8927,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3f359d49372c1635",
    "also_at": [],
    "variants": []
   },
@@ -8284,7 +8284,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5723,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9cb296c92e45ebdf",
    "also_at": [],
    "variants": []
   },
@@ -8293,7 +8293,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9255,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d87639dea8e0208e",
    "also_at": [],
    "variants": []
   },
@@ -8302,7 +8302,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9033,
-   "skill_md_sha256": "cf957794a987cbf2",
+   "skill_md_sha256": "21f1e754bab678ab",
    "also_at": [],
    "variants": []
   },
@@ -8311,7 +8311,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 19019,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "f09e45ab5e9df130",
    "also_at": [],
    "variants": []
   },
@@ -8320,7 +8320,7 @@
    "source": "hana-home",
    "files": 8,
    "bytes": 30488,
-   "skill_md_sha256": "0cc89c4e5ee07409",
+   "skill_md_sha256": "44decee1efcd916b",
    "also_at": [],
    "variants": []
   },
@@ -8329,7 +8329,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7176,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "68bf5e87b2f6a2c4",
    "also_at": [],
    "variants": []
   },
@@ -8338,7 +8338,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4216,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b37fb0e2c81e15ad",
    "also_at": [],
    "variants": []
   },
@@ -8347,7 +8347,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 18119,
-   "skill_md_sha256": "ce4b11c8f12ae554",
+   "skill_md_sha256": "e18f9393f38e61c3",
    "also_at": [],
    "variants": []
   },
@@ -8356,7 +8356,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4129,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5fc7a8560d1d540a",
    "also_at": [],
    "variants": []
   },
@@ -8365,7 +8365,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1086,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "67d3e02344661ba9",
    "also_at": [],
    "variants": []
   },
@@ -8374,7 +8374,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 3034,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5272f19e7c686390",
    "also_at": [],
    "variants": []
   },
@@ -8383,7 +8383,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 8848,
-   "skill_md_sha256": "9f6ac3c075e1ffb7",
+   "skill_md_sha256": "6aee075dddb6bb52",
    "also_at": [],
    "variants": []
   },
@@ -8392,7 +8392,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7940,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cc8ed3c9857b116d",
    "also_at": [],
    "variants": []
   },
@@ -8401,7 +8401,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7639,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "9bdff877d0d4797d",
    "also_at": [],
    "variants": []
   },
@@ -8410,7 +8410,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8096,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "52c541422d1a5667",
    "also_at": [],
    "variants": []
   },
@@ -8419,7 +8419,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 14083,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4fafcd790a0b6b3b",
    "also_at": [],
    "variants": []
   },
@@ -8428,7 +8428,7 @@
    "source": "hana-home",
    "files": 74,
    "bytes": 427572,
-   "skill_md_sha256": "16b2376df980d733",
+   "skill_md_sha256": "9777b1b7e85c2e01",
    "also_at": [],
    "variants": []
   },
@@ -8437,7 +8437,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 12202,
-   "skill_md_sha256": "4420daae60839eff",
+   "skill_md_sha256": "d938c87c31bd50df",
    "also_at": [],
    "variants": []
   },
@@ -8446,7 +8446,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 17652,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ca0b454b3f2125d3",
    "also_at": [],
    "variants": []
   },
@@ -8455,7 +8455,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 10638,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "579c731ea7a7c948",
    "also_at": [],
    "variants": []
   },
@@ -8464,7 +8464,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2285,
-   "skill_md_sha256": "5d672ef91f005fad",
+   "skill_md_sha256": "58ee5c88d25dc36f",
    "also_at": [],
    "variants": []
   },
@@ -8473,7 +8473,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2197,
-   "skill_md_sha256": "4291921b3032d107",
+   "skill_md_sha256": "bb843e4df3bbc22f",
    "also_at": [],
    "variants": []
   },
@@ -8482,7 +8482,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2386,
-   "skill_md_sha256": "5adbf66664cc40ed",
+   "skill_md_sha256": "654e02046c8e1645",
    "also_at": [],
    "variants": []
   },
@@ -8500,7 +8500,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3914,
-   "skill_md_sha256": "c3e55de131bd6722",
+   "skill_md_sha256": "5bf7f4b9fe5e41f7",
    "also_at": [],
    "variants": []
   },
@@ -8509,7 +8509,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4823,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b24b015e51c01407",
    "also_at": [],
    "variants": []
   },
@@ -8518,7 +8518,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9844,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a510e19ed3be672c",
    "also_at": [],
    "variants": []
   },
@@ -8527,7 +8527,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 16863,
-   "skill_md_sha256": "f85a912579954f5f",
+   "skill_md_sha256": "e119fb7aad0b4992",
    "also_at": [],
    "variants": []
   },
@@ -8536,7 +8536,7 @@
    "source": "awesome-copilot",
    "files": 6,
    "bytes": 48303,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b7efae1dd84de6f6",
    "also_at": [],
    "variants": []
   },
@@ -8545,7 +8545,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4506,
-   "skill_md_sha256": "3278bdb8af86944f",
+   "skill_md_sha256": "1c77a01d871bcfd7",
    "also_at": [],
    "variants": []
   },
@@ -8554,7 +8554,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 31016,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a7747ac0b60d33ec",
    "also_at": [],
    "variants": []
   },
@@ -8563,7 +8563,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 9623,
-   "skill_md_sha256": "c97ac6f437680e4a",
+   "skill_md_sha256": "bf0ba68f65effdf0",
    "also_at": [],
    "variants": []
   },
@@ -8581,7 +8581,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4699,
-   "skill_md_sha256": "7f1aa4532a6c1f2b",
+   "skill_md_sha256": "712b7229798559cb",
    "also_at": [],
    "variants": []
   },
@@ -8626,7 +8626,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3466,
-   "skill_md_sha256": "c02c0304fd216587",
+   "skill_md_sha256": "b17ba9f85f8ef6ac",
    "also_at": [],
    "variants": []
   },
@@ -8725,7 +8725,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 76468,
-   "skill_md_sha256": "8e76f89c6ca3f865",
+   "skill_md_sha256": "dd9ea1bd76706ab2",
    "also_at": [],
    "variants": []
   },
@@ -8743,7 +8743,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4578,
-   "skill_md_sha256": "c4853f1680cb6224",
+   "skill_md_sha256": "d8ddb29e8ca3f7b5",
    "also_at": [],
    "variants": []
   },
@@ -8752,7 +8752,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4234,
-   "skill_md_sha256": "84563b7e45b96e48",
+   "skill_md_sha256": "db8e20f6c1b21e5e",
    "also_at": [],
    "variants": []
   },
@@ -8770,7 +8770,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4409,
-   "skill_md_sha256": "2480caef1018e10e",
+   "skill_md_sha256": "8a90aa33dd425714",
    "also_at": [],
    "variants": []
   },
@@ -8824,7 +8824,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3808,
-   "skill_md_sha256": "4c55fbfbc1ec6d8d",
+   "skill_md_sha256": "d846f98a75f9ec64",
    "also_at": [],
    "variants": []
   },
@@ -8833,7 +8833,7 @@
    "source": "hana-home",
    "files": 13,
    "bytes": 82862,
-   "skill_md_sha256": "6f1eabb4062b3a8a",
+   "skill_md_sha256": "3c92dfc030c32fb7",
    "also_at": [],
    "variants": []
   },
@@ -8860,7 +8860,7 @@
    "source": "awesome-copilot",
    "files": 17,
    "bytes": 335008,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "cdd72b75b224b20f",
    "also_at": [],
    "variants": []
   },
@@ -8869,7 +8869,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1233,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c19df6b057fe600b",
    "also_at": [],
    "variants": []
   },
@@ -8878,7 +8878,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 12299,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "050f2dd8319fcdde",
    "also_at": [],
    "variants": []
   },
@@ -8887,7 +8887,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 1126340,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6f0613a2b3343f5f",
    "also_at": [],
    "variants": []
   },
@@ -8896,7 +8896,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6151,
-   "skill_md_sha256": "980a03606414e2ab",
+   "skill_md_sha256": "965f672fab07073f",
    "also_at": [],
    "variants": []
   },
@@ -8905,7 +8905,7 @@
    "source": "hana-home",
    "files": 4,
    "bytes": 57672,
-   "skill_md_sha256": "96134fe008b8b761",
+   "skill_md_sha256": "d0fb84c8f17c468a",
    "also_at": [],
    "variants": []
   },
@@ -8914,7 +8914,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 6947,
-   "skill_md_sha256": "7939c736bb1f3746",
+   "skill_md_sha256": "5c4374c00af4cfaa",
    "also_at": [],
    "variants": []
   },
@@ -8923,7 +8923,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 2078,
-   "skill_md_sha256": "e87416b3204f2b50",
+   "skill_md_sha256": "38befc47ee905916",
    "also_at": [],
    "variants": []
   },
@@ -8932,7 +8932,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 10759,
-   "skill_md_sha256": "6d8606991df33762",
+   "skill_md_sha256": "51594ba4d0729ed0",
    "also_at": [],
    "variants": []
   },
@@ -8950,7 +8950,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5122,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "ac5dc3cdaec786c9",
    "also_at": [],
    "variants": []
   },
@@ -8959,7 +8959,7 @@
    "source": "hana-home",
    "files": 3,
    "bytes": 20677,
-   "skill_md_sha256": "7bdbabedc226625e",
+   "skill_md_sha256": "ebda0b3f6ddd1cf9",
    "also_at": [],
    "variants": []
   },
@@ -8968,7 +8968,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 13787,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e8274b245cb6e2ed",
    "also_at": [],
    "variants": []
   },
@@ -8977,7 +8977,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 18641,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "1dc744a4cbed4d4b",
    "also_at": [],
    "variants": []
   },
@@ -8986,7 +8986,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 9157,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "882751e73fb23048",
    "also_at": [],
    "variants": []
   },
@@ -8995,7 +8995,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2946,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a25c02160da90770",
    "also_at": [],
    "variants": []
   },
@@ -9004,7 +9004,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4050,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b48f961f80c931a0",
    "also_at": [],
    "variants": []
   },
@@ -9013,7 +9013,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 7485,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b496e7967ad7d88e",
    "also_at": [],
    "variants": []
   },
@@ -9031,7 +9031,7 @@
    "source": "hana-home",
    "files": 125,
    "bytes": 5354687,
-   "skill_md_sha256": "cd76b9862a60bd6f",
+   "skill_md_sha256": "e5b178e9f215f502",
    "also_at": [
     {
      "source": "archive",
@@ -9074,7 +9074,7 @@
    "source": "awesome-copilot",
    "files": 2,
    "bytes": 8925,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4239e4c27c148bf4",
    "also_at": [],
    "variants": []
   },
@@ -9083,7 +9083,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2279,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b8ca2755d0ae9b57",
    "also_at": [],
    "variants": []
   },
@@ -9092,7 +9092,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6382,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "08f62222ba518b54",
    "also_at": [],
    "variants": []
   },
@@ -9101,7 +9101,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8420,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "7377a6b500b054bf",
    "also_at": [],
    "variants": []
   },
@@ -9110,7 +9110,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 2679,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "0871e50e9f5bcb1e",
    "also_at": [],
    "variants": []
   },
@@ -9119,7 +9119,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5605,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "2d6df53ebd1d50e5",
    "also_at": [],
    "variants": []
   },
@@ -9128,7 +9128,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 6936,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "6a51da36588cdfad",
    "also_at": [],
    "variants": []
   },
@@ -9137,7 +9137,7 @@
    "source": "hana-home",
    "files": 9,
    "bytes": 48047,
-   "skill_md_sha256": "6c6ea53d631db04b",
+   "skill_md_sha256": "5c91f90727734e33",
    "also_at": [],
    "variants": []
   },
@@ -9171,7 +9171,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5568,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4d51d06ae4e31b4d",
    "also_at": [],
    "variants": []
   },
@@ -9180,7 +9180,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5630,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b591aabb62aa9876",
    "also_at": [],
    "variants": []
   },
@@ -9189,7 +9189,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 21261,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "c9568ce0fd8c7afb",
    "also_at": [],
    "variants": []
   },
@@ -9198,7 +9198,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 4154,
-   "skill_md_sha256": "8e8cd60b6f00c5ca",
+   "skill_md_sha256": "dcd3e64c0f52b4d9",
    "also_at": [],
    "variants": []
   },
@@ -9207,7 +9207,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8218,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "13138bebda37fea1",
    "also_at": [],
    "variants": []
   },
@@ -9225,7 +9225,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 11295,
-   "skill_md_sha256": "9428ac17704050ac",
+   "skill_md_sha256": "1100d2d89b6b44b1",
    "also_at": [],
    "variants": []
   },
@@ -9234,7 +9234,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5697,
-   "skill_md_sha256": "e8fa12548940da24",
+   "skill_md_sha256": "e72c01dda2e9bf90",
    "also_at": [],
    "variants": []
   },
@@ -9243,7 +9243,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1545,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "64067e4a8188d5c7",
    "also_at": [],
    "variants": []
   },
@@ -9252,7 +9252,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 1473,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a238b58545bc2347",
    "also_at": [],
    "variants": []
   },
@@ -9270,7 +9270,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 12062,
-   "skill_md_sha256": "4568d93571cd9a62",
+   "skill_md_sha256": "338b58c71377129a",
    "also_at": [],
    "variants": []
   },
@@ -9279,7 +9279,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 6904,
-   "skill_md_sha256": "7ceb164f922b1371",
+   "skill_md_sha256": "c5c15a5656631ccd",
    "also_at": [],
    "variants": []
   },
@@ -9288,7 +9288,7 @@
    "source": "awesome-copilot",
    "files": 3,
    "bytes": 24083,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "a08a147cfe555dab",
    "also_at": [],
    "variants": []
   },
@@ -9297,7 +9297,7 @@
    "source": "awesome-copilot",
    "files": 4,
    "bytes": 28527,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "b0ca97d19b903906",
    "also_at": [],
    "variants": []
   },
@@ -9306,7 +9306,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 7586,
-   "skill_md_sha256": "2d751a85039226a3",
+   "skill_md_sha256": "e5c80ff72e88bbe6",
    "also_at": [],
    "variants": []
   },
@@ -9315,7 +9315,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5418,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "e60052ccb2aacb24",
    "also_at": [],
    "variants": []
   },
@@ -9324,7 +9324,7 @@
    "source": "awesome-copilot",
    "files": 25,
    "bytes": 284549,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "3f0d372d3f8ff749",
    "also_at": [],
    "variants": []
   },
@@ -9333,7 +9333,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 881,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "65ed7445bf561a5e",
    "also_at": [],
    "variants": []
   },
@@ -9342,7 +9342,7 @@
    "source": "hana-home",
    "files": 6,
    "bytes": 26151,
-   "skill_md_sha256": "8fbc6e34ea059f12",
+   "skill_md_sha256": "764f272369a9c3e2",
    "also_at": [],
    "variants": []
   },
@@ -9351,7 +9351,7 @@
    "source": "hana-home",
    "files": 5,
    "bytes": 52835,
-   "skill_md_sha256": "9a316905a6ead2fb",
+   "skill_md_sha256": "3fa5efd5351f20fc",
    "also_at": [],
    "variants": []
   },
@@ -9360,7 +9360,7 @@
    "source": "hana-home",
    "files": 11,
    "bytes": 51823,
-   "skill_md_sha256": "395c78c2840d2939",
+   "skill_md_sha256": "9a6ea9c6263baed7",
    "also_at": [],
    "variants": []
   },
@@ -9369,7 +9369,7 @@
    "source": "awesome-copilot",
    "files": 9,
    "bytes": 82387,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d777e47317ae4677",
    "also_at": [],
    "variants": []
   },
@@ -9378,7 +9378,7 @@
    "source": "hana-home",
    "files": 15,
    "bytes": 56698,
-   "skill_md_sha256": "bbdcd4a600b93d4c",
+   "skill_md_sha256": "40c227a6b262806d",
    "also_at": [],
    "variants": []
   },
@@ -9387,7 +9387,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8961,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "dcd44fcb881e370a",
    "also_at": [],
    "variants": []
   },
@@ -9414,7 +9414,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 3822,
-   "skill_md_sha256": "79e04be0bb39b208",
+   "skill_md_sha256": "8110ef77f0fc1c32",
    "also_at": [],
    "variants": []
   },
@@ -9450,7 +9450,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 5539,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "29ed1f4026b4676d",
    "also_at": [],
    "variants": []
   },
@@ -9459,7 +9459,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 4945,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "d991dc5cd5f1bc69",
    "also_at": [],
    "variants": []
   },
@@ -9468,7 +9468,7 @@
    "source": "hana-home",
    "files": 1,
    "bytes": 5645,
-   "skill_md_sha256": "0e9a586271891567",
+   "skill_md_sha256": "0292b6f0493247a6",
    "also_at": [],
    "variants": []
   },
@@ -9486,7 +9486,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 15378,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "4dee1de37bdad7e0",
    "also_at": [],
    "variants": []
   },
@@ -9504,7 +9504,7 @@
    "source": "hana-home",
    "files": 2,
    "bytes": 12938,
-   "skill_md_sha256": "322efe6c901579b4",
+   "skill_md_sha256": "330b2d43aaf887dd",
    "also_at": [],
    "variants": []
   },
@@ -9522,7 +9522,7 @@
    "source": "awesome-copilot",
    "files": 1,
    "bytes": 8736,
-   "skill_md_sha256": "",
+   "skill_md_sha256": "5203d59a9effb79e",
    "also_at": [],
    "variants": []
   }

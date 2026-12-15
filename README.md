@@ -41,11 +41,13 @@ https://github.com/172629438/yongle-dadian
 它读完这一页就会照 **`00-融合升级.md`** 走完 6 步（不是覆盖，是对账 → 读透 → 融合）：
 
 1. `git clone` + `run_all.py` 四件全绿；读 `00-必修课.md` + `40-methods/技能融合法.md`
-2. `python tools/agent_reconcile.py --skills-dir <技能目录> --out FUSION-REPORT.md` —— 对账 NEW / SAME / DIFF / LOCAL
+2. `python tools/agent_reconcile.py --skills-dir <技能目录> --out FUSION-REPORT.md --json-out FUSION-REPORT.json` —— 对账 NEW / SAME / DIFF / LOCAL
 3. 挂账本读 L1 + L2 ≥90% → `VERIFY: PASS`
 4. 四类处置：NEW 直接装（`agent_install` 只补缺的）· DIFF 别覆盖、读完再融 · LOCAL 留 · SAME 跳；**自驱系统必做**（`00-自驱系统.md`）
-5. 写 `FUSION-LOG.md` —— 每项处置有记录
-6. `agent_route_check.py` + `--verify` + `reading_ledger.py verify` → 回三段
+5. 写 `FUSION-LOG.md` —— 每项处置有记录（处置栏写 融合 / 保留 / 退役）
+6. `agent_fusion_check.py` → **`FUSION: OK`** + `agent_route_check.py` → `ROUTE: OK` + `--verify` → `VERIFY: OK` + 回三段
+
+**完成判据**：跑出 `FUSION: OK`（NEW 真装了 · DIFF 有账且写了融合就真的改过文件 · LOCAL 还在）。没跑出 = 没融完——只翻了翻不算。
 
 一条原则：**新的直接拿；同类的读完再融；自己的好的留着；冲突的写下来。**
 
@@ -100,7 +102,7 @@ https://github.com/172629438/yongle-dadian
 | **已部署、有自己资产的 agent（融合升级）** | **照 `00-融合升级.md` 走（对账 → 读透 → 融合）** |
 | **所有人（必装）自驱系统** | **`00-自驱系统.md`**（新 agent 装、老 agent 融；没有它 = 没学完） |
 | **别人派来审查这个库的 agent（审查者）** | **用上面 C 段提示词 → `95-feedback/审查指南.md`**（六面；只提不改） |
-| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,258 篇 md，读完之前你会偷懒，而且自己察觉不到 |
+| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,258 篇可读 md（另 4,597 份 `_variants/` 副本不计），读完之前你会偷懒，而且自己察觉不到 |
 | **一个 agent，现在就要干活** | 跑下面「三行安装」，然后读 `00-START.md` |
 | **一个 agent，想把判断标准装进自己** | 直接读 `90-meta/通用性说明.md`（它告诉你哪几行要改） |
 | **一个人，想给 agent 配一套作业标准** | 同上，从「怎么把这个库装进你自己的系统」那节开始 |
@@ -147,7 +149,7 @@ python tools/run_all.py
 
 这个库是第二种选择。
 
-它收的不是教科书，是**干活现场留下的东西**：判断标准、手艺、踩过的坑。原文照录，不改一字。
+它收的不是教科书，是**干活现场留下的东西**：判断标准、手艺、踩过的坑。方法/判据类照原文收；`20-experience/` 的域文件按编号**摘编**（判据保留、环境细节删去，见 `90-meta/audit-log.md`）——不要把摘编当逐字原件引用。
 
 **它不是**：教程、课程、prompt 合集、或者一份「最佳实践清单」。
 **它是**：一套可以直接装进脑子里的工作档案。

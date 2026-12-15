@@ -1,5 +1,5 @@
 ---
-name: thinking-red-team
+name: thinking-red-team
 disable-model-invocation: true
 description: For authorized security review of code, auth, or APIs you control, model the attacker, map the attack surface, and report only findings with a reproducible exploit path and verified mitigation.
 default-enabled: false

@@ -316,11 +316,30 @@ def check_governance_covers_tools():
         print("  检查脚本 / deleted-files.txt / AUTONOMY.md 三项均在红区块内")
 
 
+# ---------- 9. 生成物是否过期（动作索引） ----------
+def check_generated_index():
+    print("\n=== 生成物 ===")
+    try:
+        if os.path.join(ROOT, "tools") not in sys.path:
+            sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import tripwire
+        entries = tripwire.collect_entries()
+        want = tripwire.gen_index(entries)
+        cur = read(tripwire.OUT) if os.path.isfile(tripwire.OUT) else ""
+        if cur != want:
+            F("20-experience/动作索引.md 与 tools/tripwire.py 的生成结果不一致——重跑 python tools/tripwire.py")
+        else:
+            print("  动作索引与生成器一致（%d 条编号条目）" % len(entries))
+    except Exception as e:  # 检查器自身坏了也要红
+        F("动作索引检查失败：%r" % (e,))
+
+
 def main():
     print("selfcheck · %s" % ROOT)
     from collections import Counter
     checks = [check_structure, check_empty, check_readme_per_dir, check_numbers,
-              check_skill_lib, check_intake, check_autonomy, check_governance_covers_tools]
+              check_skill_lib, check_intake, check_autonomy, check_governance_covers_tools,
+              check_generated_index]
     for c in checks:
         c()
 
