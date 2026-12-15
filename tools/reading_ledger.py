@@ -43,7 +43,7 @@ SKIP_FILES = {"_reading_ledger.json", "_deps.json", "_manifest.json"}
 
 L1_DIRS = ("01-core", "20-experience", "40-methods", "50-cases", "60-patterns", "90-meta")
 L1_ROOT = {"README.md", "INDEX.md", "QUICKSTART.md", "00-START.md", "00-必修课.md",
-           "CONTRIBUTING.md", "AGENTS.md"}
+           "00-一键学习.md", "CONTRIBUTING.md", "AGENTS.md"}
 
 
 def classify(rel):

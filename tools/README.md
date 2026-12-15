@@ -76,3 +76,10 @@ python tools/verify_remote.py
 | `sanitize_check.py` 豁免 `sanitization.md` / `sanitization-appendix.md` | 这两份最该查的文件靠人工过 | 人工过的结论写进 `sanitization-report.md`，无记录即视为没查 |
 | `BLOCK_KW` 是硬编码词表 | "必挡词 0" 只等于"这 6 个词 0"，不等于脱敏干净 | 每收一个新客户/账号，必须同步加词；加词属红区（改检查器） |
 | `selfcheck.py` 只判结构与数字 | 内容退化成空话，它查不出来 | 内容质量靠 `link_check` 的来源标注 + 只读复核，不靠自检脚本 |
+
+## 七、一键学习用（不在四件套里）
+
+| 脚本 | 干什么 | 什么时候 |
+|---|---|---|
+| `agent_install.py` | 把 `10-skills/技能库/` 的 994 个技能拷进 `--skills-dir`（宿主技能目录）；`--verify` 只验、`--dry-run` 只看、`--force` 覆盖 | 新 agent 一键学习第 3 步（`00-一键学习.md`） |
+| `agent_route_check.py` | 路由自检：994 技能到位 + `skill-orchestrator` 在位 + 它点名的 348 个都在 + frontmatter 完好 | 一键学习第 4 步；装完技能后 |
