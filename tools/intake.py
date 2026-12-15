@@ -172,7 +172,8 @@ def main():
         report.append({"dst": s["dst"], "status": "ok", "sanit": sanit_note,
                        "bytes": len(out.encode("utf-8"))})
 
-    ok = sum(1 for r in report if r["status"] in ("ok", "dry"))
+    # 2026-12-15：--scan 也是正常完成（之前漏了 scan，导致 --scan 恒 exit 1）
+    ok = sum(1 for r in report if r["status"] in ("ok", "dry", "scan"))
     print(json.dumps({"total": len(report), "ok": ok, "detail": report},
                      ensure_ascii=False, indent=1))
     return 0 if ok == len(report) else 1

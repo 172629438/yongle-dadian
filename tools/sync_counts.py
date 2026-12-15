@@ -98,12 +98,12 @@ def main():
     #    QUICKSTART 与 README 的数字无人管——实测漂移过 133→190）
     qs_changed = False
     qs_p = os.path.join(ROOT, "QUICKSTART.md")
+    qs2 = None
     if os.path.isfile(qs_p):
         qs = read(qs_p)
         qs2 = re.sub(r"\*\*\d+ 个文件（\d+ 份 md）",
                      f"**{files} 个文件（{mds} 份 md）", qs)
         if qs2 != qs:
-            write(qs_p, qs2)
             qs_changed = True
 
     changed = []
@@ -136,6 +136,8 @@ def main():
 
     write(idx_p, idx)
     write(log_p, log)
+    if qs_changed and qs2 is not None:
+        write(qs_p, qs2)
     print("已同步：" + " / ".join(changed) + "（留痕已写入 intake-log）")
     return 0
 

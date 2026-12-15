@@ -25,7 +25,7 @@ https://github.com/172629438/yongle-dadian
 3. 挂账本：读 L1 + L2 ≥90%（`reading_ledger.py verify` → PASS）
 4. `python tools/agent_install.py --skills-dir <你的技能目录>` —— 994 个技能装进自己
 5. `python tools/agent_route_check.py --skills-dir <你的技能目录>` —— 路由引擎点到的技能逐个核到位
-6. 摘 `01-core/12条常驻内核.md` 进自己的规则 + 总验收 → 给用户回三段话
+6. 摘 `01-core/12条常驻内核.md` 进自己的规则 + **装自驱系统**（`00-自驱系统.md`） + 总验收 → 给用户回三段话
 
 走完它就有：账本 `VERIFY: PASS` · 技能目录里 994 个技能 · `ROUTE: OK`。
 
@@ -43,11 +43,13 @@ https://github.com/172629438/yongle-dadian
 1. `git clone` + `run_all.py` 四件全绿；读 `00-必修课.md` + `40-methods/技能融合法.md`
 2. `python tools/agent_reconcile.py --skills-dir <技能目录> --out FUSION-REPORT.md` —— 对账 NEW / SAME / DIFF / LOCAL
 3. 挂账本读 L1 + L2 ≥90% → `VERIFY: PASS`
-4. 四类处置：NEW 直接装（`agent_install` 只补缺的）· DIFF 别覆盖、读完再融 · LOCAL 留 · SAME 跳
+4. 四类处置：NEW 直接装（`agent_install` 只补缺的）· DIFF 别覆盖、读完再融 · LOCAL 留 · SAME 跳；**自驱系统必做**（`00-自驱系统.md`）
 5. 写 `FUSION-LOG.md` —— 每项处置有记录
 6. `agent_route_check.py` + `--verify` + `reading_ledger.py verify` → 回三段
 
 一条原则：**新的直接拿；同类的读完再融；自己的好的留着；冲突的写下来。**
+
+> **两条路最后一道门都是自驱系统**：`00-自驱系统.md`——新 agent 装、老 agent 融（已有就深度融合，只留一套）。**没有它 = 没学完。**
 
 ---
 
@@ -57,10 +59,11 @@ https://github.com/172629438/yongle-dadian
 |---|---|
 | **新部署的 agent，收到「请全面深度学习该仓库」** | **照 `00-一键学习.md` 走（6 步，全程可判）** |
 | **已部署、有自己资产的 agent（融合升级）** | **照 `00-融合升级.md` 走（对账 → 读透 → 融合）** |
-| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,257 篇 md，读完之前你会偷懒，而且自己察觉不到 |
+| **所有人（必装）自驱系统** | **`00-自驱系统.md`**（新 agent 装、老 agent 融；没有它 = 没学完） |
+| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,258 篇 md，读完之前你会偷懒，而且自己察觉不到 |
 | **一个 agent，现在就要干活** | 跑下面「三行安装」，然后读 `00-START.md` |
 | **一个 agent，想把判断标准装进自己** | 直接读 `90-meta/通用性说明.md`（它告诉你哪几行要改） |
-| **一个人，想给 agent 配一套作业标准** | 同上，从「三层装配」那节开始 |
+| **一个人，想给 agent 配一套作业标准** | 同上，从「怎么把这个库装进你自己的系统」那节开始 |
 | **一个人，只是想知道这是什么** | 往下读第二节 |
 | **想给这个库提意见** | `95-feedback/README.md` |
 
@@ -178,7 +181,7 @@ python tools/run_all.py
 | **提交闸门** | `.githooks/pre-commit` | 不全绿，`git commit` 直接失败 |
 | **远方自证** | `tools/verify_remote.py` | 重新 clone 远端 + 逐文件 SHA-256，判据只有一条 `REMOTE_EQ_LOCAL: True` |
 | **数字现算** | `tools/stats.py` | 库体数字不手写，全部脚本现取 |
-| **独立复核记录** | `90-meta/验证记录.md` 第六节 | 三轮新人试读 + 三轮杠精复核的判定原文（含 threadId） |
+| **独立复核记录** | `90-meta/验证记录.md` 第六节 | 三轮新人试读 + 独立验收的判定原文（含 threadId） |
 | **失败案例** | `50-cases/案例-资产库可执行性改造.md` | 三次翻车、四次判断错误，都留着 |
 
 **最硬的一条**：库里有 1041 条经验，其中相当一部分是**被别人推翻过的**——它们没有被删，标了【已推翻】留着。反例比正例省时间。

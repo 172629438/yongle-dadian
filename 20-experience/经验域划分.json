@@ -1,12 +1,5 @@
-<!--
-来源仓：Hana-company
-原路径：05-agent-root/experience-domains.json
-收录日期：2026-12-10
-收录方式：full
-脱敏：无命中
--->
-
 {
+ "_meta": "来源仓：Hana-company · 原路径：05-agent-root/experience-domains.json · 收录日期：2026-12-10 · 收录方式：full · 脱敏：无命中",
  "C1-代码审查与修复.md": "C1 代码审查与修复",
  "C10-记忆与任务治理.md": "C10 记忆与任务治理",
  "C11-输出质量与验证.md": "C11 输出质量与验证",

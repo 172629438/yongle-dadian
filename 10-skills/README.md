@@ -3,7 +3,7 @@
 
 # 10-skills · 994 个技能，怎么找到你要的那个
 
-> **这一层现在的样子**：994 个技能（四个私有资产仓 523 + GitHub 官方 awesome-copilot 471），每个技能一个目录，
+> **这一层现在的样子**：994 个技能（私有源 523 = hana-home 438 + archive 85；GitHub 官方 awesome-copilot 471），每个技能一个目录，
 > 带自己的 `SKILL.md`、`references/`、`assets/`，以及一份 `DEPENDENCIES.md`。
 >
 > **三个入口，按你的问题选**：

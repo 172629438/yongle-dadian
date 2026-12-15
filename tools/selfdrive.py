@@ -9,19 +9,21 @@
 平台自带的 task_driver 能解决，但不是每个 agent 都有。这个脚本给的是同一套东西的
 最小可实现版本：一个 JSON 状态文件 + 六个子命令，只依赖 Python 标准库。
 
-七个部件对应关系（见 40-methods/任务自驱七部件.md）：
-  部件 1 目标锚   → init --goal / --done-when
-  部件 2 清单     → plan add / done
-  部件 3 纪律     → 本脚本不承载（靠 SKILL 与规则）
-  部件 4 记账     → done --note（每步留一行）
-  部件 5 验收     → init --accept / check
-  部件 6 收口     → finish（要求逐项 verdict）
-  部件 7 续跑     → status --next（输出下一轮该做什么）
+它对应《01-core/rules/12-自驱合同.md》的几条：清单=合同 / 每步记账 / 三态验收 / 收口要交代。
+（注意：不是 `40-methods/任务自驱七部件.md` 的七件——那是另一套流水线口径：
+ 目标锚 / 清单 / 纪律 / 审查 / 同步 / 发布 / 台账。）
+在本脚本里落成 6 个动作：
+  目标锚  → init --goal / --done-when
+  清单    → plan add / done
+  记账    → done --note（每步留一行）
+  验收    → init --accept / check
+  收口    → finish（逐项 verdict + 升维交代）
+  续跑    → status --next（输出下一轮该做什么）
 
 用法（在一个任务目录里）：
   python tools/selfdrive.py init --goal "读完全库 L1" \\
-      --ambition "读完 182 篇之后能说出跨篇冲突/重复/最薄层，不是只 mark 完" \\
-      --done-when "L1 182/182 且抽 3 篇能复述核心判据" \\
+      --ambition "读完 183 篇之后能说出跨篇冲突/重复/最薄层，不是只 mark 完" \\
+      --done-when "L1 183/183 且抽 3 篇能复述核心判据" \\
       --accept "L1 全部 mark" --accept "抽 3 篇复述通过" --accept "账本 stat 贴进报告"
   # --ambition（升维目标 / 满分线）可选：把用户目标沿同一根评价轴推到极致的那句话（v2.11 升维线）
 
@@ -31,7 +33,7 @@
   python tools/selfdrive.py start 1
   python tools/selfdrive.py done 1 --note "28 篇读完，mark 完"
 
-  python tools/selfdrive.py check 1 --pass --evidence "reading_ledger stat 报 L1 182/182"
+  python tools/selfdrive.py check 1 --pass --evidence "reading_ledger stat 报 L1 183/183"
   python tools/selfdrive.py check 2 --uncertain --evidence "抽了 3 篇，第 2 篇复述不全" \\
       --limitation "第 2 篇需要重读"
 

@@ -47,18 +47,19 @@ def orchestrator_text(tgt):
 
 
 def fm_ok(path):
-    """首个 --- 块里 name: 与 description: 都有非空值。"""
+    """首个 --- 块里 name: 与 description: 都有非空值（容忍 BOM / CRLF）。"""
     with open(path, encoding="utf-8", errors="replace") as fh:
-        s = fh.read(3000)
+        s = fh.read(3000).lstrip("\ufeff")
     if not s.startswith("---"):
         return False
-    lines = s.split("\n")
+    lines = s.splitlines()
     try:
-        end = lines.index("---", 1)
-    except ValueError:
+        end = next(i for i in range(1, len(lines)) if lines[i].strip() == "---")
+    except StopIteration:
         return False
-    has_name = any(l.startswith("name:") and l.split(":", 1)[1].strip() for l in lines[1:end])
-    has_desc = any(l.startswith("description:") and l.split(":", 1)[1].strip() for l in lines[1:end])
+    block = [l.strip() for l in lines[1:end]]
+    has_name = any(l.startswith("name:") and l.split(":", 1)[1].strip() for l in block)
+    has_desc = any(l.startswith("description:") and l.split(":", 1)[1].strip() for l in block)
     return has_name and has_desc
 
 

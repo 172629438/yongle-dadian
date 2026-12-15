@@ -197,7 +197,7 @@ def main():
     manifest = {
         "generated_by": "tools/bulk_skills.py",
         "rule": "同名同哈希留一份；同名不同哈希留主份 + _variants",
-        "priority": [[t, p] for t, p, _ in load_roots()],
+        "priority": [[t, i + 1] for i, (t, _p, _) in enumerate(load_roots())],  # 2026-12-15：写序位不写本机路径（之前会把主机绝对路径写进被跟踪的 manifest）
         "summary": summary,
         "entries": [
             {

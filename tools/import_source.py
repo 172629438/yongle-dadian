@@ -129,6 +129,10 @@ def main():
     sname, vname, label = PAIRS[dom]
 
     src = read_src(os.path.join(COMPANY, sname))
+    if not src:
+        # 2026-12-15：源读不到时绝不能 --write（会把已有补录节截成空壳）
+        print("%s：源目录不可读或为空（COMPANY 环境变量/路径对吗？），不写盘。" % dom)
+        return 2
     hit = read_hit(dom)
     todo = [(sid, txt) for sid, txt in src if sid not in hit]
     dead = [(sid, txt) for sid, txt in todo if DEAD.search(txt)]

@@ -27,7 +27,7 @@ import sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+SKIP_DIRS = {".git", "__pycache__", "node_modules", "技能库", "_variants"}  # 2026-12-15：跳技能库（994 SKILL.md 同名叫 SKILL，会把排行榜刷满）
 
 # 只算「读者会去查」的层；生成物与台账不算（它们不被当权威引用）
 COUNT_LAYERS = ("00-START.md", "README.md", "INDEX.md", "QUICKSTART.md",

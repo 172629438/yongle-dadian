@@ -115,7 +115,9 @@ def check_links(md_files):
         except UnicodeDecodeError:
             text = p.read_text(encoding="utf-8", errors="replace")
         head = text[:1200]
-        is_intake = ("来源仓" in head) or ("原路径" in head)
+        # 2026-12-15：旧写法 `("来源仓" in head) or ("原路径" in head)` 会把
+        # 「不来自任何来源仓」这类原创句也当收录物（AUTONOMY 等 20 份）→ 改成只认行首的收录头。
+        is_intake = bool(re.search(r"(?m)^\s*(?:<!--\s*)?(来源仓|原路径)\s*[:：]", head))
         rel = str(p.relative_to(ROOT)).replace("\\", "/")
         # 与 deadref_check.py 同口径：四仓精读报告里提到的是「源仓有什么」，不是「本库有什么」
         if rel.startswith("90-meta/repo-inventory/"):

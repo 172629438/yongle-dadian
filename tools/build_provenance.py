@@ -181,9 +181,22 @@ def main():
                 stxt = stxt.replace("%HANAKO%", "%AGENT_HOME%")
                 f.write("- **[%s]** %s\n  - 最高相似 %.2f → %s\n" % (sid, stxt, best, best_id))
 
+    # 2026-12-15：任一源都读不到（COMPANY/VAULT 环境变量不对）= 拒写，别把整张表洗成只有表头
+    if not any(s[1] for s in summary):
+        print("没有可读的源（COMPANY/VAULT 环境变量对了吗？）——不写 provenance-map.tsv。")
+        return 2
+
     pf = os.path.join(META, "provenance-map.tsv")
+    # 2026-12-15：单域模式（only）只重算该域，其他域旧行要保留（之前会整表覆盖）
+    old_rows = []
+    if only and os.path.isfile(pf):
+        for line in open(pf, encoding="utf-8").read().splitlines()[1:]:
+            if line.strip() and line.split("\t")[0] != only:
+                old_rows.append(line)
     with open(pf, "w", encoding="utf-8") as f:
         f.write("域\t源编号\t库内编号\t相似度\n")
+        for line in old_rows:
+            f.write(line + "\n")
         for row in prov:
             f.write("\t".join(row) + "\n")
 
