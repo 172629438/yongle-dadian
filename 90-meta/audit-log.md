@@ -38,6 +38,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 2026-12-15 | 🟢 | 融合升级入口：新增 00-融合升级.md（已有资产 agent 的 6 步）+ tools/agent_reconcile.py（NEW/SAME/DIFF/LOCAL 对账表）；README 加 B 段提示词；reading_ledger L1_ROOT 加 00-融合升级.md；数字 181→182、10256→10257；sync 243 文件/186 md/38 py | 16 文件 | run_all 四件全绿 exit=0；reconcile 实测（992/1/1/1 → 装后 0/993/1/1）；agent_install 只补缺（跳 2 个已有）；ROUTE: OK | 库主人当日追加指令「已部署 agent 也要融合」
 2026-12-15 | 🟢 | 自驱系统必装：新增 00-自驱系统.md（新 agent 装、老 agent 融——只留一套）；00-一键学习第 6 步 / 00-融合升级第 4 步 / README / INDEX / 00-START / 00-必修课 加导引；L1_ROOT 加；数字 182→183、10257→10258；经验域划分.json 改合法 JSON | 15 文件 | run_all 四件全绿 exit=0；sync 244 文件 / 187 md / 38 py | 库主人当日指令「强制所有 agent 拥有自驱系统」
 2026-12-15 | 🟡 | 全仓三维审查（3 只读审查员）后修：代码 10 处（intake --scan exit、sync_counts 写早、build_provenance/import_source 覆盖危、bulk_skills priority、stats is_intake、refrank 跳技能库、route_check CRLF、sanitize 文案、selfdrive 表述）+ 文档 16 处（182、来源 523、旧断言、三条铁律、40-methods 42篇/行数、90-meta README、实测日期、多agent 183、README 3 处、§19 标题、00-自驱 3 处、L2 算式、tools README、scrapling、经验域划分 json） | ~20 文件 | run_all 四件全绿 exit=0；py_compile 38/38；probe dead_own 0 | 审查 thread 见 验证记录 11.6
+2026-12-15 | 🟢 | stats.py 全量复跑（约 50 分钟）：文件 19316 · md 14854 · 281192.1 KB · tools 38 · 引用 20877 · 死引用 0 处（修前 28）· 裸名 4376 · 源仓 1283 | 1 文件 | exit=0 | 验证 12-15 两修（skill_intake + is_intake 行首）后归零
 ```
 
 ## 2026-12-14
