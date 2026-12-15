@@ -101,6 +101,11 @@ def check_links(md_files):
     关键区分（2026-12-13 实测得出）：收录物（带 `<!-- 来源仓：... -->` 头）的正文是原文照录，
     里面的 `tools/xxx.py` 写的是**源仓**的脚本，不是本库的。对这类文件，own 层路径死了降级为 src，
     不算缺陷。反过来，本库原创文件（无来源头）里指向 own 层的路径死了，就是断链。
+
+    2026-12-15 追加：技能库（`10-skills/技能库/`）是原样搬运，SKILL.md 没有来源头；
+    它正文里的 `tools/...` 是源仓脚本。对技能库（本库生成的 DEPENDENCIES.md 除外）
+    里以 `tools/` 开头的引用降级为 src——与 deadref_check.py / link_check.py 早把技能库
+    排除在库内引用之外同口径（提案：90-meta/提案-20261215-stats技能库豁免.md）。
     """
     dead = {"own": [], "src": [], "bare": []}
     n = {"own": 0, "env": 0, "src": 0, "bare": 0}
@@ -115,6 +120,10 @@ def check_links(md_files):
         # 与 deadref_check.py 同口径：四仓精读报告里提到的是「源仓有什么」，不是「本库有什么」
         if rel.startswith("90-meta/repo-inventory/"):
             is_intake = True
+        # 2026-12-15：技能库原样搬运（无来源头），正文里的 tools/ 是源仓脚本路径。
+        # 只放 tools/ 前缀，并排除本库生成的 DEPENDENCIES.md（它引的 tools/ 是本库的）。
+        skill_intake = (rel.startswith("10-skills/技能库/")
+                        and not rel.endswith("/DEPENDENCIES.md"))
         for m in LINK_RE.finditer(text):
             ref = m.group(1).strip()
             if ref.startswith("http") or " " in ref or "<" in ref or "*" in ref:
@@ -122,6 +131,9 @@ def check_links(md_files):
             kind = classify_ref(ref)
             if kind == "own" and is_intake:
                 kind = "src"          # 收录物里的 own 层路径 = 源仓路径
+            elif (kind == "own" and skill_intake
+                  and ref.replace("\\", "/").startswith("tools/")):
+                kind = "src"          # 技能库里的源仓 tools 路径
             n[kind] = n.get(kind, 0) + 1
             if (ROOT / ref.replace("\\", "/")).exists():
                 continue

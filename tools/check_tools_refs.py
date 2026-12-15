@@ -41,6 +41,9 @@ KNOWN_FOREIGN = {
     "tools/skill_router_build.py", "tools/experience_audit.py", "tools/memory_search.py",
     "tools/probe_mcp_stdio.py", "tools/tool_router.py", "tools/skill_usage_log.py",
     "tools/tool_usage_scan.py", "tools/task-driver-audit.py", "tools/task-driver-baseline.py",
+    # 2026-12-15 读库复核：10-skills/技能库 技能原文引用的源仓 tools（原样搬运，本库无此脚本）
+    "tools/longi_deck_kit.py", "tools/vision_qa.py", "tools/grabber.py", "tools/longi_tokens.py",
+    "tools/afl_cov_compare.py", "tools/badchar_scan.py", "tools/ess_charts.py", "tools/ida_export_plugin.py",
 }
 
 
