@@ -32,6 +32,7 @@ _*.txt
 # 技能库的机器清单要随库走（对上一条 _*.json 的例外）
 !10-skills/技能库/_manifest.json
 !10-skills/技能库/_deps.json
+!10-skills/技能库/_deps_overrides.json
 # 技能自带的小量位图素材（全库共 2 个，3.4 MB）
 !10-skills/技能库/**/*.png
 

@@ -31,6 +31,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL_LIB = os.path.join(ROOT, "10-skills", "技能库")
 OUT = os.path.join(SKILL_LIB, "_deps.json")
+# 2026-12-15：读库复核的人工修正表（deps_scan 判 zero、但正文明确要环境的技能）。
+# 形如 {技能名: {level, python?, node?, system?, credentials?, hardware?, evidence}}；
+# 扫描后按此表覆盖 level 与对应类目（_note 等以下划线开头的键不计）。
+OVERRIDES = os.path.join(SKILL_LIB, "_deps_overrides.json")
 SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv", "_variants"}
 
 # 命令行工具词表：命中即认为依赖该工具
@@ -210,6 +214,32 @@ def read_package_json(skill_dir):
     return out
 
 
+def load_overrides():
+    """读 _deps_overrides.json（2026-12-15 读库复核修正）。没有就返回 {}。"""
+    if not os.path.exists(OVERRIDES):
+        return {}
+    try:
+        with open(OVERRIDES, encoding="utf-8") as f:
+            raw = json.load(f)
+        return {k: v for k, v in raw.items() if not k.startswith("_")}
+    except Exception as e:
+        print(f"override 读不了（忽略）: {e}", file=sys.stderr)
+        return {}
+
+
+def apply_override(name, r, overrides):
+    """把复核修正叠加到扫描结果上：level 与五类目按表覆盖，evidence 换成复核依据。"""
+    ov = overrides.get(name)
+    if not ov:
+        return r
+    for k in ("level", "python", "node", "system", "credentials", "hardware"):
+        if k in ov:
+            r[k] = ov[k]
+    if ov.get("evidence"):
+        r["evidence"] = [ov["evidence"]]
+    return r
+
+
 def scan_skill(skill_dir):
     """返回依赖画像。"""
     deps = {"python": set(), "node": set(), "system": set(),
@@ -351,14 +381,16 @@ def main():
 
     if a.skill:
         d = os.path.join(SKILL_LIB, a.skill)
-        print(json.dumps(scan_skill(d), ensure_ascii=False, indent=1, default=list))
+        r = apply_override(a.skill, scan_skill(d), load_overrides())
+        print(json.dumps(r, ensure_ascii=False, indent=1, default=list))
         return 0
 
     names = [d for d in sorted(os.listdir(SKILL_LIB))
              if os.path.isdir(os.path.join(SKILL_LIB, d)) and d not in {"_variants"}]
+    overrides = load_overrides()
     result = {}
     for i, name in enumerate(names, 1):
-        result[name] = scan_skill(os.path.join(SKILL_LIB, name))
+        result[name] = apply_override(name, scan_skill(os.path.join(SKILL_LIB, name)), overrides)
         if i % 100 == 0:
             print(f"  ... {i}/{len(names)}", file=sys.stderr)
 

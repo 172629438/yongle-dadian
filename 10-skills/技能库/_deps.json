@@ -45,22 +45,30 @@
   "evidence": []
  },
  "acquire-codebase-knowledge": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "git (版本管理)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：技能内 scan.py 需 Python 3.8+ 与 git（原判 zero 漏）"
+  ]
  },
  "acreadiness-assess": {
-  "level": "zero",
+  "level": "node",
   "python": [],
-  "node": [],
+  "node": [
+   "@microsoft/agentrc"
+  ],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文要 Node 20+ 并用 npx 调 microsoft/agentrc"
+  ]
  },
  "acreadiness-generate-instructions": {
   "level": "zero",
@@ -72,13 +80,17 @@
   "evidence": []
  },
  "acreadiness-policy": {
-  "level": "zero",
+  "level": "node",
   "python": [],
-  "node": [],
+  "node": [
+   "@microsoft/agentrc"
+  ],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：策略生效要配合 agentrc 命令（Node 20+ / npx）"
+  ]
  },
  "active-directory-recon-authenticated-linux": {
   "level": "system",
@@ -139,13 +151,17 @@
   "evidence": []
  },
  "adobe-after-effects-scripting": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Adobe After Effects (宿主软件)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：实际写脚本要在装有 After Effects 的机器上跑"
+  ]
  },
  "adobe-illustrator-integrations": {
   "level": "zero",
@@ -202,13 +218,17 @@
   "evidence": []
  },
  "agent-browser": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "agent-browser (CLI)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL.md 注明需 agent-browser.exe"
+  ]
  },
  "agent-evolver": {
   "level": "zero",
@@ -684,13 +704,18 @@
   "evidence": []
  },
  "aspire": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   ".NET 10 SDK (运行时)",
+   "docker (container)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文要求 .NET 10 SDK 与 Docker 类容器运行时"
+  ]
  },
  "aspnet-minimal-api-openapi": {
   "level": "zero",
@@ -966,13 +991,18 @@
   ]
  },
  "azure-well-architected-review": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "az (Azure CLI)",
+   "GitHub MCP (MCP 服务)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：实际操作要 az CLI 已登录并配 GitHub MCP"
+  ]
  },
  "ba-student-creator": {
   "level": "python",
@@ -1090,13 +1120,17 @@
   ]
  },
  "boost-prompt": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Joyride (扩展)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 要 Joyride 扩展的人工输入工具与剪贴板接口"
+  ]
  },
  "brag-sheet": {
   "level": "system",
@@ -1463,13 +1497,19 @@
   ]
  },
  "code-audit": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "semgrep",
+   "codeql",
+   "bandit"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文要自行装 Semgrep、CodeQL、Bandit 等扫描器"
+  ]
  },
  "code-engineering": {
   "level": "zero",
@@ -1490,13 +1530,19 @@
   "evidence": []
  },
  "code-qc": {
-  "level": "zero",
-  "python": [],
+  "level": "python",
+  "python": [
+   "pytest",
+   "ruff",
+   "mypy"
+  ],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：五阶段命令要项目自己备好 pytest、ruff、mypy"
+  ]
  },
  "code-review-and-quality": {
   "level": "python",
@@ -2458,13 +2504,17 @@
   "evidence": []
  },
  "daily-prep": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "WorkIQ MCP (MCP 服务)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文实际要 WorkIQ MCP 取 Outlook 日历"
+  ]
  },
  "daily-report": {
   "level": "zero",
@@ -3195,13 +3245,17 @@
   "evidence": []
  },
  "efcore-d2-db-diagram": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "d2 (CLI)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：.d2 渲成 SVG/PNG 仍要本机装 d2 CLI"
+  ]
  },
  "em-dash": {
   "level": "zero",
@@ -3540,13 +3594,17 @@
   "evidence": []
  },
  "first-ask": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Joyride (扩展)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：要 Joyride 扩展的 joyride_request_human_input 工具"
+  ]
  },
  "flowstudio-power-apps-canvas-edit": {
   "level": "zero",
@@ -3703,13 +3761,17 @@
   "evidence": []
  },
  "freecad-scripts": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "freecad"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：实际执行仍需本机 FreeCAD"
+  ]
  },
  "fresh-reader": {
   "level": "zero",
@@ -5686,22 +5748,30 @@
   ]
  },
  "mcp-cli": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "mcp-cli (CLI)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：实际使用前提是本机已装 mcp-cli 命令"
+  ]
  },
  "mcp-copilot-studio-server-generator": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Power Platform (环境)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：成品验证要 Power Platform 环境"
+  ]
  },
  "mcp-create-adaptive-cards": {
   "level": "zero",
@@ -6077,13 +6147,17 @@
   ]
  },
  "modern-web-guidance": {
-  "level": "zero",
+  "level": "node",
   "python": [],
-  "node": [],
+  "node": [
+   "modern-web-guidance"
+  ],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文实际要用 npx 联网拉 modern-web-guidance 包"
+  ]
  },
  "msgraph-sdk": {
   "level": "zero",
@@ -6340,13 +6414,18 @@
   ]
  },
  "offensive-advanced-redteam": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "websocat",
+   "cloudflared"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 里全是 websocat、cloudflared 等外部命令"
+  ]
  },
  "offensive-ai-security": {
   "level": "zero",
@@ -6382,13 +6461,18 @@
   ]
  },
  "offensive-bluetooth-classic": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "hcitool",
+   "sdptool"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文用 hcitool、sdptool 等系统命令"
+  ]
  },
  "offensive-bug-identification": {
   "level": "hardware",
@@ -6424,13 +6508,19 @@
   "evidence": []
  },
  "offensive-crash-analysis": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "WinDbg",
+   "GDB",
+   "ASAN"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：正文要 WinDbg、GDB、ASAN 等得自备"
+  ]
  },
  "offensive-deauth-disassoc": {
   "level": "zero",
@@ -7078,13 +7168,18 @@
   ]
  },
  "on-device-delegate": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Copilot CLI (CLI)",
+   "local-coding (插件)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：跑端侧 worker 另需 Copilot CLI、local-coding 插件与本地模型"
+  ]
  },
  "onboard-context-matic": {
   "level": "zero",
@@ -7210,13 +7305,17 @@
   ]
  },
  "pdftk-server": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "pdftk (pdf)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 明确要先装 pdftk（winget/brew/apt）"
+  ]
  },
  "penpot-uiux-design": {
   "level": "node",
@@ -7259,13 +7358,17 @@
   "evidence": []
  },
  "pester-should-migration": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Pester (PowerShell 模块)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：实际迁移需本机装 Pester v6"
+  ]
  },
  "phoenix-cli": {
   "level": "credentials",
@@ -7279,31 +7382,45 @@
   "evidence": []
  },
  "phoenix-evals": {
-  "level": "zero",
-  "python": [],
+  "level": "python",
+  "python": [
+   "phoenix",
+   "openai"
+  ],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 要 Phoenix 服务与 phoenix、openai 两个包"
+  ]
  },
  "phoenix-tracing": {
-  "level": "zero",
-  "python": [],
+  "level": "python",
+  "python": [
+   "arize-phoenix-otel"
+  ],
   "node": [],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 要 Phoenix 服务与 arize-phoenix-otel 包"
+  ]
  },
  "php-mcp-server-generator": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "php (运行时)",
+   "composer (包管理)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 要 PHP 8.2+、composer、mcp/sdk 与 PHPUnit"
+  ]
  },
  "pinecone-rag": {
   "level": "credentials",
@@ -7326,13 +7443,18 @@
   "evidence": []
  },
  "plantuml-ascii": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "plantuml (CLI)",
+   "java (运行时)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：要装 PlantUML 命令行或 java JAR 才能出图"
+  ]
  },
  "playwright-automation-fill-in-form": {
   "level": "python",
@@ -7388,13 +7510,17 @@
   "evidence": []
  },
  "ponder": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "ponder (CLI)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：需另装 ponder 命令行（克隆仓库跑 install.sh）"
+  ]
  },
  "ponytail": {
   "level": "zero",
@@ -7496,13 +7622,17 @@
   "evidence": []
  },
  "power-platform-alm-review": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "python (运行时)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：自带只读 Python 标准库扫描脚本，需装 Python 才跑得动"
+  ]
  },
  "power-platform-architect": {
   "level": "zero",
@@ -7523,13 +7653,17 @@
   "evidence": []
  },
  "powerbi-modeling": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Power BI Modeling MCP (MCP 服务)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL.md 需 Power BI Modeling MCP 才能连模型"
+  ]
  },
  "ppt-agent-akxan": {
   "level": "python",
@@ -8596,13 +8730,17 @@
   "evidence": []
  },
  "rhino3d-scripts": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "Rhino (宿主软件)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：脚本实际跑在 Rhino 内置解释器里"
+  ]
  },
  "rigor-guard": {
   "level": "zero",
@@ -9354,13 +9492,17 @@
   "evidence": []
  },
  "seo-unlighthouse": {
-  "level": "zero",
+  "level": "node",
   "python": [],
-  "node": [],
+  "node": [
+   "unlighthouse"
+  ],
   "system": [],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：同目录 SKILL 明写需 Node 18+ 与 unlighthouse 包"
+  ]
  },
  "server-side-conversion-tracking": {
   "level": "system",
@@ -10649,13 +10791,17 @@
   "evidence": []
  },
  "vardoger-analyze": {
-  "level": "zero",
+  "level": "system",
   "python": [],
   "node": [],
-  "system": [],
+  "system": [
+   "vardoger (CLI)"
+  ],
   "credentials": [],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：SKILL 正文要求 pipx 装 vardoger 命令行"
+  ]
  },
  "vcpkg": {
   "level": "zero",
@@ -10705,13 +10851,17 @@
   ]
  },
  "vision-assist": {
-  "level": "zero",
+  "level": "credentials",
   "python": [],
   "node": [],
   "system": [],
-  "credentials": [],
+  "credentials": [
+   "DEEPSEEK_API_KEY"
+  ],
   "hardware": [],
-  "evidence": []
+  "evidence": [
+   "读库复核 2026-12-15：脚本实际要读 DeepSeek API key 才能跑"
+  ]
  },
  "voice-transfer": {
   "level": "zero",
