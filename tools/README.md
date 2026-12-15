@@ -81,5 +81,5 @@ python tools/verify_remote.py
 
 | 脚本 | 干什么 | 什么时候 |
 |---|---|---|
-| `agent_install.py` | 把 `10-skills/技能库/` 的 994 个技能拷进 `--skills-dir`（宿主技能目录）；`--verify` 只验、`--dry-run` 只看、`--force` 覆盖 | 新 agent 一键学习第 3 步（`00-一键学习.md`） |
-| `agent_route_check.py` | 路由自检：994 技能到位 + `skill-orchestrator` 在位 + 它点名的 348 个都在 + frontmatter 完好 | 一键学习第 4 步；装完技能后 |
+| `agent_install.py` | 把 `10-skills/技能库/` 的 994 个技能拷进 `--skills-dir`（宿主技能目录）；`--verify` 只验、`--dry-run` 只看、`--force` 覆盖 | 新 agent 一键学习第 4 步（`00-一键学习.md`） |
+| `agent_route_check.py` | 路由自检：994 技能到位 + `skill-orchestrator` 在位 + 它点到的 348 个都在 + frontmatter 完好 | 一键学习第 5 步；装完技能后 |

@@ -30,17 +30,19 @@ def manifest_names():
 
 
 def orchestrator_text(tgt):
-    """读目标里装好的 skill-orchestrator 的 SKILL.md + references/*.md。"""
+    """读目标里装好的 skill-orchestrator 的 SKILL.md + references/*.md；返回 (text, references 里 md 份数)。"""
     od = os.path.join(tgt, "skill-orchestrator")
     if not os.path.isfile(os.path.join(od, "SKILL.md")):
         return None, 0
     parts, n = [], 0
+    rd = os.path.normcase(os.path.join(od, "references"))
     for dp, _dn, fn in os.walk(od):
         for f in fn:
             if f.endswith(".md"):
                 with open(os.path.join(dp, f), encoding="utf-8", errors="replace") as fh:
                     parts.append(fh.read())
-                n += 1
+                if os.path.normcase(dp).startswith(rd):
+                    n += 1
     return "\n".join(parts), n
 
 
@@ -61,7 +63,7 @@ def fm_ok(path):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="路由自检：路由引擎点名的技能在不在你的技能目录里")
+    ap = argparse.ArgumentParser(description="路由自检：路由引擎点到的技能在不在你的技能目录里")
     ap.add_argument("--skills-dir", required=True, help="你宿主的技能目录（agent_install.py 装到的那个）")
     a = ap.parse_args()
 
@@ -80,11 +82,11 @@ def main():
         print("[2] 路由引擎 skill-orchestrator：不在位（缺 SKILL.md）")
         ok = False
         text = ""
-    elif nref < 2:
-        print(f"[2] 路由引擎 skill-orchestrator：只有 {nref} 份 md —— references 没装全")
+    elif nref < 1:
+        print("[2] 路由引擎 skill-orchestrator：SKILL.md 在，references/ 一份 md 都没——没装全")
         ok = False
     else:
-        print(f"[2] 路由引擎 skill-orchestrator：在位（{nref} 份 md：SKILL.md + references）")
+        print(f"[2] 路由引擎 skill-orchestrator：在位（SKILL.md + references {nref} 份 md）")
 
     mentioned = sorted(
         n for n in names

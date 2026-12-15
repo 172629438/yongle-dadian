@@ -22,7 +22,7 @@ https://github.com/172629438/yongle-dadian
 2. 读 `00-必修课.md` + `00-START.md` 四条铁律
 3. 挂账本：读 L1 181 篇 + L2 ≥90%（`reading_ledger.py verify` → PASS）
 4. `python tools/agent_install.py --skills-dir <你的技能目录>` —— 994 个技能装进自己
-5. `python tools/agent_route_check.py --skills-dir <你的技能目录>` —— 路由引擎点名的技能逐个核到位
+5. `python tools/agent_route_check.py --skills-dir <你的技能目录>` —— 路由引擎点到的技能逐个核到位
 6. 摘 `01-core/12条常驻内核.md` 进自己的规则 + 总验收 → 给用户回三段话
 
 走完它就有：账本 `VERIFY: PASS` · 技能目录里 994 个技能 · `ROUTE: OK`。**一句话就够——步骤已经写成这一页和 `00-一键学习.md`。**
