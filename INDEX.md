@@ -1,7 +1,7 @@
 # INDEX · 一页定位
 
 > 我想要什么，去哪个文件。**不要从第一页开始读。**
-> 实测：245 个文件（187 份 md）· 8 份必读 · 其余按需查。
+> 实测：246 个文件（188 份 md）· 8 份必读 · 其余按需查。
 > **8 份必读 = 根目录这 8 个入口**：`README.md` · `INDEX.md` · `QUICKSTART.md` · `00-START.md` · `00-必修课.md` · `00-一键学习.md` · `00-融合升级.md` · `00-自驱系统.md`（`CONTRIBUTING.md`/`LICENSE.md` 不算）。
 
 ---
@@ -157,4 +157,4 @@ python tools/sanitize_check.py                       # 脱敏三重检查
 python -c "import glob;print(len(glob.glob('**/*.md',recursive=True)))"   # 文件数
 ```
 
-当前：187 个 md · 38 个 py · 5 个 txt · 脱敏三重全绿（路径 0 / 凭据 0 / 必挡词 0）。
+当前：188 个 md · 38 个 py · 5 个 txt · 脱敏三重全绿（路径 0 / 凭据 0 / 必挡词 0）。
