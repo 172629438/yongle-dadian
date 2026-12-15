@@ -20,8 +20,8 @@
 
 用法（在一个任务目录里）：
   python tools/selfdrive.py init --goal "读完全库 L1" \\
-      --ambition "读完 178 篇之后能说出跨篇冲突/重复/最薄层，不是只 mark 完" \\
-      --done-when "L1 178/178 且抽 3 篇能复述核心判据" \\
+      --ambition "读完 179 篇之后能说出跨篇冲突/重复/最薄层，不是只 mark 完" \\
+      --done-when "L1 179/179 且抽 3 篇能复述核心判据" \\
       --accept "L1 全部 mark" --accept "抽 3 篇复述通过" --accept "账本 stat 贴进报告"
   # --ambition（升维目标 / 满分线）可选：把用户目标沿同一根评价轴推到极致的那句话（v2.11 升维线）
 
@@ -31,7 +31,7 @@
   python tools/selfdrive.py start 1
   python tools/selfdrive.py done 1 --note "28 篇读完，mark 完"
 
-  python tools/selfdrive.py check 1 --pass --evidence "reading_ledger stat 报 L1 178/178"
+  python tools/selfdrive.py check 1 --pass --evidence "reading_ledger stat 报 L1 179/179"
   python tools/selfdrive.py check 2 --uncertain --evidence "抽了 3 篇，第 2 篇复述不全" \\
       --limitation "第 2 篇需要重读"
 
