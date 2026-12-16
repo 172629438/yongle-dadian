@@ -31,7 +31,7 @@
 
 ## 一、`ooxml_validate.py` · PPT/Word/Excel 的包结构体检
 
-**221 行 · 纯标准库 · 跨平台**
+**251 行 · 纯标准库 · 跨平台**
 
 ```bash
 python ooxml_validate.py <file.pptx|docx|xlsx> [--original <模板>]
@@ -61,7 +61,7 @@ OOXML 大量使用隐式关系（slide→layout、master→theme 都不写 `r:id
 
 ## 二、`pptx_font_check.py` · 字体回落预警
 
-**156 行 · 纯标准库 · Windows 全功能，其他平台降级**
+**176 行 · 纯标准库 · Windows 全功能，其他平台降级**
 
 ```bash
 python pptx_font_check.py <in.pptx>
@@ -92,7 +92,7 @@ exit=1
 
 ## 三、`count_guard.py` · 裸计数守卫
 
-**66 行 · 纯标准库 · 跨平台**
+**85 行 · 纯标准库 · 跨平台**
 
 ```bash
 python count_guard.py <file.md> [--show]
@@ -113,7 +113,7 @@ python count_guard.py <file.md> [--show]
 
 ## 四、`safe_append_md.py` · 安全追加 Markdown
 
-**66 行 · 纯标准库 · 跨平台**
+**84 行 · 纯标准库 · 跨平台**
 
 ```bash
 python safe_append_md.py <target.md> <content.txt> [--expect <子串>]

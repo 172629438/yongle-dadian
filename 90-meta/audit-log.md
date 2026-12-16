@@ -32,6 +32,8 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 ```
 2026-12-16 | 🟢 | 第一份审查报告 13 条全采纳：F1 哈希行尾归一 + manifest 重算（856 条）· F2/F3 tripwire 裸续号 + 重生成 1041 + selfcheck 第 9 项 · F4 链 D 路径 · F5 原文承诺改口径 + 编辑原则边界 · F6 check_cutlist 要 HANA_SRC 快照 · F7 全量转 LF + 2 文件入库 · F8 L2 2006 · F9 域表重算 · F10 脱敏报告重生成 · F11 10,258 口径四处 · F12 六工具 · F13 严重度单一权威表 | 28 文件 | run_all 四件全绿 exit=0；selfcheck PASS 9 项；normalize_eol --check OK；tripwire --check OK；reconcile --selftest PASS | 审查 abyssal-fatfish-7c3a9e 2026-12-16 00:41 @705562f1
 2026-12-16 | 🟢 | 融合验收：新增 tools/agent_fusion_check.py + agent_reconcile --json-out + --selftest；00-融合升级 加第 6 步验收（FUSION: OK）与处置栏词表；README B 段完成判据；tools README 两行 | 6 文件 | 合成目录端到端：假融合 FAIL→真改 OK；reconcile selftest PASS；run_all 四件全绿 exit=0 | 库主人 2026-12-15 问题一「别的 agent 只翻一翻」
+2026-12-16 | 🔴 | 应另两份审查（jinlun 14 条 / lead 16 条）全采纳：安全与逆向.md 24 条二次脱敏（内网网段/端口/TRADE_ID/硬编码密钥/平台名/站点名→方法层表述）；sanitize_check PATH_PATTERNS 加 RFC1918 内网地址模式（红区改检查器，随库主人「对的就采纳」授权）；inbox 三报告敏感引用掩码
+2026-12-16 | 🟡 | R-16：selfcheck/sync_counts/reading_ledger 排除 95-feedback/inbox 审稿；J-02/R-03/R-04 INDEX+11 H1 条数；J-04/J-05/J-06/J-09/J-10/J-11/J-12/J-14；R-05/R-06/R-08/R-10/R-11/R-13/R-14 | 30 文件 | run_all 四件全绿；selfcheck 9 项 PASS；stats 19.3s dead_own 0 | 审查报告 @705562f1
 ```
 
 ## 2026-12-15

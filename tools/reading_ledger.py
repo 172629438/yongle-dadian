@@ -52,6 +52,9 @@ def classify(rel):
     if base in SKIP_FILES:
         return None
     parts = rel.split("/")
+    # 2026-12-16（应 R-16）：95-feedback/inbox/ 的外来审查报告不是学习材料，不算入账本
+    if parts[0] == "95-feedback" and len(parts) >= 3 and parts[1] == "inbox" and base != "README.md":
+        return None
     if parts[0] == "10-skills":
         if len(parts) >= 3 and parts[1] == "技能库":
             if base == "SKILL.md":

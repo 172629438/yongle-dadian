@@ -42,7 +42,7 @@
 - `python tools/tripwire.py --check` → **FAIL 动作索引已过期（原文或脚本变了）**，exit 1（见 J-03）
 - `python tools/stats.py` → 120 秒超时未跑完；用同口径（文件索引缓存）复刻脚本 27.8s 得：files 19312 · md 14855 · entries 1178（20-experience 1041）· refs own 2398 / env 204 / src 5092 / bare 13219 · dead_own 1（`90-meta/验证记录.md` → `tools/_yd_roots.json`）· tools_py 38
 - 自写复核：用 `tools/stats.py` 的 `count_entries()` 逐文件数 20-experience（总 1041）；直接 import `tools/stats.py` 调 `check_links([验证记录.md])` → own dead=1
-- 自写扫描（非技能库原创层）：IPv4 命中 2 处（`安全与逆向.md:92` 的 172.16.255.0/24、`审计错误台账-20261207.md:21` 的 127.0.0.1:7196）；邮箱 0；本地主机名 0；凭据文件名 2 处均为 `sanitization-appendix.md:34` 的说明文字
+- 自写扫描（非技能库原创层）：IPv4 命中 2 处（`安全与逆向.md:92` 的 [内网网段已掩码]、`审计错误台账-20261207.md:21` 的 127.0.0.1:7196）；邮箱 0；本地主机名 0；凭据文件名 2 处均为 `sanitization-appendix.md:34` 的说明文字
 - 20 条抽引（INDEX/README/00-START/QUICKSTART 里的路径引用随机 20 条）→ 20/20 存在；另逐条核了 QUICKSTART 的五道验收答案（内核 8/4/6、方法论第 2 条等）全部对上
 - 只读边界：`tripwire.py` 曾改写 `20-experience/动作索引.md` 一行（454→1036，生成物），当场 `git checkout --` 还原；import stats 生成的 `tools/__pycache__` 已删。全程收尾 `git status --short` = 0 行（写本报告前）。
 
@@ -62,11 +62,11 @@
 
 **证据**：
 - `:6`「脱敏：具体目标（IP/端口/账号/令牌/平台名/站点名）全部剔除；只保留方法论层面的判据」；`:13`「真实内网拓扑、平台漏洞细节、站点抓取令牌，一律不落库」
-- `:92`「内网主机发现用 socket 并发扫 **172.16.255.0/24** 常见端口」；`:93`「.52 暴露 Weaviate 向量库(6038 未授权…)… .65 暴露 MQTT(1883 …)… .40 暴露 etcd(2379 TLS)」
-- `:94`「请求头必须带 System:2002 + **TRADE_ID:fe2ecd3dc1c485a1**…硬编码密钥 **default@aes-key**…超管/同级账号 edit 有 201616 保护」
-- `:96`「ThingsBoard 4.3.0 三账号全通，直接平台接管 + 12 台设备 token」
-- `:112–120` 站点名 17yy.com / oldswf.com / 7k7k.com 与接口参数（`vip_ajax.php`、`from=<令牌>`、`Cookie oldswf`）
-- 实跑 `python tools/sanitize_check.py` 仍报 `path 0 / secret 0 / block_kw 0`——脚本的 `PATH_PATTERNS`/`SECRET_PATTERNS` 没有内网 IP 模式，所以这三重全绿对它是盲的（正印证本库 `验证记录.md:74` 那句话）。自写扫描在 `:92` 命中 `172.16.255.0`。
+- `:92`「内网主机发现用 socket 并发扫 **[内网网段已掩码]** 常见端口」；`:93`「.52 暴露 Weaviate 向量库(6038 未授权…)… .65 暴露 MQTT(1883 …)… .40 暴露 etcd(2379 TLS)」
+- `:94`「请求头必须带 System:2002 + **TRADE_ID:[已掩码]**…硬编码密钥 **[硬编码密钥已掩码]**…超管/同级账号 edit 有 [已掩码数字] 保护」
+- `:96`「[平台名已掩码] 4.3.0 三账号全通，直接平台接管 + 12 台设备 token」
+- `:112–120` 站点名 [站点名 ×3 已掩码] 与接口参数（`vip_ajax.php`、`from=<令牌>`、`Cookie [站名]`）
+- 实跑 `python tools/sanitize_check.py` 仍报 `path 0 / secret 0 / block_kw 0`——脚本的 `PATH_PATTERNS`/`SECRET_PATTERNS` 没有内网 IP 模式，所以这三重全绿对它是盲的（正印证本库 `验证记录.md:74` 那句话）。自写扫描在 `:92` 命中 `[内网网段已掩码]`。
 - `INDEX.md:50`「已剔除全部具体目标与凭据」、`20-experience/README.md:23`「已剔除全部具体目标」——都把话写死了。
 
 **影响**：库是 private 且 `90-meta/AUTONOMY.md` 把 private→public 列为红区——一旦将来公开，这份文件会把真实内网拓扑与平台漏洞细节原样发出去；同时“三重脱敏全绿”的背书在这里失效（脚本查不到 IP）。审查指南面 5 把「真实内网地址 / 端口」「攻击面信息」列为必须手工揪出来的一类。
@@ -373,7 +373,7 @@
 
 - **已修**：J-03（`tripwire.py --check` → `OK 动作索引与生成器一致`，exit 0）、J-07（`00-必修课.md:18` 写明 10,258 不含 `_variants`、全库 14,855）、J-08（脱敏报告重生成：生成 2026-12-16 / 扫描 219）、J-13（30-tools/README 改「六个工具」）
 - **部分修**：J-02 —— `20-experience/README.md` 域表已改（「11 份域 1016 条 + 技能治理 25 条 = 1041 条」，逐域 80/148/214/42/… 已改），但 `INDEX.md:44-55` 仍写 40/50/55/…，11 个域文件 H1 的「Cx · N 条」也未改
-- **仍可复现**（未修）：J-01（P0，`安全与逆向.md:86,92,94` 的 ONE OS / `default@aes-key` / `172.16.255.0/24` / `TRADE_ID:…` 仍在）、J-04（39 篇）、J-05（13 个脚本）、J-09（tools/README 仍缺 21 个 py 名，tools 现 39 py）、J-10（40-methods 索引仍重复）、J-12（`tools/stats.py:143` 未变）、J-14（`INDEX.md:160` 未变）；J-11 的三条原文仍在（行号随 00-必修课 改动微移：122 / 155 / 63-70）
+- **仍可复现**（未修）：J-01（P0，`安全与逆向.md:86,92,94` 的 ONE OS / `[硬编码密钥已掩码]` / `[内网网段已掩码]` / `TRADE_ID:…` 仍在）、J-04（39 篇）、J-05（13 个脚本）、J-09（tools/README 仍缺 21 个 py 名，tools 现 39 py）、J-10（40-methods 索引仍重复）、J-12（`tools/stats.py:143` 未变）、J-14（`INDEX.md:160` 未变）；J-11 的三条原文仍在（行号随 00-必修课 改动微移：122 / 155 / 63-70）
 
 本报告的实测与证据仍以 `705562f` 为准；上列只是给维护者的对账，不替代原文。
 

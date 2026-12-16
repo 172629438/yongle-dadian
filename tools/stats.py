@@ -95,6 +95,27 @@ def count_entries(text: str):
     return total, hard, soft
 
 
+def _name_index():
+    """全库文件名集合（只建一次）。
+
+    2026-12-16（应 J-12/R-12）：原来每条引用都 ROOT.rglob(name) 一次，
+    20,877 条引用 × 19,312 文件 → 全量跑 50–60 分钟。改成一次性建 set，O(refs+files)。
+    """
+    global _NAME_INDEX
+    if _NAME_INDEX is None:
+        s = set()
+        for fp in ROOT.rglob("*"):
+            if ".git" in fp.parts or "__pycache__" in fp.parts:
+                continue
+            if fp.is_file():
+                s.add(fp.name)
+        _NAME_INDEX = s
+    return _NAME_INDEX
+
+
+_NAME_INDEX = None
+
+
 def check_links(md_files):
     """返回 (死引用分类表, 各类计数)。只把 own 类算缺陷。
 
@@ -139,8 +160,8 @@ def check_links(md_files):
             n[kind] = n.get(kind, 0) + 1
             if (ROOT / ref.replace("\\", "/")).exists():
                 continue
-            # 允许只写文件名：全库搜同名文件
-            if any(True for _ in ROOT.rglob(Path(ref.replace("\\", "/")).name)):
+            # 允许只写文件名：全库搜同名文件（用一次性文件名集合，不逐条 rglob）
+            if Path(ref.replace("\\", "/")).name in _name_index():
                 continue
             if kind in dead:
                 dead[kind].append((str(p.relative_to(ROOT)), ref))

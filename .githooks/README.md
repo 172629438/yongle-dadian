@@ -14,9 +14,10 @@
 
 ```bash
 git config core.hooksPath .githooks
+chmod +x .githooks/pre-commit .githooks/commit-msg   # Linux/macOS 必须；没有可执行位 hook 不跑
 ```
 
-一条命令，写进本仓库的 `.git/config`，不影响其他仓库。
+写进本仓库的 `.git/config`，不影响其他仓库。仓库里两个 hook 已 `chmod +x`（index 里是 `100755`）——如果换台机器 checkout 后丢了可执行位，`chmod +x .githooks/*` 补一下。
 
 ## 现有 hook
 

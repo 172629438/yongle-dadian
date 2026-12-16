@@ -1,11 +1,21 @@
 #!/bin/sh
 # 提交前强制自证四件套。
 # 这是 AUTONOMY.md 第三节「自证义务」的技术实现——没有它，那条只是文档。
-# 启用方式：git config core.hooksPath .githooks
+# 启用方式：git config core.hooksPath .githooks  （并 chmod +x .githooks/*）
 
 cd "$(git rev-parse --show-toplevel)" || exit 1
 
-python tools/run_all.py
+# 2026-12-16（应 R-11）：不写死 python——Linux/macOS 上常常只有 python3
+if command -v python3 >/dev/null 2>&1; then
+    PY=python3
+elif command -v python >/dev/null 2>&1; then
+    PY=python
+else
+    echo "找不到 python3 / python，无法跑四件套。"
+    exit 1
+fi
+
+"$PY" tools/run_all.py
 rc=$?
 
 if [ $rc -ne 0 ]; then

@@ -82,6 +82,11 @@ def walk(skip_git=True):
             # 也不该被算进库体数字——否则「为了取证而写的文件」会改变被取证的数（实测 226→227）。
             if f.startswith("_") and f.endswith((".txt", ".json")):
                 continue
+            # 2026-12-16（应 R-16）：95-feedback/inbox/ 是外来审查报告的收件箱，不算库体数字——
+            # 否则每来一份报告 selfcheck 就变红，只读审查者陷入「写报告就失败」的死锁。
+            rel = os.path.relpath(os.path.join(base, f), ROOT).replace(os.sep, "/")
+            if rel.startswith("95-feedback/inbox/") and not rel.endswith("README.md"):
+                continue
             out.append(os.path.join(base, f))
     return out
 

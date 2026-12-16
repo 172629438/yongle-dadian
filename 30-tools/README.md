@@ -58,6 +58,8 @@ echo "..." | python 30-tools/verify_claim.py --stdin
 python 30-tools/verify_claim.py --self-test
 ```
 
+> ⚠ 每次运行会在库根写一行 `logs/claim-checks.jsonl`（已在 `.gitignore` 里，不会脏工作树）——它是 `--stats` 的统计源。
+
 ### 输出怎么读
 
 | 判定 | 条件 | 退出码 | 你该怎么办 |
@@ -183,10 +185,10 @@ SELFTEST: ALL PASS
 
 | 工具 | 行数 | 解决什么 | 实测 |
 |---|---|---|---|
-| `ooxml_validate.py` | 221 | PPT/Word/Excel **包结构合法性**（图轴丢失是静默的） | 真 pptx 52 部件 PASS |
-| `pptx_font_check.py` | 156 | 字体未嵌入 → **静默回落成符号** | 真 pptx 抓到缺失字体 exit=1 |
-| `count_guard.py` | 66 | 裸计数（数字没证据属性） | 阴阳样本 0/1 |
-| `safe_append_md.py` | 66 | 追加 md 三个静默失败（截断/乱码/重复） | 三场景 0/4/3 |
+| `ooxml_validate.py` | 251 | PPT/Word/Excel **包结构合法性**（图轴丢失是静默的） | 真 pptx 52 部件 PASS |
+| `pptx_font_check.py` | 176 | 字体未嵌入 → **静默回落成符号** | 真 pptx 抓到缺失字体 exit=1 |
+| `count_guard.py` | 85 | 裸计数（数字没证据属性） | 阴阳样本 0/1 |
+| `safe_append_md.py` | 84 | 追加 md 三个静默失败（截断/乱码/重复） | 三场景 0/4/3 |
 
 ```bash
 python 30-tools/reader-kit/selftest.py     # 八项（含四个阴性样本）

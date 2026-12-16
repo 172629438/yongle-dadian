@@ -52,6 +52,10 @@ def real_counts():
             # 与 tools/selfcheck.py 的 walk() 完全一致：下划线开头的 .txt/.json 是临时/本机配置，不计入
             if f.startswith("_") and f.endswith((".txt", ".json")):
                 continue
+            # 2026-12-16（应 R-16）：95-feedback/inbox/ 的外来审查报告不算库体数字（README 仍算）
+            rel = os.path.relpath(os.path.join(dp, f), ROOT).replace(os.sep, "/")
+            if rel.startswith("95-feedback/inbox/") and not rel.endswith("README.md"):
+                continue
             files += 1
             if f.endswith(".md"):
                 mds += 1

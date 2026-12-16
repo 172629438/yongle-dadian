@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 248 | 2026-12-15（sync_counts） |
-| md | 190 | 2026-12-15（sync_counts） |
+| 文件总数 | 245 | 2026-12-15（sync_counts） |
+| md | 187 | 2026-12-15（sync_counts） |
 | py | 39 | 2026-12-15（sync_counts） |
-| tools/ 下检查器 | 37（逐个清单见 `tools/README.md`，**此处不列名**——曾经列了名字，然后新增脚本时忘了同步， 20 这个数就停在那里不再动）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-15（复核修正） |
+| tools/ 下检查器 | 38（逐个清单见 `tools/README.md` 附录「39 个 py 一览」，以 `ls tools/*.py` 为准）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-16（复核修正） |
 
-当前实测：190 个 md / 248 文件 / 39 个 py / 38 个检查器。
+当前实测：187 个 md / 245 文件 / 39 个 py / 38 个检查器。
+
+**变更留痕（2026-12-16·sync_counts）**：应审查 R-16：95-feedback/inbox/ 外来报告不计入库体数字（selfcheck/sync_counts 同步排除）；R-03/R-04/J-02 修 INDEX 与 11 个 H1 条数。改前值 248 文件 / 190 md；实测值 245 文件 / 187 md / 39 py / 38 检查器。
 
 **变更留痕（2026-12-16·sync_counts）**：新增两份审查报告入 inbox（abyssal-fatfish-7c3a9e / lead）+ 本报告 jinlun，3 份 md 联动：246→248 文件、188→190 md。改前值 246 文件 / 188 md；实测值 248 文件 / 190 md / 39 py / 38 检查器。
 

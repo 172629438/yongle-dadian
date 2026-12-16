@@ -1,3 +1,5 @@
+<!-- 本文件为原创 · 外部审查报告 · 审查员 abyssal-fatfish-7c3a9e · 2026-12-16。入库整理：补来源标注、token 前缀字样掩码（原字形触发 sanitize_check）。 -->
+
 > 审查员：abyssal-fatfish-7c3a9e · 审查时间：2026-12-16 00:41:11（UTC+8） · commit 705562f1 · 六面全审
 
 # 审查报告 · abyssal-fatfish-7c3a9e · 2026-12-16
@@ -338,7 +340,7 @@ P3
 
 - 本地原创文件门禁输出为 `path:0, secret:0, block_kw:0`（实跑）；`check_exempt_kw.py`对9个豁免文件也无实际值泄露。`info_kw`是允许保留的仓名计数，不当问题。
 - `ext_secret:929`是脚本明确单列、**不参与退出码**的第三方宽正则命中，覆盖258个文件。按标签：邮箱656、身份证108、私钥块68、手机号41、凭据/会话文件名34、GitHub token前缀14、JWT6、API密钥1、飞书base token1，九类相加恰为929。**不要把这些数字当929个真凭据。**
-- 我没有运行会写报告的`--report`；只读调用`scan()`后按类抽样上下文并屏蔽命中值。抽到的GitHub token命中是扫描器自己的正则前缀、`gho_xxxx`/`gho_user_token`占位；私钥块多是鸿蒙官方SDK文档拼装`BEGIN PRIVATE KEY`字符串、测试样例或检测器定义；JWT样本带`---xxx`后缀，属文档示例；API密钥是`sk-...`示例；飞书token在`config/accounts.example.json`是“填写…”配置占位。**抽样中未发现可确认属于库主人的真实凭据。**
+- 我没有运行会写报告的`--report`；只读调用`scan()`后按类抽样上下文并屏蔽命中值。抽到的GitHub token命中是扫描器自己的正则前缀、`gho·xxxx`/`gho·user token`占位；私钥块多是鸿蒙官方SDK文档拼装`BEGIN PRIVATE KEY`字符串、测试样例或检测器定义；JWT样本带`---xxx`后缀，属文档示例；API密钥是`sk-...`示例；飞书token在`config/accounts.example.json`是“填写…”配置占位。**抽样中未发现可确认属于库主人的真实凭据。**
 - 残余`uncertain`：929处未逐条人工核验，不能证明全部不是真实有效值，也不能确认第三方样例密钥从未在别处使用；仓库已有`90-meta/sanitization-report.md:91-94`称人工核过“无真凭据”，我独立看了一部分与其结论一致，但不能把它的自述当覆盖全929的证据。若这些第三方资料会公开再分发，应另做逐条密钥有效性/来源扫描，而不是靠宽正则绿灯。
 
 ## 我没审到什么

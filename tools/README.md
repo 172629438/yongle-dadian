@@ -74,7 +74,7 @@ python tools/verify_remote.py
 |---|---|---|
 | `_inbox` 不进脱敏扫描 | 往里放未脱敏素材，扫描是盲的 | 见 `_inbox/README.md`：**该目录一律视作未脱敏**，禁止被正文引用 |
 | `sanitize_check.py` 豁免 `sanitization.md` / `sanitization-appendix.md` | 这两份最该查的文件靠人工过 | 人工过的结论写进 `sanitization-report.md`，无记录即视为没查 |
-| `BLOCK_KW` 是硬编码词表 | "必挡词 0" 只等于"这 6 个词 0"，不等于脱敏干净 | 每收一个新客户/账号，必须同步加词；加词属红区（改检查器） |
+| `BLOCK_KW` 是硬编码词表 | "必挡词 0" 只等于"这 5 个词 0"，不等于脱敏干净 | 每收一个新客户/账号，必须同步加词；加词属红区（改检查器） |
 | `selfcheck.py` 只判结构与数字 | 内容退化成空话，它查不出来 | 内容质量靠 `link_check` 的来源标注 + 只读复核，不靠自检脚本 |
 
 ## 七、一键学习用（不在四件套里）
@@ -87,3 +87,22 @@ python tools/verify_remote.py
 | `agent_fusion_check.py` | 融合验收：读 FUSION-REPORT.json + FUSION-LOG.md，核 NEW 真装了 / DIFF 有账且写了融合就真的改过文件 / LOCAL 还在 → `FUSION: OK` | 融合升级第 6 步（没它 = 没融完） |
 | `selfdrive.py` | 不依赖平台的任务自驱内核（init / plan / start / done / check / status / finish） | `00-自驱系统.md`；没有 task-driver 的宿主用它 |
 | `reading_ledger.py` | 读库账本（init / rescan / stat / next / mark / mark-batch / verify） | `00-必修课.md` 第二件；读库必用 |
+
+---
+
+## 附 · tools/ 下 39 个 py 一览（2026-12-16 快照；以 `ls tools/*.py` 为准）
+
+```text
+agent_fusion_check.py     agent_install.py          agent_reconcile.py        agent_route_check.py
+build_cut_index.py        build_provenance.py       bulk_skills.py            check_cutlist.py
+check_exempt_kw.py        check_tools_refs.py       compare_company.py        compare_source.py
+deadref_check.py          deps_scan.py              desensitize_pass2.py      diff_by_text.py
+drop_backfill.py          fix_counts.py             fix_guide.py              gen_deps_md.py
+import_copilot.py         import_source.py          intake.py                 link_check.py
+normalize_eol.py          reading_ledger.py         refrank.py                retitle.py
+run_all.py                sample_audit.py           sanitize_check.py         selfcheck.py
+selfdrive.py              shellscan.py              skills_index.py           stats.py
+sync_counts.py            tripwire.py               verify_remote.py
+```
+
+38 个检查器 + `intake.py`（收录工具，不计检查器）。上面表格点过名的看表格；没点名的在文件名里点一下就知道干嘛。
