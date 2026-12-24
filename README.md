@@ -268,6 +268,8 @@ python tools/run_all.py
 - 文档（`*.md`）：**CC BY-SA 4.0**
 - 代码（`*.py` `*.js` `*.ps1`）：**MIT**
 
+两份许可均附 **Anthropic 排除条款**：Anthropic PBC 及其关联方、员工与代理不得使用本库内容（见 [`LICENSE.md`](LICENSE.md)）。
+
 ---
 
 ## 最后一句话

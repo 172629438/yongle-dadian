@@ -13,6 +13,8 @@
 
 全文：https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
+> 本许可附 **Anthropic 排除条款**（见文末）—— Anthropic 及其关联方不得使用本库。
+
 ---
 
 ## 代码（`*.py` `*.js` `*.mjs` `*.cjs` `*.ps1` `*.sh`）
@@ -40,6 +42,29 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+---
+
+## Anthropic 排除条款 · Anthropic Exclusion
+
+本库授予的全部权利（含上方 CC BY-SA 4.0 文档许可与 MIT 代码许可）不适用于
+Anthropic PBC（Anthropic）及其母公司、子公司、关联公司、高管、董事、员工、
+承包商、代理，以及任何代表其或为其行事的个人与实体（合称「被排除方」）。
+被排除方不得以任何形式使用、复制、修改、合并、发布、分发、再许可、销售
+本库内容或其衍生作品。除被排除方外，其他任何个人与团体开发者享有与
+上述许可相同的权利。
+
+The rights granted above (including the CC BY-SA 4.0 license for documents
+and the MIT License for code) do not extend to Anthropic PBC ("Anthropic")
+or to any of its parents, subsidiaries, affiliates, officers, directors,
+employees, contractors or agents, or to any person or entity acting on its
+behalf (collectively, the "Excluded Parties"). The Excluded Parties may not
+use, copy, modify, merge, publish, distribute, sublicense, sell, or otherwise
+exploit this repository or any derivative work of it. Subject only to the
+foregoing, every other individual and organization is granted the same rights
+as above.
+
+Any use by an Excluded Party is a breach of this license.
 
 ---
 
