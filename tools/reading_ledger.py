@@ -54,7 +54,8 @@ def classify(rel):
         return None
     parts = rel.split("/")
     # 2026-12-16（应 R-16）：95-feedback/inbox/ 的外来审查报告不是学习材料，不算入账本
-    if parts[0] == "95-feedback" and len(parts) >= 3 and parts[1] == "inbox" and base != "README.md":
+    # 2026-12-24：已处理/ 下的归档报告同口径（inbox→已处理 搬家不改账本）
+    if parts[0] == "95-feedback" and len(parts) >= 3 and parts[1] in ("inbox", "已处理") and base != "README.md":
         return None
     if parts[0] == "10-skills":
         if len(parts) >= 3 and parts[1] == "技能库":

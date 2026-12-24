@@ -38,6 +38,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 2026-12-24 | 🟡 | 公开后核对修数字漂移：INDEX.md 末尾「当前 245 个文件 / 187 个 md」→ 250/189；tools/selfcheck.py check_numbers 补该格式断言、tools/sync_counts.py 补该格式同步（库主人「其他问题全部解决」授权改检查器）| 4 文件 | 改前 selfcheck FAIL 2 项（245≠250 / 187≠189）→ 改后 run_all 四件全绿 exit=0、selfcheck PASS 11 项 | 2026-12-24 晚公开后核对发现
 2026-12-24 | 🟡 | 二次核对再修 5 处数字漂移：00-必修课 L3 8,069→8,070（文字+表格 2 处）、95-feedback/给审查agent的启动指令 10258→10259（2 处）+ L3 8069→8070；sync_counts 补分级数/「N 篇 md」同步、selfcheck 补对应断言（库主人「其他问题全部解决」授权改检查器）| 5 文件 | 改前 selfcheck FAIL 5 项 → 改后 run_all 四件全绿 exit=0 | 库主人「再看看有没有什么问题了」
 2026-12-24 | 🟡 | 补登 `95-feedback/已处理.md`：2026-12-16 三份外部审查（abyssal 13 / jinlun 14 / lead 16 = 43 条）全采纳，此前只在验证记录 §11.7/§11.8 记了账、反馈台账外部采纳仍是 0 条；补 3 行（结论 采纳 + 去向 commit） | 1 文件 | run_all 四件全绿 exit=0 | 库主人「建议区的那些建议你都采纳了嘛」核对发现
+2026-12-24 | 🟡 | 归档 2026-12-16 三份外部审查报告：95-feedback/inbox/ → 95-feedback/已处理/2026-12/（abyssal / jinlun / lead）+ 已处理/README.md + 2026-12/README.md；inbox README 目前状态更新；排除口径同步：selfcheck.walk · sync_counts.real_counts · reading_ledger.classify 把 已处理/ 归档报告按 inbox 同口径排除（库主人「把问题全部解决」授权改检查器） | 16 文件 | 数字联动 250→252 / 189→191 / 可读 10259→10261 / L1 183→185；run_all 四件全绿 exit=0 | 库主人「把问题全部解决」
 ```
 
 ## 2026-12-16
