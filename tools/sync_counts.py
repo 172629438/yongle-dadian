@@ -142,6 +142,11 @@ def main():
     # 2) INDEX 末尾『当前 N 个 md』（可能不存在）
     idx = re.sub(r"当前：\s*(\d+)\s*个\s*md", f"当前：{mds} 个 md", idx)
 
+    # 2b) INDEX 末尾「当前：N 个文件 / M 个 md」（2026-12-24 补：这句是另一种写法，
+    #     上面两条正则都没覆盖 → 曾漂移成 245/187 没人管）
+    idx = re.sub(r"当前：\s*(\d+)\s*个文件\s*/\s*(\d+)\s*个?\s*md",
+                 f"当前：{files} 个文件 / {mds} 个 md", idx)
+
     # 3) 台账表格
     log = re.sub(r"(\|\s*文件总数\s*\|\s*)\d+", r"\g<1>%d" % files, log)
     log = re.sub(r"(\|\s*md\s*\|\s*)\d+", r"\g<1>%d" % mds, log)

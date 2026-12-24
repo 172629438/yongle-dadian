@@ -157,5 +157,5 @@ python tools/sanitize_check.py     # 脱敏三重检查
 python tools/sync_counts.py        # 现算库体数字（不带 --reason 只报告、exit 1）
 ```
 
-当前：245 个文件 / 187 个 md（**不含** `10-skills/技能库/`、`_variants/` 与 `95-feedback/inbox/` 的审稿）· `tools/` 39 个 py（30-tools 另 7 个）· 5 个 txt · 脱敏三重全绿（路径 0 / 凭据 0 / 必挡词 0）。
+当前：250 个文件 / 189 个 md（**不含** `10-skills/技能库/`、`_variants/` 与 `95-feedback/inbox/` 的审稿）· `tools/` 39 个 py（30-tools 另 7 个）· 5 个 txt · 脱敏三重全绿（路径 0 / 凭据 0 / 必挡词 0）。
 全库 md（含技能库与变体、含 inbox 审稿）14,860 篇——`00-必修课.md` 的 10,259 是可读主集（不含 `_variants/` 4,597）。

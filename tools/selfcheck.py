@@ -210,6 +210,9 @@ def check_numbers():
             F("INDEX.md 找不到『N 个文件（M 份 md）』声明——数字无锚点")
         for mm in re.finditer(r"当前：\s*(\d+)\s*个\s*md", txt):
             targets.append(("INDEX.md 末尾『当前 N 个 md』", None, int(mm.group(1))))
+        # 2026-12-24：末尾还有另一种写法「当前：N 个文件 / M 个 md」——之前没人验
+        for mm in re.finditer(r"当前：\s*(\d+)\s*个文件\s*/\s*(\d+)\s*个?\s*md", txt):
+            targets.append(("INDEX.md 末尾『当前 N 个文件 / M 个 md』", int(mm.group(1)), int(mm.group(2))))
 
     # 2026-12-15：QUICKSTART 也有一句「**N 个文件（M 份 md）**」——之前 sync_counts 改它、没人验
     p = os.path.join(ROOT, "QUICKSTART.md")

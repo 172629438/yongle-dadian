@@ -135,6 +135,8 @@ python tools/verify_remote.py
 
 当前实测：189 个 md / 250 文件 / 39 个 py / 38 个检查器。
 
+**变更留痕（2026-12-24·sync_counts）**：2026-12-24 公开后核对：INDEX 末尾『当前 N 个文件 / M 个 md』漂移成 245/187，修成实测；selfcheck 补该格式断言、sync_counts 补该格式同步。改前值 250 文件 / 189 md；实测值 250 文件 / 189 md / 39 py / 38 检查器。
+
 **变更留痕（2026-12-24·sync_counts）**：2026-12-24 修 README 被顶：删 .github 三份 README（GitHub 取 .github/README.md 优先于根 README）+ link_check SKIP_DIRS 加 .github；文件 253→250 / md 192→189。改前值 253 文件 / 192 md；实测值 250 文件 / 189 md / 39 py / 38 检查器。
 
 **变更留痕（2026-12-24·sync_counts）**：2026-12-24 补 .github 三份 README（link_check 要求每个目录有 README）；全库 md 含 .github 模板。改前值 250 文件 / 189 md；实测值 253 文件 / 192 md / 39 py / 38 检查器。
