@@ -32,6 +32,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 ```
 2026-12-24 | 🟡 | 公开前清零（库主人「把问题全部解决再开放」）：7 处「私有库」文案改公开口径（README×2 / CONTRIBUTING / 00-一键学习 / 00-融合升级 / 审查指南 / 给审查agent的启动指令 / intake-log 公开状态）；公开三门槛改「已公开」 | 9 文件 | selfcheck PASS 11 项 | 库主人 2026-12-24 指令
 2026-12-24 | 🔴 | 改检查器（库主人授权）：sanitize_check SKIP_DIRS 去 _inbox（scanned →224，三重 0）· PATH_PATTERNS 删 %HANAKO% 旧命名空间模式· sync_counts 新增 reading_counts + sync_reading_text（可读主集/变体/全库 md 脚本生成）· selfcheck 新增第 10 项 check_reading_counts + 第 11 项 check_review_ledger；验证记录.md 新增复核登记表 16 条 | 6 文件 | selfcheck PASS 11 项；13 处可读主集数字与实测一致 | 待办表前 4 项全关闭
+2026-12-24 | 🔴 | 公开（库主人「确保没有任何问题了再开放」）：172629438/yongle-dadian private→public；tag v1.0.0 + release；topics 8 个 + homepage=00-START；CI check 首跑 success | — | 匿名 GET repo 200；private=false；public repos = 4（loomgrid / loomgrid-tariffs / openhanako / yongle-dadian）| 公开前：run_all 四件全绿 → 86769ea1；GitHub Actions check success | 库主人 2026-12-24 指令
 ```
 
 ## 2026-12-16
