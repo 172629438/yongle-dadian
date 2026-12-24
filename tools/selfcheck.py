@@ -339,12 +339,104 @@ def check_generated_index():
         F("动作索引检查失败：%r" % (e,))
 
 
+# ---------- 10. 可读主集数字（脚本口径） ----------
+def _reading_actual():
+    if os.path.join(ROOT, "tools") not in sys.path:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import reading_ledger
+    readable = len(reading_ledger.scan())
+    variants = allmd = 0
+    for dp, dn, fn in os.walk(ROOT):
+        if ".git" in dp.split(os.sep):
+            continue
+        for f in fn:
+            if f.endswith(".md"):
+                allmd += 1
+                if "_variants" in dp.split(os.sep):
+                    variants += 1
+    return readable, variants, allmd
+
+
+def check_reading_counts():
+    print("\n=== 可读主集数字（脚本口径）===")
+    readable, variants, allmd = _reading_actual()
+    print("  实测: 可读 %d / 变体 %d / 全库 md %d" % (readable, variants, allmd))
+    claims = 0
+    bad = 0
+    for fn in ("00-START.md", "00-必修课.md", "INDEX.md", "README.md"):
+        p = os.path.join(ROOT, fn)
+        if not os.path.isfile(p):
+            continue
+        t = read(p)
+        for pat, label, want in (
+                (r"(\d[\d,]*)\s*篇可读\s*md", "可读主集", readable),
+                (r"「读完\s*(\d[\d,]*)\s*篇」", "读完 N 篇", readable),
+                (r"(\d[\d,]*)\s*是可读主集", "可读主集", readable),
+                (r"_variants/`?\s*(?:的|里)?\s*(\d[\d,]*)", "变体数", variants),
+                (r"另\s*(\d[\d,]*)\s*份\s*`_variants/`\s*副本", "变体数", variants),
+                (r"实为\s*(\d[\d,]*)\s*篇", "全库 md", allmd),
+                (r"含 inbox 审稿）\s*(\d[\d,]*)\s*篇", "全库 md", allmd)):
+            for m in re.finditer(pat, t):
+                claims += 1
+                if int(m.group(1).replace(",", "")) != want:
+                    F("%s %s %s ≠ 实测 %d" % (fn, label, m.group(1), want))
+                    bad += 1
+    if claims and not bad:
+        print("  %d 处可读主集数字与实测一致" % claims)
+    if not claims:
+        F("没找到任何可读主集数字声明——数字无锚点")
+
+
+def check_review_ledger():
+    print("\n=== 复核落盘（AUTONOMY §4）===")
+    p = os.path.join(ROOT, "90-meta", "验证记录.md")
+    if not os.path.isfile(p):
+        F("验证记录.md 缺失——复核结论无处落盘")
+        return
+    txt = read(p)
+    m = re.search(r"^## 复核登记表.*?$(.*?)(?=^## |\Z)", txt, re.M | re.S)
+    if not m:
+        F("验证记录.md 缺「复核登记表」段——复核结论没有机读落盘")
+        return
+    block = m.group(1)
+    rows = [l.strip() for l in block.splitlines() if l.strip().startswith("|")]
+    data = [r for r in rows if "---" not in r and "日期" not in r.split("|")[1]]
+    if len(data) < 10:
+        F("复核登记表只有 %d 行——表格不可信" % len(data))
+    seen = set()
+    for r in data:
+        cells = [c.strip() for c in r.strip("|").split("|")]
+        if len(cells) < 5:
+            F("复核登记表行列数不足: %s" % r[:60])
+            continue
+        d, thread, kind, verdict, adopt = cells[0], cells[1], cells[2], cells[3], cells[4]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", d):
+            F("复核登记表日期不合法: %s" % d)
+        tid = thread.strip("` ")
+        if not re.match(r"^subagent-\d+-[a-z0-9]+$", tid):
+            F("复核登记表 thread 不合法: %s" % thread)
+        elif tid in seen:
+            F("复核登记表 thread 重复: %s" % tid)
+        seen.add(tid)
+        if verdict not in ("采纳", "部分采纳", "不采纳"):
+            F("复核登记表 verdict 不合法: %s（%s）" % (verdict, tid))
+        if not adopt or adopt == "-":
+            F("复核登记表「采纳」为空: %s" % tid)
+    allids = set(re.findall(r"subagent-\d+-[a-z0-9]+", txt))
+    missing = sorted(allids - seen)
+    for t in missing:
+        F("thread %s 在验证记录里出现但没登记进复核登记表" % t)
+    print("  复核登记 %d 条 / 验证记录里的 thread %d 个" % (len(seen), len(allids)))
+    if not missing and data:
+        print("  全部 thread 已落盘（thread + verdict + 采纳）")
+
+
 def main():
     print("selfcheck · %s" % ROOT)
     from collections import Counter
     checks = [check_structure, check_empty, check_readme_per_dir, check_numbers,
               check_skill_lib, check_intake, check_autonomy, check_governance_covers_tools,
-              check_generated_index]
+              check_generated_index, check_reading_counts, check_review_ledger]
     for c in checks:
         c()
 

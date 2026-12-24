@@ -23,9 +23,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH_PATTERNS = [
     (r"[A-Za-z]:\\Users\\[A-Za-z0-9_]+", "用户目录绝对路径"),
     (r"[A-Za-z]:\\DS\s?work", "工作台绝对路径"),
-    (r"%HANAKO%", "未替换的旧命名空间"),
     (r"[A-Za-z]:\\Users\\LENOVO", "本机用户名"),
     (r"[A-Za-z]:\\Users\\Administrator", "本机用户名"),
+    # 2026-12-24（库主人「公开前把挂账的机制待办结清」）：删掉旧 `%HANAKO%` 模式。
+    # 库规范本就使用百分号命名空间符号（%AGENT_HOME% / %WORKBENCH% …），
+    # 把命名空间符号当路径残留是规则冲突。PATH_PATTERNS 只查实际绝对路径（盘符 / 用户目录 / 内网地址）。
     # 2026-12-16（应 J-01/R-01）：内网地址／网段（RFC1918）。
     # 之前三重全绿对「内网拓扑」是盲的——安全与逆向.md 的 172.16.255.0/24 就这样漏出去。
     # 只管不属技能库的原创层（技能库只跑 SECRET_PATTERNS，不跑 PATH_PATTERNS）。
@@ -72,7 +74,9 @@ INFO_KW = [
 # 兼容旧名：KEYWORDS 保留但不再单独使用
 KEYWORDS = BLOCK_KW + INFO_KW
 
-SKIP_DIRS = {".git", "__pycache__", "node_modules", "_inbox"}
+SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+# 2026-12-24：_inbox 从 SKIP_DIRS 移除 → 纳入脱敏扫描（原豁免：待审素材区不入库）。
+# 挂账：audit-log「_inbox 纳入脱敏扫描」；库主人 2026-12-24 指令在公开前结清。
 # 自指排除：检查器与报告本身必然包含被检查的词，不计入统计（报告里会声明）
 # 2026-12-13 扩充：脱敏/导入工具本身必须含待脱敏词表与源仓路径，
 # 否则它无法工作。豁免它们不等于放水——它们的**输出**照样要过本检查器一遍。

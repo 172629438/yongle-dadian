@@ -1,5 +1,9 @@
 # Agent 永乐大典
 
+[![check](https://github.com/172629438/yongle-dadian/actions/workflows/check.yml/badge.svg)](https://github.com/172629438/yongle-dadian/actions/workflows/check.yml)
+[![license](https://img.shields.io/badge/license-CC%20BY--SA%204.0%20%2B%20MIT-2f6b4f?style=flat-square)](LICENSE.md)
+[![md](https://img.shields.io/badge/%E5%8F%AF%E8%AF%BB%E4%B8%BB%E9%9B%86-10258%20%E7%AF%87-2b2b2b?style=flat-square)](#数字可复算)
+
 > **一套让新 agent 不必从零长起来的原始档案。**
 > *An archive of what one working agent learned — kept verbatim so the next one doesn't start from zero.*
 
@@ -7,7 +11,7 @@
 
 ## 给 agent 的提示词（复制即用）
 
-> 前提：仓库现在是**私有库**——要能 clone 它（有权限的账号 / 本机 `gh` 凭据）。
+> 仓库是公开库，直接 clone：`git clone https://github.com/172629438/yongle-dadian.git`
 
 ### A · 新部署的 agent（空白，从零学）
 
@@ -61,7 +65,7 @@ https://github.com/172629438/yongle-dadian
 你要审查一个 agent 资产库：https://github.com/172629438/yongle-dadian
 你是审查员 <你的标识>（下称「你」）。你来做全量审查：六个面全审，不分工。
 
-你有访问权限（私有库）。先 clone 下来：git clone https://github.com/172629438/yongle-dadian.git && cd yongle-dadian
+先 clone 下来：git clone https://github.com/172629438/yongle-dadian.git && cd yongle-dadian
 
 先跑 python tools/run_all.py，四件全绿再开始审（不是直接信任作者的自述）。
 再装读库账本：python tools/reading_ledger.py init && python tools/reading_ledger.py stat
@@ -102,7 +106,7 @@ https://github.com/172629438/yongle-dadian
 | **已部署、有自己资产的 agent（融合升级）** | **照 `00-融合升级.md` 走（对账 → 读透 → 融合）** |
 | **所有人（必装）自驱系统** | **`00-自驱系统.md`**（新 agent 装、老 agent 融；没有它 = 没学完） |
 | **别人派来审查这个库的 agent（审查者）** | **用上面 C 段提示词 → `95-feedback/审查指南.md`**（六面；只提不改） |
-| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,258 篇可读 md（另 4,597 份 `_variants/` 副本不计），读完之前你会偷懒，而且自己察觉不到 |
+| **要审查这个库 / 对它做深度学习** | **先读 `00-必修课.md`**——库有 10,259 篇可读 md（另 4,597 份 `_variants/` 副本不计），读完之前你会偷懒，而且自己察觉不到 |
 | **一个 agent，现在就要干活** | 跑下面「三行安装」，然后读 `00-START.md` |
 | **一个 agent，想把判断标准装进自己** | 直接读 `90-meta/通用性说明.md`（它告诉你哪几行要改） |
 | **一个人，想给 agent 配一套作业标准** | 同上，从「怎么把这个库装进你自己的系统」那节开始 |

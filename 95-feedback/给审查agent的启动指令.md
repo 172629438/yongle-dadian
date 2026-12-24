@@ -12,7 +12,7 @@
 
 ```
 你要审查一个 agent 资产库：https://github.com/172629438/yongle-dadian
-你有访问权限（私有库）。先 clone 下来。
+先 clone 下来。
 
 【第一步：先装驱动，不要直接开始读】
 

@@ -37,7 +37,8 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(ROOT, "_reading_ledger.json")
 
-SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv", "_variants"}
+SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv", "_variants", ".github"}
+# 2026-12-24：.github（workflow / issue 模板 / PR 模板）是仓务，不是学习材料，不入账本。
 # 不读的：账本自己、生成物、技能库的机器清单
 SKIP_FILES = {"_reading_ledger.json", "_deps.json", "_manifest.json"}
 

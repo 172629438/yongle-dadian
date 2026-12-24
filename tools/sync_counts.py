@@ -65,6 +65,59 @@ def real_counts():
     return files, mds, tools_py, checkers
 
 
+def reading_counts():
+    """可读主集 md / _variants 副本 / 全库 md —— 与 reading_ledger.scan() 同口径。
+    2026-12-24：原来这三组数字靠人工写死（6 处，改一处漏五处）；现改为脚本现算。
+    """
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "reading_ledger", os.path.join(ROOT, "tools", "reading_ledger.py"))
+    rl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rl)
+    readable = len(rl.scan())
+    variants = 0
+    allmd = 0
+    for dp, dn, fn in os.walk(ROOT):
+        if ".git" in dp.split(os.sep):
+            continue
+        for f in fn:
+            if f.endswith(".md"):
+                allmd += 1
+                if "_variants" in dp.split(os.sep):
+                    variants += 1
+    return readable, variants, allmd
+
+
+def _num_out(old, new):
+    """保持原格式：带千位逗号的继续带，不带的继续不带。"""
+    return f"{new:,}" if "," in old else str(new)
+
+
+def sync_reading_text(text, readable, variants, allmd):
+    """把可读主集 / 变体 / 全库 md 三类数字改成实测值（就地正则，不增删句子）。"""
+    # 「10258 篇可读 md」→ 可读主集
+    text = re.sub(r"(\d[\d,]*)(\s*篇可读\s*md)",
+                  lambda m: _num_out(m.group(1), readable) + m.group(2), text)
+    # 「「读完 10258 篇」」→ 可读主集（带引号的才是指全主集；不带引号的「读完 183 篇」是 L1）
+    text = re.sub(r"(「读完\s*)(\d[\d,]*)(\s*篇」)",
+                  lambda m: m.group(1) + _num_out(m.group(2), readable) + m.group(3), text)
+    # 「10,258 是可读主集」→ 可读主集
+    text = re.sub(r"(\d[\d,]*)(\s*是可读主集)",
+                  lambda m: _num_out(m.group(1), readable) + m.group(2), text)
+    # 「`_variants/` 的 4,597」→ 变体
+    text = re.sub(r"(_variants/`?\s*(?:的|里)?\s*)(\d[\d,]*)",
+                  lambda m: m.group(1) + _num_out(m.group(2), variants), text)
+    # 「另 4,597 份 `_variants/` 副本」→ 变体
+    text = re.sub(r"(另\s*)(\d[\d,]*)(\s*份\s*`_variants/`\s*副本)",
+                  lambda m: m.group(1) + _num_out(m.group(2), variants) + m.group(3), text)
+    # 「全库 md 实为 14,858 篇」/「含 inbox 审稿）14,858 篇」→ 全库 md
+    text = re.sub(r"(实为\s*)(\d[\d,]*)(\s*篇)",
+                  lambda m: m.group(1) + _num_out(m.group(2), allmd) + m.group(3), text)
+    text = re.sub(r"(含 inbox 审稿）)(\d[\d,]*)(\s*篇)",
+                  lambda m: m.group(1) + _num_out(m.group(2), allmd) + m.group(3), text)
+    return text
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--reason", help="为什么改（必填才会真正写入）")
@@ -110,6 +163,23 @@ def main():
         if qs2 != qs:
             qs_changed = True
 
+    # 6) 可读主集 / 变体 / 全库 md（2026-12-24 起脚本生成——原来 6 处人工写死）
+    try:
+        readable, variants, allmd = reading_counts()
+    except Exception as e:
+        print("reading_counts 失败：%r" % (e,))
+        readable = variants = allmd = None
+    r_writes = []
+    if readable is not None:
+        idx = sync_reading_text(idx, readable, variants, allmd)
+        for fn in ("00-START.md", "00-必修课.md", "README.md"):
+            rf = os.path.join(ROOT, fn)
+            if os.path.isfile(rf):
+                before = read(rf)
+                after = sync_reading_text(before, readable, variants, allmd)
+                if after != before:
+                    r_writes.append((rf, after))
+
     changed = []
     if idx != orig_idx:
         changed.append("INDEX.md")
@@ -117,6 +187,8 @@ def main():
         changed.append("90-meta/intake-log.md")
     if qs_changed:
         changed.append("QUICKSTART.md")
+    for rf, _after in r_writes:
+        changed.append(os.path.basename(rf))
 
     if not changed:
         print("五处声明已与实测一致，无需改动")
@@ -142,6 +214,8 @@ def main():
     write(log_p, log)
     if qs_changed and qs2 is not None:
         write(qs_p, qs2)
+    for rf, after in r_writes:
+        write(rf, after)
     print("已同步：" + " / ".join(changed) + "（留痕已写入 intake-log）")
     return 0
 

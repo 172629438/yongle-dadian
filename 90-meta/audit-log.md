@@ -27,6 +27,13 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 
 ---
 
+## 2026-12-24
+
+```
+2026-12-24 | 🟡 | 公开前清零（库主人「把问题全部解决再开放」）：7 处「私有库」文案改公开口径（README×2 / CONTRIBUTING / 00-一键学习 / 00-融合升级 / 审查指南 / 给审查agent的启动指令 / intake-log 公开状态）；公开三门槛改「已公开」 | 9 文件 | selfcheck PASS 11 项 | 库主人 2026-12-24 指令
+2026-12-24 | 🔴 | 改检查器（库主人授权）：sanitize_check SKIP_DIRS 去 _inbox（scanned →224，三重 0）· PATH_PATTERNS 删 %HANAKO% 旧命名空间模式· sync_counts 新增 reading_counts + sync_reading_text（可读主集/变体/全库 md 脚本生成）· selfcheck 新增第 10 项 check_reading_counts + 第 11 项 check_review_ledger；验证记录.md 新增复核登记表 16 条 | 6 文件 | selfcheck PASS 11 项；13 处可读主集数字与实测一致 | 待办表前 4 项全关闭
+```
+
 ## 2026-12-16
 
 ```
@@ -81,3 +88,9 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 ---
 
 **2026-12-16 处置**（应审查 F5）：按 ② 落地——`editorial-principles.md` 第一条加「适用边界」；`README.md` 的公开承诺改成实际口径（方法/判据照原文收；`20-experience/` 域文件为按编号摘编）。本项关闭。
+
+**2026-12-24 处置**（库主人「公开前把问题全部解决」）：前四项逐条关闭——
+- `_inbox` 纳入脱敏扫描：`SKIP_DIRS` 去掉 `_inbox`（scanned 223→224，三重 0 命中）
+- 文件数脚本生成：`sync_counts.py` 新增 `reading_counts()` + `sync_reading_text()`，可读主集 / 变体 / 全库 md 不再人工写死；`selfcheck.py` 第 10 项 `check_reading_counts` 校验 13 处声明
+- 复核结论强制落盘：`验证记录.md` 新增「复核登记表」（16 条：thread + verdict + 采纳）；`selfcheck.py` 第 11 项 `check_review_ledger` 逐行校验
+- 命名空间符号冲突：`PATH_PATTERNS` 删掉 `%HANAKO%` 模式，只查实际绝对路径
