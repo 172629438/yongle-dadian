@@ -74,7 +74,12 @@ def reading_counts():
         "reading_ledger", os.path.join(ROOT, "tools", "reading_ledger.py"))
     rl = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(rl)
-    readable = len(rl.scan())
+    rows = rl.scan()
+    readable = len(rows)
+    lv = {1: 0, 2: 0, 3: 0}
+    for _rel, _level in rows:
+        if _level in lv:
+            lv[_level] += 1
     variants = 0
     allmd = 0
     for dp, dn, fn in os.walk(ROOT):
@@ -85,7 +90,7 @@ def reading_counts():
                 allmd += 1
                 if "_variants" in dp.split(os.sep):
                     variants += 1
-    return readable, variants, allmd
+    return readable, variants, allmd, lv
 
 
 def _num_out(old, new):
@@ -93,7 +98,7 @@ def _num_out(old, new):
     return f"{new:,}" if "," in old else str(new)
 
 
-def sync_reading_text(text, readable, variants, allmd):
+def sync_reading_text(text, readable, variants, allmd, lv=None):
     """把可读主集 / 变体 / 全库 md 三类数字改成实测值（就地正则，不增删句子）。"""
     # 「10258 篇可读 md」→ 可读主集
     text = re.sub(r"(\d[\d,]*)(\s*篇可读\s*md)",
@@ -115,6 +120,22 @@ def sync_reading_text(text, readable, variants, allmd):
                   lambda m: m.group(1) + _num_out(m.group(2), allmd) + m.group(3), text)
     text = re.sub(r"(含 inbox 审稿）)(\d[\d,]*)(\s*篇)",
                   lambda m: m.group(1) + _num_out(m.group(2), allmd) + m.group(3), text)
+    # 2026-12-24 晚补：L1/L2/L3 分级数 + 「N 篇 md」写法（此前没覆盖 → SECURITY.md 入账后漂 1）
+    if lv:
+        text = re.sub(r"(L1 必读\s*)(\d[\d,]*)",
+                      lambda m: m.group(1) + _num_out(m.group(2), lv[1]), text)
+        text = re.sub(r"(L2 技能正文\s*)(\d[\d,]*)",
+                      lambda m: m.group(1) + _num_out(m.group(2), lv[2]), text)
+        text = re.sub(r"(L3 参考资料\s*)(\d[\d,]*)",
+                      lambda m: m.group(1) + _num_out(m.group(2), lv[3]), text)
+        text = re.sub(r"(\|\s*\*\*L1\*\*\s*\|\s*)(\d[\d,]*)",
+                      lambda m: m.group(1) + _num_out(m.group(2), lv[1]), text)
+        text = re.sub(r"(\|\s*\*\*L2\*\*\s*\|\s*)(\d[\d,]*)",
+                      lambda m: m.group(1) + _num_out(m.group(2), lv[2]), text)
+        text = re.sub(r"(\|\s*\*\*L3\*\*\s*\|\s*)(\d[\d,]*)",
+                      lambda m: m.group(1) + _num_out(m.group(2), lv[3]), text)
+    text = re.sub(r"(\d[\d,]*)(\s*篇\s*md)",
+                  lambda m: _num_out(m.group(1), readable) + m.group(2), text)
     return text
 
 
@@ -170,18 +191,19 @@ def main():
 
     # 6) 可读主集 / 变体 / 全库 md（2026-12-24 起脚本生成——原来 6 处人工写死）
     try:
-        readable, variants, allmd = reading_counts()
+        readable, variants, allmd, lv = reading_counts()
     except Exception as e:
         print("reading_counts 失败：%r" % (e,))
-        readable = variants = allmd = None
+        readable = variants = allmd = lv = None
     r_writes = []
     if readable is not None:
-        idx = sync_reading_text(idx, readable, variants, allmd)
-        for fn in ("00-START.md", "00-必修课.md", "README.md"):
+        idx = sync_reading_text(idx, readable, variants, allmd, lv)
+        for fn in ("00-START.md", "00-必修课.md", "README.md",
+                   "95-feedback/给审查agent的启动指令.md"):
             rf = os.path.join(ROOT, fn)
             if os.path.isfile(rf):
                 before = read(rf)
-                after = sync_reading_text(before, readable, variants, allmd)
+                after = sync_reading_text(before, readable, variants, allmd, lv)
                 if after != before:
                     r_writes.append((rf, after))
 

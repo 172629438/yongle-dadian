@@ -135,6 +135,8 @@ python tools/verify_remote.py
 
 当前实测：189 个 md / 250 文件 / 39 个 py / 38 个检查器。
 
+**变更留痕（2026-12-24·sync_counts）**：2026-12-24 晚二次核对：SECURITY.md 入账后 L1/L2/L3 分级数与 95-feedback 启动指令的 10258 篇 md 没跟着 10259 同步；补分级数+N 篇 md 同步与断言。改前值 250 文件 / 189 md；实测值 250 文件 / 189 md / 39 py / 38 检查器。
+
 **变更留痕（2026-12-24·sync_counts）**：2026-12-24 公开后核对：INDEX 末尾『当前 N 个文件 / M 个 md』漂移成 245/187，修成实测；selfcheck 补该格式断言、sync_counts 补该格式同步。改前值 250 文件 / 189 md；实测值 250 文件 / 189 md / 39 py / 38 检查器。
 
 **变更留痕（2026-12-24·sync_counts）**：2026-12-24 修 README 被顶：删 .github 三份 README（GitHub 取 .github/README.md 优先于根 README）+ link_check SKIP_DIRS 加 .github；文件 253→250 / md 192→189。改前值 253 文件 / 192 md；实测值 250 文件 / 189 md / 39 py / 38 检查器。

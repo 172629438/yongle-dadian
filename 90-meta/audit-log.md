@@ -36,6 +36,7 @@ YYYY-MM-DD | 级别 | 动作 | 范围 | 自证 | 备注
 2026-12-24 | 🟡 | 修：.github/README.md 顶掉仓库首页大 README（GitHub 优先取 .github/README.md）→ 删 .github 三份 README，link_check SKIP_DIRS 加 .github；README 徽章 10258→10259（SECURITY.md 入账本）| 5 文件 | run_all 四件全绿 | 教训：别在 .github/ 放 README.md
 2026-12-24 | 🔴 | 库设置（库主人「你帮我点好了」）：private vulnerability reporting 开启——SECURITY.md 首选「Security → Report a vulnerability」通道生效 | 仓库设置 1 项 | gh api PUT → GET enabled=true | 库主人授权
 2026-12-24 | 🟡 | 公开后核对修数字漂移：INDEX.md 末尾「当前 245 个文件 / 187 个 md」→ 250/189；tools/selfcheck.py check_numbers 补该格式断言、tools/sync_counts.py 补该格式同步（库主人「其他问题全部解决」授权改检查器）| 4 文件 | 改前 selfcheck FAIL 2 项（245≠250 / 187≠189）→ 改后 run_all 四件全绿 exit=0、selfcheck PASS 11 项 | 2026-12-24 晚公开后核对发现
+2026-12-24 | 🟡 | 二次核对再修 5 处数字漂移：00-必修课 L3 8,069→8,070（文字+表格 2 处）、95-feedback/给审查agent的启动指令 10258→10259（2 处）+ L3 8069→8070；sync_counts 补分级数/「N 篇 md」同步、selfcheck 补对应断言（库主人「其他问题全部解决」授权改检查器）| 5 文件 | 改前 selfcheck FAIL 5 项 → 改后 run_all 四件全绿 exit=0 | 库主人「再看看有没有什么问题了」
 ```
 
 ## 2026-12-16

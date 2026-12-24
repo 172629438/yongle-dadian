@@ -347,7 +347,12 @@ def _reading_actual():
     if os.path.join(ROOT, "tools") not in sys.path:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
     import reading_ledger
-    readable = len(reading_ledger.scan())
+    rows = reading_ledger.scan()
+    readable = len(rows)
+    lv = {1: 0, 2: 0, 3: 0}
+    for _rel, _level in rows:
+        if _level in lv:
+            lv[_level] += 1
     variants = allmd = 0
     for dp, dn, fn in os.walk(ROOT):
         if ".git" in dp.split(os.sep):
@@ -357,16 +362,18 @@ def _reading_actual():
                 allmd += 1
                 if "_variants" in dp.split(os.sep):
                     variants += 1
-    return readable, variants, allmd
+    return readable, variants, allmd, lv
 
 
 def check_reading_counts():
     print("\n=== 可读主集数字（脚本口径）===")
-    readable, variants, allmd = _reading_actual()
-    print("  实测: 可读 %d / 变体 %d / 全库 md %d" % (readable, variants, allmd))
+    readable, variants, allmd, lv = _reading_actual()
+    print("  实测: 可读 %d / 变体 %d / 全库 md %d / L1 %d / L2 %d / L3 %d"
+          % (readable, variants, allmd, lv[1], lv[2], lv[3]))
     claims = 0
     bad = 0
-    for fn in ("00-START.md", "00-必修课.md", "INDEX.md", "README.md"):
+    for fn in ("00-START.md", "00-必修课.md", "INDEX.md", "README.md",
+               "95-feedback/给审查agent的启动指令.md"):
         p = os.path.join(ROOT, fn)
         if not os.path.isfile(p):
             continue
@@ -375,10 +382,19 @@ def check_reading_counts():
                 (r"(\d[\d,]*)\s*篇可读\s*md", "可读主集", readable),
                 (r"「读完\s*(\d[\d,]*)\s*篇」", "读完 N 篇", readable),
                 (r"(\d[\d,]*)\s*是可读主集", "可读主集", readable),
+                (r"(\d[\d,]*)\s*篇\s*md", "可读主集", readable),
                 (r"_variants/`?\s*(?:的|里)?\s*(\d[\d,]*)", "变体数", variants),
                 (r"另\s*(\d[\d,]*)\s*份\s*`_variants/`\s*副本", "变体数", variants),
                 (r"实为\s*(\d[\d,]*)\s*篇", "全库 md", allmd),
-                (r"含 inbox 审稿）\s*(\d[\d,]*)\s*篇", "全库 md", allmd)):
+                (r"含 inbox 审稿）\s*(\d[\d,]*)\s*篇", "全库 md", allmd),
+                # 2026-12-24 晚补：L1/L2/L3 分级数 + 「N 篇 md」写法 —— SECURITY.md 入账后
+                # 10258→10259 只在 4 个文件里同步过，分级数与 95-feedback 那句漏了
+                (r"L1 必读\s*(\d[\d,]*)", "L1", lv[1]),
+                (r"L2 技能正文\s*(\d[\d,]*)", "L2", lv[2]),
+                (r"L3 参考资料\s*(\d[\d,]*)", "L3", lv[3]),
+                (r"\|\s*\*\*L1\*\*\s*\|\s*(\d[\d,]*)", "L1 表", lv[1]),
+                (r"\|\s*\*\*L2\*\*\s*\|\s*(\d[\d,]*)", "L2 表", lv[2]),
+                (r"\|\s*\*\*L3\*\*\s*\|\s*(\d[\d,]*)", "L3 表", lv[3])):
             for m in re.finditer(pat, t):
                 claims += 1
                 if int(m.group(1).replace(",", "")) != want:
