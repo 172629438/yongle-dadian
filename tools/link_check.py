@@ -22,7 +22,9 @@ import json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # v3：空列表 = 扫全库所有 md。保留这个变量是为了需要时收窄范围（调试用）。
 INDEX_FILES = []
-SKIP_DIRS = {".git", "__pycache__", "_inbox", "node_modules", "技能库", "_variants"}
+SKIP_DIRS = {".git", "__pycache__", "_inbox", "node_modules", "技能库", "_variants", ".github"}
+# 2026-12-24：.github 不进目录 README / 来源 / 链扫描。GitHub 取 .github/README.md 优先于根 README，
+# 在那里放 README 会把仓库首页的大 README 顶掉（已踩一次）。
 # `技能库` 为什么可跳：994 个第三方/四仓技能原样收录，自带各自的互相引用（SKILL.md / package.json）。
 # 本库的路径规则针对「本库自己写的文档」；拿它去查别人的技能，报的 2000+ 条全是噪声。
 # **代价**：技能库内部的真死链本检查器看不见（2026-12-15 核实：并无所谓「入口体检」，原注释写错了；技能库是原样搬运，内部互链不作本库承诺）。

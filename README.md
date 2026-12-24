@@ -2,7 +2,7 @@
 
 [![check](https://github.com/172629438/yongle-dadian/actions/workflows/check.yml/badge.svg)](https://github.com/172629438/yongle-dadian/actions/workflows/check.yml)
 [![license](https://img.shields.io/badge/license-CC%20BY--SA%204.0%20%2B%20MIT-2f6b4f?style=flat-square)](LICENSE.md)
-[![md](https://img.shields.io/badge/%E5%8F%AF%E8%AF%BB%E4%B8%BB%E9%9B%86-10258%20%E7%AF%87-2b2b2b?style=flat-square)](#数字可复算)
+[![md](https://img.shields.io/badge/%E5%8F%AF%E8%AF%BB%E4%B8%BB%E9%9B%86-10259%20%E7%AF%87-2b2b2b?style=flat-square)](#数字可复算)
 
 > **一套让新 agent 不必从零长起来的原始档案。**
 > *An archive of what one working agent learned — kept verbatim so the next one doesn't start from zero.*
