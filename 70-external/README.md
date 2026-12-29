@@ -27,6 +27,8 @@
 | `agents-md-standard.md` | agents.md（现由 Agentic AI Foundation 托管） | 跨 agent 的指令文件开放标准与级联规则 |
 | `context-engineering.md` | 多方收敛 + 12-factor 第 3 条 | 上下文是有限资源，且是 agent 的主接口 |
 | `外部技能库清单.md` | 全网索引 | 技能库只做导航，不做收录——附选择判据 |
+| `记忆层框架评估-20261228.md` | Mem0 · Graphiti · Letta · unslop×2（2026-12-28 评估） | 记忆层三框架参考不装；两个 unslop 已装 |
+| `awesome-design-md-134套设计语言.md` | VoltAgent/awesome-design-md（MIT） | 134 份品牌 DESIGN.md → PPT 的 style_ref 选型与转译 |
 
 ---
 

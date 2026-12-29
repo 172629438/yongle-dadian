@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 254 | 2026-12-15（sync_counts） |
-| md | 193 | 2026-12-15（sync_counts） |
+| 文件总数 | 259 | 2026-12-15（sync_counts） |
+| md | 198 | 2026-12-15（sync_counts） |
 | py | 39 | 2026-12-15（sync_counts） |
 | tools/ 下检查器 | 38（逐个清单见 `tools/README.md` 附录「39 个 py 一览」，以 `ls tools/*.py` 为准）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-16（复核修正） |
 
-当前实测：193 个 md / 254 文件 / 39 个 py / 38 个检查器。
+当前实测：198 个 md / 259 文件 / 39 个 py / 38 个检查器。
+
+**变更留痕（2026-12-29·sync_counts）**：2026-12-29 四库增量第二笔：新增 5 篇（资产链路 / 技能上游核对 / PPT质量门与版式门 / 记忆层框架评估 / awesome-design-md）+ 资产减负判据补第十节。改前值 254 文件 / 193 md；实测值 259 文件 / 198 md / 39 py / 38 检查器。
 
 **变更留痕（2026-12-29·sync_counts）**：2026-12-29 四库增量收录：新增 60-patterns/演示-尺度门与重叠门.md 与 40-methods/资产减负判据.md；70-external 外部技能库清单 加 §七；intake-log 加 §十 收录记录。改前值 252 文件 / 191 md；实测值 254 文件 / 193 md / 39 py / 38 检查器。
 
@@ -255,14 +257,21 @@ python tools/verify_remote.py
 
 ---
 
-## 十、收录记录 · 2026-12-29（四库 12-28→12-29 增量）
+## 十、收录记录 · 2026-12-29（四库 12-24 → 12-29 增量）
 
 | 批次 | 来源 | 原文 | 收 | 落位 |
 |---|---|---|---|---:|
 | 2026-12-29 四库增量 | Hana-home `skills/deck-suite/references/layout-scale.md` + Hana-company `delivery-gates.md §2.4–2.5` + `tools/layout_collision.py` | 2 份 reference + 1 个工具的设计 | **合写 1 篇** | `60-patterns/演示-尺度门与重叠门.md` |
 | 2026-12-29 四库增量 | Hana-home `reports/资产减负与全链路审查-20261228.md` + DSH-company `50-audit/lead-reports/ASSET-AUDIT-20261228.md` | 2 份长报告 | **合写 1 篇** | `40-methods/资产减负判据.md` |
 | 2026-12-29 四库增量 | Hana-home `reports/五项目调研与skills上游体检-20261228.md` + DSH-company `GITHUB-PROJECTS-REVIEW-20261228.md` | 5 个候选的判定 | **1 节** | `70-external/外部技能库清单.md` §七 |
+| 2026-12-29 四库增量 · 第二笔 | DSH-company `20-knowledge/asset-chains.md` · DSH-home `asset-slim-audit-20261229/REPORT.md` | 资产链路 + vault 双轨 | 1 篇 | `40-methods/资产链路.md` |
+| 2026-12-29 四库增量 · 第二笔 | DSH-company `SKILL-UPSTREAM-AUDIT-20261228.md` | 1072 个技能上游审计 | 1 篇 | `40-methods/技能上游核对.md` |
+| 2026-12-29 四库增量 · 第二笔 | Hana-home `reports/ppt-audit-20261228/` | PPT 链审计：假门 / 阶段编号 / 三套口径 / 端到端 / 边界 | 1 篇 | `20-experience/PPT质量门与版式门.md` |
+| 2026-12-29 四库增量 · 第二笔 | DSH-company `GITHUB-PROJECTS-REVIEW-20261228.md` | 五项目细读（Mem0 / Graphiti / Letta / unslop×2） | 1 篇 | `70-external/记忆层框架评估-20261228.md` |
+| 2026-12-29 四库增量 · 第二笔 | Hana-home `reports/awesome-design-md-20261228/awesome-design-md-整合报告.md` | 134 套 DESIGN.md 整合 | 1 篇 | `70-external/awesome-design-md-134套设计语言.md` |
 
 - **判据**：同一条（换掉具体值后还剩方法）。画布数字 / prompt 成本保留为「本机实测」证据，并标了换机器要重算。
 - **脱敏**：路径符号化（`%AGENT_HOME%`）；客户名 / 品牌名剔除（写作「某品牌实测画布」）；sanitize 三重 path 0 / secret 0 / block_kw 0。
 - **没收录的**：逐技能 verdict 的 CSV 计数、工具脚本原文、资产台账数字——清单与快照性质，不入库。
+- **第二笔并入**：DSH-home 12-29 的 124 活跃 + 914 vault 双轨（五档 reason / 盲测）并入 `40-methods/资产减负判据.md`；其余 5 篇见上表。
+- **未吸收**：技能文件本身（`10-skills/技能库/` 仍为 994 条快照，本轮未动）、五项目 tree JSON 与一次性脚本、各库会话账本与使用统计。
