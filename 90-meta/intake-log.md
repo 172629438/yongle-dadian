@@ -128,12 +128,14 @@ python tools/verify_remote.py
 
 | 项 | 值 | 实测时间 |
 |---|---|---|
-| 文件总数 | 252 | 2026-12-15（sync_counts） |
-| md | 191 | 2026-12-15（sync_counts） |
+| 文件总数 | 254 | 2026-12-15（sync_counts） |
+| md | 193 | 2026-12-15（sync_counts） |
 | py | 39 | 2026-12-15（sync_counts） |
 | tools/ 下检查器 | 38（逐个清单见 `tools/README.md` 附录「39 个 py 一览」，以 `ls tools/*.py` 为准）；另有 intake.py 为收录工具，不计入检查器 | 2026-12-16（复核修正） |
 
-当前实测：191 个 md / 252 文件 / 39 个 py / 38 个检查器。
+当前实测：193 个 md / 254 文件 / 39 个 py / 38 个检查器。
+
+**变更留痕（2026-12-29·sync_counts）**：2026-12-29 四库增量收录：新增 60-patterns/演示-尺度门与重叠门.md 与 40-methods/资产减负判据.md；70-external 外部技能库清单 加 §七；intake-log 加 §十 收录记录。改前值 252 文件 / 191 md；实测值 254 文件 / 193 md / 39 py / 38 检查器。
 
 **变更留痕（2026-12-24·sync_counts）**：2026-12-24 归档三份外部审查报告到 95-feedback/已处理/2026-12/（+2 README）→ 文件 250→252 / md 189→191 / 可读 10259→10261 / L1 183→185。改前值 250 文件 / 189 md；实测值 252 文件 / 191 md / 39 py / 38 检查器。
 
@@ -250,3 +252,17 @@ python tools/verify_remote.py
 - **筛选判据**：可迁移（不绑定单机/单客户）+ 有判据（能判定真假）+ 不与已有重复。
 - **脱敏**：客户名 → 泛化；本机绝对路径 → 符号；业务数据 → 剔除。sanitize 三重检查 path 0 / secret 0 / block_kw 0。
 - **剔除理由表**：见文件末尾（逐条写，不是笼统一句“过时”）。
+
+---
+
+## 十、收录记录 · 2026-12-29（四库 12-28→12-29 增量）
+
+| 批次 | 来源 | 原文 | 收 | 落位 |
+|---|---|---|---|---:|
+| 2026-12-29 四库增量 | Hana-home `skills/deck-suite/references/layout-scale.md` + Hana-company `delivery-gates.md §2.4–2.5` + `tools/layout_collision.py` | 2 份 reference + 1 个工具的设计 | **合写 1 篇** | `60-patterns/演示-尺度门与重叠门.md` |
+| 2026-12-29 四库增量 | Hana-home `reports/资产减负与全链路审查-20261228.md` + DSH-company `50-audit/lead-reports/ASSET-AUDIT-20261228.md` | 2 份长报告 | **合写 1 篇** | `40-methods/资产减负判据.md` |
+| 2026-12-29 四库增量 | Hana-home `reports/五项目调研与skills上游体检-20261228.md` + DSH-company `GITHUB-PROJECTS-REVIEW-20261228.md` | 5 个候选的判定 | **1 节** | `70-external/外部技能库清单.md` §七 |
+
+- **判据**：同一条（换掉具体值后还剩方法）。画布数字 / prompt 成本保留为「本机实测」证据，并标了换机器要重算。
+- **脱敏**：路径符号化（`%AGENT_HOME%`）；客户名 / 品牌名剔除（写作「某品牌实测画布」）；sanitize 三重 path 0 / secret 0 / block_kw 0。
+- **没收录的**：逐技能 verdict 的 CSV 计数、工具脚本原文、资产台账数字——清单与快照性质，不入库。
