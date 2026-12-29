@@ -47,7 +47,7 @@
 ## 五、风格参照（style_ref）
 
 - 非品牌规范客户：**必须从 awesome-design-md 的 134 套里选 1 个 `style_ref`** 写进 brief + 6 个 style_tokens（不许凭感觉配色）；第 9 阶段视觉验收要对照该 style_ref 的 Do's and Don'ts。
-- 有品牌规范 → 用 `longi-visual-system` 那一路；两者互斥，先定语言再选版式。
+- 有品牌规范 → 走客户自己的品牌视觉体系（另行取用）；两者互斥，先定语言再选版式。
 
 ## 六、重叠边界
 
